@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 7)",
+  "questions": [
+    {
+      "question": "Thời gian lao động tất yếu là:",
+      "options": [
+        "Thời gian cần thiết để tái sản xuất giá trị sức lao động",
+        "Thời gian công nhân làm việc vượt quá hợp đồng",
+        "Thời gian lao động không tạo ra giá trị mới",
+        "Thời gian nhà tư bản quản lý sản xuất"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nguồn gốc của giá trị thặng dư là:",
+      "options": [
+        "Do mua rẻ bán đắt trên thị trường",
+        "Do hao phí sức lao động của công nhân",
+        "Do máy móc tạo ra giá trị mới",
+        "Do giá trị tự nhiên của tư liệu sản xuất"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Giá trị của sức lao động được đo bằng:",
+      "options": [
+        "Giá trị tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động",
+        "Giá trị tư liệu sinh hoạt để nuôi người công nhân và con cái của họ",
+        "Giá trị tư liệu sinh hoạt để đào tạo người lao động",
+        "Tiền lương tối thiểu của người công nhân"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Địa tô tư bản chủ nghĩa là:",
+      "options": [
+        "Phần giá trị sức lao động trong nông nghiệp",
+        "Phần lợi nhuận từ việc mua bán đất đai",
+        "Phần giá trị thặng dư mà nhà tư bản nông nghiệp trả cho địa chủ",
+        "Phần chi phí sản xuất trong nông nghiệp"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Bộ phận nào là tư bản khả biến?",
+      "options": [
+        "Bộ phận tư bản dùng để mua tư liệu sản xuất",
+        "Bộ phận tư bản dùng để mua sức lao động",
+        "Bộ phận tư bản không tham gia sản xuất",
+        "Bộ phận tư bản cố định trong sản xuất"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Giá trị thặng dư tuyệt đối là:",
+      "options": [
+        "Giá trị thặng dư thu được do kéo dài ngày lao động",
+        "Giá trị thặng dư thu được do tăng năng suất lao động",
+        "Giá trị thặng dư thu được do giảm chi phí sản xuất",
+        "Giá trị thặng dư thu được do giảm giá trị sức lao động"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Các Mác định nghĩa tư bản là:",
+      "options": [
+        "Là giá trị không liên quan đến sản xuất",
+        "Là giá trị mang lại giá trị thặng dư",
+        "Là giá trị cố định trong sản xuất",
+        "Là giá trị chỉ dùng để tiêu dùng cá nhân"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Ý nghĩa của tỷ suất lợi nhuận là:",
+      "options": [
+        "Phản ánh quy mô của kinh doanh",
+        "Phản ánh mức doanh lợi đầu tư tư bản",
+        "Phản ánh quy mô giá trị thặng dư thu được",
+        "Phản ánh quy mô lợi nhuận"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong phương pháp sản xuất giá trị thặng dư tương đối, nhà tư bản dùng cách gì để hạ thấp giá trị sức lao động?",
+      "options": [
+        "Hạ thấp tiền công",
+        "Giảm năng suất lao động trong các ngành sản xuất tư liệu sản xuất",
+        "Tăng năng suất lao động trong các ngành sản xuất tư liệu sinh hoạt",
+        "Tăng năng suất lao động trong các ngành sản xuất tư liệu sản xuất"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Để thực hiện tái sản xuất mở rộng, nhà tư bản phải biến một bộ phận giá trị thặng dư thành:",
+      "options": [
+        "Tư bản bất biến và tư bản cố định phụ thêm",
+        "Tư bản khả biến phụ thêm và tư bản cố định phụ thêm",
+        "Tư bản bất biến và tư bản khả biến phụ thêm",
+        "Tư bản cố định phụ thêm"
+      ],
+      "correct": 2
+    }
+  ]
+}

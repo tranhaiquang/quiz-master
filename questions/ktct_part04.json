@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 4)",
+  "questions": [
+    {
+      "question": "Theo Kinh tế chính trị Mác – Lênin, kinh tế thị trường phát triển qua các giai đoạn nào?",
+      "options": [
+        "Kinh tế thị trường tự do, kinh tế thị trường sơ khai và kinh tế thị trường hiện đại",
+        "Kinh tế thị trường sơ khai, kinh tế thị trường hiện đại và kinh tế thị trường tự do",
+        "Kinh tế thị trường sơ khai, kinh tế thị trường tự do và kinh tế thị trường hiện đại",
+        "Kinh tế thị trường sơ khai, kinh tế thị trường tự do và kinh tế thị trường cận đại"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Theo Kinh tế chính trị Mác – Lênin, kinh tế thị trường phát triển qua mấy giai đoạn cơ bản?",
+      "options": [
+        "Hai giai đoạn",
+        "Ba giai đoạn",
+        "Bốn giai đoạn",
+        "Năm giai đoạn"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong quan hệ sản xuất của nền kinh tế thị trường, địa vị của chủ thể kinh tế được quyết định bởi yếu tố nào?",
+      "options": [
+        "Quan hệ sở hữu về tư liệu sản xuất",
+        "Quan hệ phân phối sản phẩm",
+        "Quan hệ quản lý",
+        "Quan hệ kinh tế"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Cuộc cách mạng công nghiệp nào sử dụng năng lượng nước và hơi nước để chuyển từ lao động thủ công sang lao động máy móc?",
+      "options": [
+        "Cách mạng công nghiệp lần thứ nhất",
+        "Cách mạng công nghiệp lần thứ hai",
+        "Cách mạng công nghiệp lần thứ ba",
+        "Cách mạng công nghiệp lần thứ tư"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Cuộc cách mạng công nghiệp nào sử dụng năng lượng điện và động cơ điện để tạo ra các dây chuyền sản xuất có tính chuyên môn hóa cao?",
+      "options": [
+        "Cách mạng công nghiệp lần thứ nhất",
+        "Cách mạng công nghiệp lần thứ hai",
+        "Cách mạng công nghiệp lần thứ ba",
+        "Cách mạng công nghiệp lần thứ tư"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nội dung nào sau đây là biểu hiện của cuộc cách mạng công nghiệp lần thứ ba?",
+      "options": [
+        "Hệ thống mạng, máy tính cá nhân, thiết bị điện tử sử dụng công nghệ số",
+        "Sự xuất hiện các các công nghệ mới có tính đột phá về chất như trí tuệ nhân tạo, big data, in 3D",
+        "Những phát minh về công nghệ và sản phẩm mới được ra đời và phổ biến như điện, xăng dầu, động cơ đốt trong",
+        "Thực hiện cơ giới hóa sản xuất bằng việc sử dụng năng lượng nước và hơi nước"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong giai đoạn hiện nay, nhà nước ta khẳng định nền kinh tế nào được ưu tiên hàng đầu gắn liền với đẩy mạnh ứng dụng khoa học-công nghệ?",
+      "options": [
+        "Kinh tế thương nghiệp",
+        "Kinh tế tri thức",
+        "Kinh tế nông nghiệp",
+        "Kinh tế công nghiệp"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Việt Nam bắt đầu quá trình công nghiệp hóa khi các nước công nghiệp phát triển trên thế giới đang trong cuộc cách mạng công nghiệp nào?",
+      "options": [
+        "Cách mạng công nghiệp lần thứ nhất",
+        "Cách mạng công nghiệp lần thứ hai",
+        "Cách mạng công nghiệp lần thứ ba",
+        "Cách mạng công nghiệp lần thứ tư"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Mô hình công nghiệp hóa nào ưu tiên phát triển công nghiệp nặng?",
+      "options": [
+        "Mô hình công nghiệp hóa kiểu Liên xô",
+        "Mô hình công nghiệp hóa cổ điển",
+        "Mô hình công nghiệp hóa Nhật Bản",
+        "Mô hình công nghiệp hóa các nước công nghiệp mới"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nội dung của phương pháp trừu tượng hóa khoa học là:",
+      "options": [
+        "Phân tích các hiện tượng kinh tế dựa trên cảm xúc và kinh nghiệm cá nhân",
+        "Tổng hợp tất cả các yếu tố kinh tế để xây dựng mô hình lý thuyết",
+        "Loại bỏ các yếu tố ngẫu nhiên để phát hiện bản chất và quy luật của đối tượng nghiên cứu",
+        "Nghiên cứu các quan hệ kinh tế bằng cách sử dụng thiết bị thí nghiệm"
+      ],
+      "correct": 2
+    }
+  ]
+}

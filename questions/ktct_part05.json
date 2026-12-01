@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 5)",
+  "questions": [
+    {
+      "question": "Quy luật kinh tế trong Kinh tế chính trị Mác – Lênin được hiểu như thế nào?",
+      "options": [
+        "Sự tác động chủ quan của con người lên quá trình sản xuất",
+        "Các quy định do nhà nước ban hành để điều chỉnh hoạt động kinh tế",
+        "Những thay đổi ngẫu nhiên trong quan hệ sản xuất và trao đổi",
+        "Những mối liên hệ phản ánh bản chất, khách quan, lặp đi lặp lại của hiện tượng và quá trình kinh tế"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Chủ nghĩa trọng thương có điểm gì hạn chế khi quan niệm về lợi nhuận?",
+      "options": [
+        "Cho rằng lợi nhuận chỉ đến từ thương nghiệp",
+        "Mục tiêu của hoạt động kinh tế là lợi nhuận",
+        "Lợi nhuận thương nghiệp là mua rẻ bán đắt",
+        "Lợi nhuận là trao đổi không ngang giá"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Các nhà nghiên cứu kinh tế theo trường phái Mácxít có đặc điểm gì?",
+      "options": [
+        "Tìm hiểu về kinh tế thị trường xã hội chủ nghĩa thông qua cách tiếp cận của Các Mác.",
+        "Nghiên cứu theo cách tiếp cận kinh tế chính trị của Các Mác.",
+        "Nghiên cứu kinh tế kết hợp chính trị theo cách tiếp cận của Các Mác.",
+        "Phân tích nền kinh tế xã hội chủ nghĩa dựa trên cách tiếp cận của Các Mác."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chủ nghĩa trọng thương ra đời trong bối cảnh như thế nào?",
+      "options": [
+        "Thời kỳ phương thức sản xuất phong kiến đang tan rã và phương thức sản xuất tư bản chủ nghĩa bắt đầu hình thành.",
+        "Sau khi các phát kiến địa lý được thực hiện.",
+        "Hoạt động ngoại thương là lĩnh vực hiệu quả nhất trong giai đoạn đó.",
+        "Do sự phát triển chậm của sản xuất, buộc phải tích lũy vốn thông qua ngoại thương."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Yêu cầu của quy luật giá trị là:",
+      "options": [
+        "Sản xuất và trao đổi dựa trên hao phí lao động cá biệt",
+        "Sản xuất không cần quan tâm đến trao đổi",
+        "Sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết",
+        "Trao đổi hàng hóa theo giá trị tự nhiên"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vai trò của người tiêu dùng thể hiện như thế nào?",
+      "options": [
+        "Sản xuất hàng hóa để bán trên thị trường",
+        "Điều tiết giá cả thị trường",
+        "Mua hàng hóa, dịch vụ để thỏa mãn nhu cầu",
+        "Quản lý các chủ thể trung gian"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Sự tách biệt về kinh tế giữa các chủ thể sản xuất dựa trên cơ sở nào?",
+      "options": [
+        "Sự tách biệt về năng suất lao động",
+        "Sự tách biệt về sở hữu",
+        "Sự tách biệt trong phân chia ngành nghề trong xã hội",
+        "Sự phát triển của tiền tệ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo kinh tế chính trị Mác – Lênin, giá trị trao đổi là:",
+      "options": [
+        "Công dụng của hàng hóa đối với người tiêu dùng",
+        "Lượng lao động cá biệt để sản xuất hàng hóa",
+        "Tỷ lệ trao đổi giữa các giá trị sử dụng khác nhau",
+        "Giá cả thị trường của hàng hóa"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thời gian lao động xã hội cần thiết là:",
+      "options": [
+        "Thời gian cần thiết để sản xuất sản phẩm trong điều kiện trung bình của xã hội",
+        "Thời gian lao động tối đa để tạo ra hàng hóa trong điều kiện trung bình của xã hội",
+        "Thời gian lao động cá biệt của từng người sản xuất trong điều kiện trung bình của xã hội",
+        "Thời gian lao động không phụ thuộc vào điều kiện xã hội"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Đâu là khuyết tật của nền kinh tế thị trường?",
+      "options": [
+        "Không thúc đẩy năng suất lao động",
+        "Loại bỏ sự cạnh tranh giữa các chủ thể",
+        "Giảm phân công lao động xã hội",
+        "Tiềm ẩn rủi ro khủng hoảng kinh tế"
+      ],
+      "correct": 3
+    }
+  ]
+}

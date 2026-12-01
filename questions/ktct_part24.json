@@ -1,0 +1,65 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 24)",
+  "questions": [
+    {
+      "question": "Vì sao Nhà nước Việt Nam phải can thiệp vào quá trình phát triển kinh tế của đất nước?",
+      "options": [
+        "Cần khắc phục những hạn chế và khuyết tật của nền kinh tế thị trường, giảm phân hóa giàu nghèo, bất bình đẳng trong xã hội.",
+        "Cần khắc phục những hạn chế, khuyết tật của kinh tế thị trường và định hướng nền kinh tế thị trường phát triển theo mục tiêu đã định",
+        "Cần hành lang pháp lý để phát triển đa dạng các loại thị trường, các yếu tố thị trường và các quy định của pháp luật trong lĩnh vực kinh tế.",
+        "Cần giảm bớt tính cạnh tranh của thị trường tự do và định hướng nền kinh tế phát triển theo mục tiêu đã định."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Đặc trưng cơ bản của nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì?",
+      "options": [
+        "Có một hình thức sở hữu và nhiều thành phần kinh tế",
+        "Có nhiều hình thức sở hữu và nhiều thành phần kinh tế",
+        "Có nhiều hình thức sở hữu và một thành phần kinh tế",
+        "Có một hình thức sở hữu và một thành phần kinh tế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hiện nay, đất nước ta cần thực hiện những gì để hoàn thiện thể chế về sở hữu trong nền kinh tế thị trường định hướng xã hội chủ nghĩa?",
+      "options": [
+        "Thực thi có hiệu quả quyền tài sản",
+        "Công khai, minh bạch quyền tài sản",
+        "Bảo vệ có hiệu quả quyền tài sản",
+        "Thể chế hóa đầy đủ quyền tài sản"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vì sao hội nhập kinh tế quốc tế là phương thức phát triển phổ biến của các nước, nhất là các nước đang phát triển và kém phát triển?",
+      "options": [
+        "Vì đây là cơ hội để tiếp cận và sử dụng các nguồn lực, kinh nghiệm sẵn có từ nhiều quốc gia phát triển trên thế giới.",
+        "Vì đây là cơ hội để các quốc gia chậm phát triển và kém phát triển vượt lên trước các quốc gia tiên tiến khác.",
+        "Vì đây là cơ hội phát triển rút ngắn, đảm bảo định hướng xã hội chủ nghĩa.",
+        "Vì đây là cơ hội để thoát khỏi tình trạng nợ nước ngoài."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Con đường công nghiệp hoá kiểu Liên Xô (cũ) thường ưu tiên phát triển ngành nào sau đây?",
+      "options": [
+        "Nông nghiệp",
+        "Công nghiệp nặng",
+        "Công nghiệp nhẹ",
+        "Dịch vụ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Việc tích cực tham gia các liên kết quốc tế và thực hiện nghiêm túc các cam kết có ý nghĩa như thế nào trong hội nhập kinh tế quốc tế của Việt Nam?",
+      "options": [
+        "Nâng cao uy tín, vai trò, tạo dựng lòng tin trong cộng đồng quốc tế.",
+        "Tạo điều kiện để bỏ qua các mức độ thấp, tiến thẳng lên các mức độ cao.",
+        "Đạt được sự bình đẳng trong trao đổi mậu dịch – thương mại.",
+        "Được tiếp cận và giao lưu nhiều hơn với thế giới bên ngoài."
+      ],
+      "correct": 0
+    }
+  ]
+}

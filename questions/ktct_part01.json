@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 1)",
+  "questions": [
+    {
+      "question": "Kinh tế chính trị Mác – Lênin do ai sáng lập?",
+      "options": [
+        "A.Smith và D.Ricardo",
+        "V.I.Lênin và A.Montchretien",
+        "F.Quesnay và W.Petty",
+        "C.Mác và Ph.Ăngghen"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Đối tượng nghiên cứu của Kinh tế chính trị Mác – Lênin là:",
+      "options": [
+        "Các quy luật kỹ thuật trong quá trình sản xuất vật chất",
+        "Sự phát triển của lực lượng sản xuất trong mọi thời kỳ lịch sử",
+        "Các quan hệ xã hội của sản xuất và trao đổi trong một phương thức sản xuất",
+        "Các chính sách kinh tế của nhà nước trong nền kinh tế thị trường."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Kinh tế chính trị Mác – Lênin được hình thành dựa trên cơ sở nào?",
+      "options": [
+        "Phân tích các chính sách kinh tế của các quốc gia tư bản",
+        "Kế thừa và phát triển các giá trị khoa học của kinh tế chính trị trước đó",
+        "Nghiên cứu các tư tưởng triết học cổ đại về kinh tế",
+        "Tổng hợp các lý thuyết kinh tế hiện đại của phương Tây"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Các Mác, sản xuất hàng hóa là:",
+      "options": [
+        "Hoạt động sản xuất để tự cung tự cấp trong gia đình",
+        "Hoạt động sản xuất nhằm mục đích trao đổi, mua bán",
+        "Hoạt động sản xuất chỉ phục vụ nhu cầu cá nhân",
+        "Hoạt động sản xuất không cần phân công lao động"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Kinh tế chính trị Mác – Lênin, hàng hóa là:",
+      "options": [
+        "Sản phẩm tự nhiên, thỏa mãn nhu cầu của con người thông qua trao đổi mua bán",
+        "Công cụ lao động dùng trong sản xuất, thỏa mãn nhu cầu của con người thông qua trao đổi mua bán",
+        "Sản phẩm của lao động nhằm thỏa mãn nhu cầu của con người thông qua trao đổi, mua bán",
+        "Tài nguyên thiên nhiên có sẵn trong xã hội, thỏa mãn nhu cầu của con người thông qua trao đổi mua bán"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thuộc tính giá trị sử dụng của hàng hóa là:",
+      "options": [
+        "Công dụng thỏa mãn nhu cầu của con người",
+        "Lượng lao động xã hội kết tinh trong hàng hóa",
+        "Tỷ lệ trao đổi giữa các hàng hóa",
+        "Giá cả biểu hiện bằng tiền."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Theo Kinh tế chính trị Mác - Lênin, giá trị của hàng hóa là:",
+      "options": [
+        "Công dụng của sản phẩm đối với người tiêu dùng",
+        "Giá cả thị trường của hàng hóa",
+        "Lao động xã hội kết tinh trong hàng hóa",
+        "Số lượng hàng hóa được sản xuất"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Theo Kinh tế chính trị Mác – Lênin, lượng giá trị của hàng hóa là:",
+      "options": [
+        "Số lượng sản phẩm được sản xuất trong một giờ",
+        "Giá cả thị trường của hàng hóa",
+        "Lượng lao động xã hội cần thiết để sản xuất ra hàng hóa",
+        "Thời gian lao động cá biệt của từng người sản xuất."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Theo Các Mác, bản chất tiền tệ là:",
+      "options": [
+        "Một loại hàng hóa đặc biệt được tách ra làm vật ngang giá chung",
+        "Công cụ quản lý kinh tế của nhà nước, tách ra làm vật ngang giá chung",
+        "Sản phẩm tự nhiên không cần lao động, tách ra làm vật ngang giá chung",
+        "Phương tiện lưu thông tích trữ giá trị, tách ra làm vật ngang giá chung"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Theo kinh tế chính trị Mác – Lênin, thị trường được định nghĩa như thế nào?",
+      "options": [
+        "Nơi sản xuất hàng hóa để tự cung tự cấp, là nơi giúp các chủ thể đưa ra quyết định",
+        "Là nơi mà nhà nước thực hiện nhiệm vụ quản lý và can thiệp vào quá trình kinh tế",
+        "Tổng hòa quan hệ kinh tế đáp ứng nhu cầu thông qua trao đổi, mua bán",
+        "Khu vực lưu trữ tiền tệ và hàng hóa và là nơi giúp các chủ thể ra quyết định"
+      ],
+      "correct": 2
+    }
+  ]
+}

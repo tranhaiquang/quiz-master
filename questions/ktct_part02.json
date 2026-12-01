@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 2)",
+  "questions": [
+    {
+      "question": "Các Mác định nghĩa giá trị thặng dư là:",
+      "options": [
+        "Là giá trị mới do lao động tạo ra vượt quá giá trị sức lao động",
+        "Là giá trị tư liệu sản xuất chuyển vào sản phẩm",
+        "Là giá trị sử dụng của hàng hóa trên thị trường",
+        "Là giá trị tiền công mà nhà tư bản trả cho công nhân"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Công thức nào là công thức chung của tư bản?",
+      "options": [
+        "H-T-H",
+        "T-H-T’",
+        "T-T-H",
+        "H-H-T"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Các Mác, điều kiện nào để sức lao động trở thành hàng hóa?",
+      "options": [
+        "Người lao động có đủ tư liệu sản xuất và được tự do về thân thể",
+        "Người lao động được tự do về thân thể và không có đủ tư liệu sản xuất cần thiết để nuôi sống bản thân",
+        "Người lao động được tự do về thân thể và muốn bán sức lao động của mình",
+        "Người lao động được tự do về thân thể và phải ký hợp đồng lao động"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Lợi tức là:",
+      "options": [
+        "Phần giá trị tư liệu sinh hoạt của công nhân",
+        "Phần giá trị thặng dư do máy móc tạo ra",
+        "Phần lợi nhuận mà nhà tư bản thương nghiệp thu được",
+        "Phần lợi nhuận bình quân mà người đi vay trả cho người cho vay"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tỷ suất giá trị thặng dư được tính như thế nào?",
+      "options": [
+        "Tỷ lệ giữa giá trị thặng dư và tư bản bất biến",
+        "Tỷ lệ giữa giá trị thặng dư và tư bản khả biến",
+        "Tỷ lệ giữa giá trị hàng hóa và chi phí sản xuất",
+        "Tỷ lệ giữa lợi nhuận và tư bản cố định"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Các Mác, lợi nhuận được xác định như thế nào?",
+      "options": [
+        "Chênh lệch giữa giá trị hàng hóa và chi phí sản xuất",
+        "Giá trị tư liệu sản xuất chuyển vào sản phẩm",
+        "Giá trị sức lao động mà công nhân tạo ra",
+        "Giá trị tiền công trả cho công nhân"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Theo Các Mác, bản chất của tiền công là:",
+      "options": [
+        "Giá trị mà nhà tư bản trả vượt quá sức lao động",
+        "Giá trị tư liệu sản xuất chuyển vào sản phẩm",
+        "Giá cả của hàng hóa sức lao động",
+        "Giá trị lợi nhuận mà nhà tư bản thu được"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tư bản bất biến là:",
+      "options": [
+        "Bộ phận tư bản dùng để mua sức lao động và không thay đổi trong quá trình sản xuất",
+        "Bộ phận tư bản tạo ra giá trị thặng dư trong quá trình sản xuất",
+        "Bộ phận tư bản chuyển nguyên vẹn vào sản phẩm trong quá trình sản xuất",
+        "Bộ phận tư bản thay đổi giá trị trong quá trình sản xuất"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tích lũy tư bản là:",
+      "options": [
+        "Là quá trình chuyển hóa giá trị thặng dư thành tư bản phụ thêm",
+        "Là quá trình sử dụng toàn bộ giá trị thặng dư cho tiêu dùng cá nhân",
+        "Là quá trình giảm quy mô sản xuất của các nhà tư bản",
+        "Là không sử dụng sức lao động trong sản xuất, chỉ sử dụng vốn tích lũy"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khái niệm \"độc quyền\" trong Kinh tế chính trị Mác-Lênin được định nghĩa là:",
+      "options": [
+        "Liên minh giữa các doanh nghiệp lớn, có khả năng thâu tóm việc sản xuất và tiêu thụ một số loại hàng hoá, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao.",
+        "Liên minh giữa các doanh nghiệp lớn, nắm trong tay phần lớn hàng hoá và việc tiêu thụ, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao.",
+        "Liên minh giữa các doanh nghiệp lớn, nắm trong tay phần lớn việc sản xuất mốt số loại hàng hoá, có khả năng định ra giá cả độc quyền.",
+        "Liên minh giữa các doanh nghiệp lớn, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền."
+      ],
+      "correct": 0
+    }
+  ]
+}

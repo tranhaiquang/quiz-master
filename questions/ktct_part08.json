@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 8)",
+  "questions": [
+    {
+      "question": "Về mặt lượng, mối quan hệ giữa chi phí sản xuất và giá trị của hàng hóa như thế nào?",
+      "options": [
+        "Chi phí sản xuất bằng giá trị hàng hóa",
+        "Chi phí sản xuất lớn hơn giá trị hàng hóa",
+        "Chi phí sản xuất nhỏ hơn giá trị hàng hóa",
+        "Chi phí sản xuất bằng hoặc nhỏ hơn giá trị hàng hóa"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thu nhập của người cho vay được gọi là:",
+      "options": [
+        "Lợi nhuận",
+        "Cổ tức",
+        "Địa tô",
+        "Lợi tức"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hàng hóa sức lao động khi được sử dụng sẽ tạo ra lượng giá trị mới như thế nào?",
+      "options": [
+        "Lớn hơn giá trị bản thân nó",
+        "Bằng giá trị bản thân nó.",
+        "Nhỏ hơn giá trị bản thân nó.",
+        "Lớn hơn giá trị sử dụng bản thân nó."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tốc độ chu chuyển tư bản được tính như thế nào?",
+      "options": [
+        "Số vòng chu chuyển của tư bản trong thời gian 1 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 3 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 6 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 12 tháng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi tích tụ và tập trung trong lĩnh vực ngân hàng phát triển đến mức độ cao sẽ dẫn đến kết quả như thế nào?",
+      "options": [
+        "Hình thành các tổ chức độc quyền công nghiệp",
+        "Hình thành các tổ chức độc quyền trong ngân hàng",
+        "Hình thành một ngân hàng độc quyền quốc gia",
+        "Hình thành một ngân hàng độc quyền xuyên quốc gia"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Độc quyền nhà nước trong chủ nghĩa tư bản hình thành nhằm phục vụ lợi ích của:",
+      "options": [
+        "Các tổ chức độc quyền tư nhân và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các tổ chức độc quyền nhà nước và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các tổ chức độc quyền lớn và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các doanh nghiệp tư nhân lớn để tiếp tục duy trì, phát triển chủ nghĩa tư bản."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Mục đích của hình thức tổ chức độc quyền Conglomerate là gì?",
+      "options": [
+        "Mục đích là thu lợi nhuận độc quyền cao",
+        "Mục đích là thu lợi nhuận từ kinh doanh dịch vụ",
+        "Mục đích là thu lợi nhuận từ mua và bán hàng hóa từ ưu thế của tổ chức độc quyền",
+        "Mục đích là thu lợi nhuận từ kinh doanh chứng khoán"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Sự hợp nhất giữa tư bản ngân hàng của một số ít ngân hàng độc quyền lớn nhất với tư bản của những liên minh độc quyền các nhà công nghiệp dẫn đến kết quả:",
+      "options": [
+        "Hình thành tư bản liên minh độc quyền công nghiệp",
+        "Hình thành tư bản liên minh độc quyền ngân hàng.",
+        "Hình thành tư bản tài chính.",
+        "Hình thành tư bản độc quyền nhà nước công nghiệp và ngân hàng."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Cơ chế điều tiết kinh tế của chủ nghĩa tư bản giai đoạn độc quyền nhà nước thể hiện:",
+      "options": [
+        "Cơ chế thị trường có sự điều tiết của nhà nước nhằm phục vụ lợi ích của toàn dân.",
+        "Cơ chế thị trường có sự điều tiết của nhà nước nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền.",
+        "Cơ chế thị trường có sự điều tiết của cơ quan tư pháp nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền.",
+        "Cơ chế thị trường có sự điều tiết của cơ quan lập pháp của nhà nước nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Khi sản xuất càng phát triển thì lực lượng sản xuất xã hội hoá ngày càng cao, nhưng quan hệ sản xuất lại dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất. Để mở đường cho lực lượng sản xuất tiếp tục phát triển, nhà nước tư sản cần phải điều chỉnh yếu tố nào?",
+      "options": [
+        "Các tổ chức chính trị xã hội",
+        "Các quan hệ xã hội.",
+        "Các tổ chức đảng.",
+        "Quan hệ sản xuất."
+      ],
+      "correct": 3
+    }
+  ]
+}

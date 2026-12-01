@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 19)",
+  "questions": [
+    {
+      "question": "Vì sao các doanh nghiệp Việt Nam hiện nay thường áp dụng hình thức trả lương qua tài khoản ngân hàng?",
+      "options": [
+        "Vì sự tiện lợi và an toàn, minh bạch",
+        "Vì sự tiện lợi, an toàn, minh bạch và giảm bớt nhân lực cho bộ máy kế toán",
+        "Vì nhà nước quy định phải trả lương qua tài khoản ngân hàng để minh bạch các khoản thanh toán",
+        "Vì nhanh chóng, bảo mật và an toàn và theo quy định của nhà nước"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tại sao lại xuất hiện lợi nhuận bình quân?",
+      "options": [
+        "Vì các ngành không cạnh tranh với nhau",
+        "Vì công nhân là yếu tố quyết định tỷ suất lợi nhuận",
+        "Vì lợi nhuận bình quân không không phụ thuộc giá trị thặng dư",
+        "Vì tư bản di chuyển tự do giữa các ngành để đạt tỷ suất lợi nhuận trung bình"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tăng tốc độ chu chuyển tư bản ảnh hưởng như thế nào đế tỷ suất lợi nhuận?",
+      "options": [
+        "Tỷ suất lợi nhuận sẽ chuyển thành lợi nhuận bình quân",
+        "Tỷ suất lợi nhuận không đổi",
+        "Tỷ suất lợi nhuận giảm",
+        "Tỷ suất lợi nhuận tăng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Đâu là hình thức trả lương phổ biến đối với công nhân dệt may ở nước ta hiện nay?",
+      "options": [
+        "Theo hình thức khoán việc",
+        "Theo tính chất phức tạp của công việc",
+        "Theo thời gian",
+        "Theo sản phẩm"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tại sao chi phí sản xuất lại không bao gồm giá trị thặng dư?",
+      "options": [
+        "Vì chi phí sản xuất chỉ liên quan đến tư bản bất biến",
+        "Vì giá trị thặng dư có được không cần đến chi phí sản xuất",
+        "Vì giá trị thặng dư là phần chênh lệch giữa giá trị hàng hóa và chi phí sản xuất",
+        "Vì chi phí sản xuất không cần sức lao động"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hàng năm, các doanh nghiệp thường dùng lợi nhuận thu được để trích lập quỹ đầu tư phát triển. Việc trích lập quỹ như vậy phản ánh nội dung nào trong học thuyết giá trị thặng dư của Các Mác?",
+      "options": [
+        "Chu chuyển tư bản",
+        "Tuần hoàn tư bản",
+        "Tích tụ tư bản",
+        "Tập trung tư bản"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao lợi tức ngân hàng là một phần của giá trị thặng dư?",
+      "options": [
+        "Vì doanh nghiệp vay vốn chia sẻ lợi nhuận bình quân từ giá trị thặng dư",
+        "Vì ngân hàng tự tạo ra giá trị thặng dư từ tiền gửi",
+        "Vì nguồn gốc giá trị thặng dư do vay vốn mà có được",
+        "Vì ngân hàng có được lợi nhuận từ trung gian cho vay và đi vay"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tại sao trong nông nghiệp Việt Nam hiện nay vẫn tồn tại địa tô chênh lệch?",
+      "options": [
+        "Vì đất đai không tạo ra giá trị thặng dư",
+        "Vì có sự khác biệt về màu mỡ của đất và đầu tư thâm canh",
+        "Vì giá thuê đất giá thấp nên hình thành địa tô chênh lệch",
+        "Vì địa tô chênh lệch do nhà nước quy định tùy theo địa phương"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tại sao các doanh nghiệp vừa và nhỏ ở Việt Nam hiện nay gặp nhiều khó khăn trong quá trình tích lũy tư bản?",
+      "options": [
+        "Vì họ tham gia nền kinh tế thị trường ở mức độ nhỏ",
+        "Vì giá trị thặng dư ít do năng suất lao động thấp và quy mô nhỏ",
+        "Vì họ ít đầu tư, trang bị máy móc thiết bị",
+        "Vì vốn chủ yếu đi vay nên không có nhiều lợi nhuận để tích lũy"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nếu doanh nghiệp kinh doanh thu được lợi nhuận bình quân nhỏ hơn lợi tức phải trả, điểu này sẽ dẫn đến kết quả gì?",
+      "options": [
+        "Doanh nghiệp được kéo dài thời gian trả lợi tức",
+        "Doanh nghiệp bị lỗ",
+        "Doanh nghiệp có lãi ít",
+        "Doanh nghiệp không phải trả lợi tức vì thua lỗ"
+      ],
+      "correct": 1
+    }
+  ]
+}

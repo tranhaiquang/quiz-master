@@ -1,0 +1,105 @@
+{
+  "name": "KTCT Mác - Lênin (Phần 3)",
+  "questions": [
+    {
+      "question": "Giá cả độc quyền có thể được phân thành:",
+      "options": [
+        "Giá cả độc quyền cao và giá cả độc quyền thấp.",
+        "Giá cả độc quyền cao và giá cả độc quyền siêu ngạch.",
+        "Giá cả độc quyền và giá cạnh tranh.",
+        "Giá cả độc quyền hoàn hảo và giá cả độc quyền không hoàn hảo."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Một trong những nguyên nhân chính dẫn đến sự hình thành độc quyền là:",
+      "options": [
+        "Chi phí sản xuất thấp, bóc lột lao động làm thuê nhiều hình thành các tổ chức độc quyền.",
+        "Sự phát triển của lực lượng sản xuất thúc đẩy sự hình thành các tổ chức độc quyền.",
+        "Sự phát triển của lực lượng sản xuất thúc đẩy gia nhập thị trường trên thế giới.",
+        "Sự phát triển của thị trường thúc đầy sự hình thành các tổ chức độc quyền."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nguyên nhân nào dẫn đến sự hình thành độc quyền nhà nước trong chủ nghĩa tư bản ?",
+      "options": [
+        "Sự cạnh tranh tự do giữa các công ty.",
+        "Sự phát triển của công nghệ thông tin.",
+        "Sự tích tụ và tập trung vốn càng lớn thì tích tụ và tập trung sản xuất càng cao, sinh ra những cơ cấu kinh tế to lớn đòi hỏi phải có một sự điều tiết từ một trung tâm đối với sản xuất và phân phối.",
+        "Sự tích tụ và tập trung vốn càng lớn thì tích tụ và tập trung sản xuất càng cao, sinh ra những cơ cấu kinh tế to lớn đòi hỏi phải có một sự điều tiết từ một trung tâm kinh tế lớn đối với các hoạt động của doanh nghiệp."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hình thức đầu tư thông qua việc cho một nước khác vay để thu lợi tức, mua cổ phần, cổ phiếu, trái phiếu, các giấy tờ có giá trị khác, quỹ đầu tư chứng khoán hay thông qua các định chế tài chính trung gian khác mà nhà đầu tư không trực tiếp tham gia quản lý hoạt động đầu tư được gọi là:",
+      "options": [
+        "Đầu tư trực tiếp",
+        "Đầu tư xuyên quốc gia",
+        "Đầu tư gián tiếp",
+        "Đầu tư ủy quyền"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tổ chức nào có quyền lực mạnh mẽ đứng sau các đảng phái, đóng vai trò kết nối về mặt nhân sự giữa tổ chức độc quyền và nhà nước?",
+      "options": [
+        "Các hội chủ chính trị.",
+        "Tổ chức liên hiệp quốc.",
+        "Các hội chủ xí nghiệp.",
+        "Các hội chủ lớn."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hình thức xuất khẩu tư bản nhằm xây dựng các xí nghiệp mới hoặc mua lại những xí nghiệp đang hoạt động ở nước nhận đầu tư, từ đó trực tiếp kinh doanh và thu lợi nhuận cao, biến chúng thành chi nhánh của \"công ty mẹ\" ở quốc gia gốc được gọi là gì?",
+      "options": [
+        "Đầu tư trực tiếp.",
+        "Đầu tư gián tiếp.",
+        "Đầu tư xuyên quốc gia.",
+        "Đầu tư đa quốc gia."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong suốt quá trình phát triển của nhân loại, lợi ích nào đóng vai trò quyết định trong việc thúc đẩy hoạt động của từng cá nhân, tổ chức và cả xã hội?",
+      "options": [
+        "Lợi ích vật chất",
+        "Lợi ích tinh thần",
+        "Lợi ích chính trị",
+        "Lợi ích xã hội"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong nền kinh tế thị trường, Nhà nước sử dụng công cụ nào để can thiệp nhằm đảm bảo sự hài hòa giữa các mối quan hệ lợi ích kinh tế trong xã hội?",
+      "options": [
+        "Nhà tù, trại giam",
+        "Các tập đoàn nhà nước",
+        "Các loại hình phạt hành chính",
+        "Công cụ giáo dục, pháp luật, hành chính, kinh tế."
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tổ chức nào đảm nhận vai trò đảm bảo quyền lợi cho người lao động trong doanh nghiệp?",
+      "options": [
+        "Đoàn thanh niên",
+        "Chi bộ",
+        "Công đoàn",
+        "Hội phụ nữ"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Mô hình liên kết giữa 4 nhà trong nông nghiệp: nhà nông - nhà doanh nghiệp - nhà khoa học nhà nước, hình thành nên:",
+      "options": [
+        "Lợi ích tập thể",
+        "Lợi ích nhóm",
+        "Nhóm lợi ích",
+        "Lợi ích nhà nước"
+      ],
+      "correct": 2
+    }
+  ]
+}
