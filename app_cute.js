@@ -483,17 +483,17 @@ function confettiRain(count) {
 
   function loadFromManifest(files) {
     if (files.length === 0) { applyImports([]); return; }
-    let discovered = [];
+    const results = new Array(files.length);
     let done = 0;
-    files.forEach(file => {
+    files.forEach((file, i) => {
       fetch('questions/' + file)
         .then(r => {
           if (!r.ok) throw new Error();
           return r.json();
         })
-        .then(data => { discovered.push({ file, data }); })
+        .then(data => { results[i] = { file, data }; })
         .catch(() => {})
-        .finally(() => { done++; if (done === files.length) applyImports(discovered); });
+        .finally(() => { done++; if (done === files.length) applyImports(results.filter(Boolean)); });
     });
   }
 
@@ -543,11 +543,19 @@ function confettiRain(count) {
   function applyImports(discovered) {
     // Empty discovery = fetch/manifest failure, not "user deleted all files" — keep existing quizzes instead of purging.
     if (discovered.length === 0) return;
-    const fileIds = new Set(discovered.map(d => 'q_' + d.file.replace(/\.json$/, '')));
-    state.quizzes = state.quizzes.filter(q => !q.id.startsWith('q_') || fileIds.has(q.id));
+    const order = new Map(discovered.map((d, i) => ['q_' + d.file.replace(/\.json$/, ''), i]));
+    const sortByManifest = () => {
+      state.quizzes.sort((a, b) => {
+        const oa = order.has(a.id) ? order.get(a.id) : Infinity;
+        const ob = order.has(b.id) ? order.get(b.id) : Infinity;
+        return oa - ob;
+      });
+    };
+    state.quizzes = state.quizzes.filter(q => !q.id.startsWith('q_') || order.has(q.id));
     const existing = new Set(state.quizzes.map(q => q.id));
     const toLoad = discovered.filter(d => !existing.has('q_' + d.file.replace(/\.json$/, '')));
     if (toLoad.length === 0) {
+      sortByManifest();
       saveState();
       renderDashboard();
       return;
@@ -563,7 +571,7 @@ function confettiRain(count) {
         });
       }
       done++;
-      if (done === toLoad.length) { saveState(); renderDashboard(); }
+      if (done === toLoad.length) { sortByManifest(); saveState(); renderDashboard(); }
     });
   }
 })();
