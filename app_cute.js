@@ -544,6 +544,7 @@ function confettiRain(count) {
     // Empty discovery = fetch/manifest failure, not "user deleted all files" — keep existing quizzes instead of purging.
     if (discovered.length === 0) return;
     const order = new Map(discovered.map((d, i) => ['q_' + d.file.replace(/\.json$/, ''), i]));
+    const byId = new Map(discovered.map(d => ['q_' + d.file.replace(/\.json$/, ''), d]));
     const sortByManifest = () => {
       state.quizzes.sort((a, b) => {
         const oa = order.has(a.id) ? order.get(a.id) : Infinity;
@@ -551,7 +552,14 @@ function confettiRain(count) {
         return oa - ob;
       });
     };
-    state.quizzes = state.quizzes.filter(q => !q.id.startsWith('q_') || order.has(q.id));
+    state.quizzes = state.quizzes
+      .filter(q => !q.id.startsWith('q_') || order.has(q.id))
+      .map(q => {
+        const d = byId.get(q.id);
+        if (!d) return q;
+        const qs = Array.isArray(d.data) ? d.data : (d.data.questions || []);
+        return qs.length ? { id: q.id, name: d.data.name || q.name, questions: qs } : q;
+      });
     const existing = new Set(state.quizzes.map(q => q.id));
     const toLoad = discovered.filter(d => !existing.has('q_' + d.file.replace(/\.json$/, '')));
     if (toLoad.length === 0) {
