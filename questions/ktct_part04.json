@@ -2,104 +2,504 @@
   "name": "KTCT Mác - Lênin (Phần 4)",
   "questions": [
     {
-      "question": "Theo Kinh tế chính trị Mác – Lênin, kinh tế thị trường phát triển qua các giai đoạn nào?",
+      "question": "Độc quyền nhà nước trong chủ nghĩa tư bản có đặc điểm như thế nào?",
       "options": [
-        "Kinh tế thị trường tự do, kinh tế thị trường sơ khai và kinh tế thị trường hiện đại",
-        "Kinh tế thị trường sơ khai, kinh tế thị trường hiện đại và kinh tế thị trường tự do",
-        "Kinh tế thị trường sơ khai, kinh tế thị trường tự do và kinh tế thị trường hiện đại",
-        "Kinh tế thị trường sơ khai, kinh tế thị trường tự do và kinh tế thị trường cận đại"
+        "Tăng sức mạnh của các tổ chức độc quyền, tăng vai trò can thiệp của nhà nước vào kinh tế, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước.",
+        "Giảm sức mạnh của các tổ chức độc quyền, tăng vai trò can thiệp của nhà nước vào kinh tế, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước.",
+        "Tăng sức mạnh của các tổ chức độc quyền, giảm vai trò can thiệp của nhà nước vào kinh tế, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước.",
+        "Giảm sức mạnh của các tổ chức độc quyền, giảm vai trò can thiệp của nhà nước vào kinh tế, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong chủ nghĩa tư bản, các hội chủ xí nghiệp có vai trò như thế nào khi trở thành lực lượng chính trị, kinh tế to lớn?",
+      "options": [
+        "Đối thủ cạnh tranh của tư bản độc quyền nhà nước.",
+        "Tiền thân của tư bản độc quyền nhà nước.",
+        "Chỗ dựa cho độc quyền nhà nước.",
+        "Không có vai trò cụ thể trong tư bản độc quyền nhà nước."
       ],
       "correct": 2
     },
     {
-      "question": "Theo Kinh tế chính trị Mác – Lênin, kinh tế thị trường phát triển qua mấy giai đoạn cơ bản?",
+      "question": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam với sự hoạt động kinh tế của các chủ thể, hướng tới góp phần xác lập một hệ giá trị toàn diện bao gồm:",
       "options": [
-        "Hai giai đoạn",
-        "Ba giai đoạn",
-        "Bốn giai đoạn",
-        "Năm giai đoạn"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Trong quan hệ sản xuất của nền kinh tế thị trường, địa vị của chủ thể kinh tế được quyết định bởi yếu tố nào?",
-      "options": [
-        "Quan hệ sở hữu về tư liệu sản xuất",
-        "Quan hệ phân phối sản phẩm",
-        "Quan hệ quản lý",
-        "Quan hệ kinh tế"
+        "Dân giàu nước mạnh, xã hội dân chủ, công bằng, văn minh.",
+        "Phát triển, bình đẳng, dân chủ, đoàn kết, văn minh",
+        "Dân giàu, tự chủ, tự do, công bằng, hiệu quả.",
+        "Dân biết, dân bàn, dân làm, dân kiểm tra, dân hưởng thụ."
       ],
       "correct": 0
     },
     {
-      "question": "Cuộc cách mạng công nghiệp nào sử dụng năng lượng nước và hơi nước để chuyển từ lao động thủ công sang lao động máy móc?",
+      "question": "Tại sao cần phải xử lý kịp thời các mâu thuẫn phát sinh từ lợi ích kinh tế?",
       "options": [
-        "Cách mạng công nghiệp lần thứ nhất",
-        "Cách mạng công nghiệp lần thứ hai",
-        "Cách mạng công nghiệp lần thứ ba",
-        "Cách mạng công nghiệp lần thứ tư"
+        "Vì mâu thuẫn là khách quan, nếu không được giải quyết sẽ ảnh hưởng trực tiếp đến động lực của các hoạt động kinh tế.",
+        "Vì mâu thuẫn là chủ quan, nếu không được giải quyết sẽ ảnh hưởng trực tiếp đến các hoạt động kinh kinh doanh.",
+        "Vì mâu thuẫn là khách quan, nếu không được giải quyết sẽ ảnh hưởng trực tiếp đến động lực của các hoạt động dịch vụ.",
+        "Vì mâu thuẫn là khách quan, nếu được giải quyết sẽ ảnh hưởng trực tiếp đến động lực của các hoạt động tiêu dùng."
       ],
       "correct": 0
     },
     {
-      "question": "Cuộc cách mạng công nghiệp nào sử dụng năng lượng điện và động cơ điện để tạo ra các dây chuyền sản xuất có tính chuyên môn hóa cao?",
+      "question": "Vì sao lợi ích cá nhân là cơ sở, nền tảng của các lợi ích khác?",
       "options": [
-        "Cách mạng công nghiệp lần thứ nhất",
-        "Cách mạng công nghiệp lần thứ hai",
-        "Cách mạng công nghiệp lần thứ ba",
-        "Cách mạng công nghiệp lần thứ tư"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Nội dung nào sau đây là biểu hiện của cuộc cách mạng công nghiệp lần thứ ba?",
-      "options": [
-        "Hệ thống mạng, máy tính cá nhân, thiết bị điện tử sử dụng công nghệ số",
-        "Sự xuất hiện các các công nghệ mới có tính đột phá về chất như trí tuệ nhân tạo, big data, in 3D",
-        "Những phát minh về công nghệ và sản phẩm mới được ra đời và phổ biến như điện, xăng dầu, động cơ đốt trong",
-        "Thực hiện cơ giới hóa sản xuất bằng việc sử dụng năng lượng nước và hơi nước"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Trong giai đoạn hiện nay, nhà nước ta khẳng định nền kinh tế nào được ưu tiên hàng đầu gắn liền với đẩy mạnh ứng dụng khoa học-công nghệ?",
-      "options": [
-        "Kinh tế thương nghiệp",
-        "Kinh tế tri thức",
-        "Kinh tế nông nghiệp",
-        "Kinh tế công nghiệp"
-      ],
-      "correct": 1
-    },
-    {
-      "question": "Việt Nam bắt đầu quá trình công nghiệp hóa khi các nước công nghiệp phát triển trên thế giới đang trong cuộc cách mạng công nghiệp nào?",
-      "options": [
-        "Cách mạng công nghiệp lần thứ nhất",
-        "Cách mạng công nghiệp lần thứ hai",
-        "Cách mạng công nghiệp lần thứ ba",
-        "Cách mạng công nghiệp lần thứ tư"
+        "Vì cá nhân cấu thành nên tập thể, giai cấp và tạo động lực thúc đẩy sự phát triển của xã hội.",
+        "Vì nhu cầu cơ bản, sống còn trước hết thuộc về cá nhân và là động lục thúc đẩy sự phát triển của xã hội.",
+        "Vì nhu cầu cơ bản, sống còn trước hết thuộc về cá nhân và cá nhân cấu thành nên tập thể, giai cấp, xã hội.",
+        "Vì cá nhân là nền tảng xã hội, sống còn trước hết thuộc về cá nhân và cá nhân cấu thành nên tập thể, giai cấp, xã hội."
       ],
       "correct": 2
     },
     {
-      "question": "Mô hình công nghiệp hóa nào ưu tiên phát triển công nghiệp nặng?",
+      "question": "Vì sao không có mô hình kinh tế thị trường chung cho mọi quốc gia và mọi giai đoạn phát triển?",
       "options": [
-        "Mô hình công nghiệp hóa kiểu Liên xô",
-        "Mô hình công nghiệp hóa cổ điển",
-        "Mô hình công nghiệp hóa Nhật Bản",
-        "Mô hình công nghiệp hóa các nước công nghiệp mới"
+        "Mỗi nền kinh tế thị trường vừa có những đặc trưng tất yếu không thể thiếu của nền kinh tế thị trường nói chung, vừa có những đặc trưng phản ánh điều kiện lịch sử, chính trị, kinh tế, xã hội của quốc gia đó.",
+        "Mỗi nền kinh tế thị trường vừa có những đặc trưng tất yếu không thể thiếu của nền kinh tế thị trường nói chung vừa có đặc trưng phản ánh điều kiện chính trị của quốc gia đó",
+        "Mỗi nền kinh tế thị trường vừa có những đặc trưng tất yếu không thể thiếu của nền kinh tế thị trường nói chung vừa có đặc trưng phản ánh điều kiện kinh tế của quốc gia đó",
+        "Mỗi nền kinh tế thị trường vừa có những đặc trưng tất yếu không thể thiếu của nền kinh tế thị trường vừa có đặc trưng phản ánh điều kiện xã hội của quốc gia đó."
       ],
       "correct": 0
     },
     {
-      "question": "Nội dung của phương pháp trừu tượng hóa khoa học là:",
+      "question": "Vì sao Đảng và nhà nước ta tạo điều kiện cho kinh tế tư nhân phát triển ?",
       "options": [
-        "Phân tích các hiện tượng kinh tế dựa trên cảm xúc và kinh nghiệm cá nhân",
-        "Tổng hợp tất cả các yếu tố kinh tế để xây dựng mô hình lý thuyết",
-        "Loại bỏ các yếu tố ngẫu nhiên để phát hiện bản chất và quy luật của đối tượng nghiên cứu",
-        "Nghiên cứu các quan hệ kinh tế bằng cách sử dụng thiết bị thí nghiệm"
+        "Vì kinh tế tư nhân chạy theo lợi nhuận tự phát, đây là động lực của sự tăng trưởng kinh tế",
+        "Vì kinh tế tư nhân phát triển tự phát theo các quy luật của thị trường nhằm tối đa hóa lợi nhuận.",
+        "Vì kinh tế tư nhân là động lực của sự phát triển kinh tế, tạo việc làm, đóng góp vào sự tăng trưởng của nền kinh tế",
+        "Vì kinh tế tư nhân góp phần tạo công ăn việc làm cho người dân"
       ],
       "correct": 2
+    },
+    {
+      "question": "Cuộc cách mạng công nghiệp lần thứ nhất có đặc trưng nào sau đây?",
+      "options": [
+        "Sử dụng năng lượng nước và hơi nước để cơ khí hóa sản xuất",
+        "Sử dụng năng lượng điện và động cơ điện để tạo ra dây chuyền sản xuất",
+        "Sử dụng công nghệ thông tin và máy tính để tự động hóa sản xuất",
+        "Liên kết thế giới thực và ảo để thực hiện sản xuất thông minh và hiệu quả"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao Việt Nam trong quá trình thực hiện công nghiệp hóa, hiện đại hóa đất nước cần phải thận trọng trong từng bước đi?",
+      "options": [
+        "Vì để tránh những tác động tiêu cực của cuộc cách mạng công nghiệp",
+        "Vì để quá trình công nghiệp hóa, hiện đại hóa diễn ra nhanh hơn",
+        "Vì để quá trình công nghiệp hóa, hiện đại hóa diễn ra sâu rộng trong nền kinh tế đất nước",
+        "Vì để nhằm đạt được các mục tiêu phát triển đất nước"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao trước tác động đa chiều của cuộc cách mạng công nghiệp lần thứ tư, Việt Nam cần xây dựng kịch bản ứng phó những tác động tiêu cực khi tiến hành công nghiệp hóa, hiện đại hóa đất nước?",
+      "options": [
+        "Vì sẽ giúp đất nước khai thác tốt các nguồn lực để phát triển đất nước",
+        "Vì sẽ giúp đất nước hạn chế thấp nhất những tác động tiêu cực của cách mạng công nghiệp lần thứ tư",
+        "Vì cách mạng công nghiệp lần thứ tư mang đến sự phát triển cho các quốc gia",
+        "Vì nền kinh tế của mỗi nước không có khả năng thích nghi với mọi sự thay đổi"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vì sao trong bối cảnh cách mạng công nghiệp lần thứ tư, Chính phủ phải thay đổi phương thức quản trị?",
+      "options": [
+        "Vì có sự hình thành “Chính phủ điện tử“",
+        "Vì cách mạng công nghiệp cần phải số hóa phương thức quản trị của chính phủ.",
+        "Vì khi có sự phát triển của công nghệ mới, sự hình thành hệ thống tin học hóa trong quản lý, dẫn đến cần thay đổi phương thức quản trị",
+        "Vì cách mạng công nghiệp đòi hỏi Chính phủ phải thay đổi phương thức quản trị ngành công nghiệp"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao cuộc cách mạng công nghiệp lần thứ tư tác động và làm thay đổi thể chế quản lý kinh doanh ở các doanh nghiệp nhà nước?",
+      "options": [
+        "Vì cách mạng công nghiệp dẫn đến daonh nghiệp phải cải tiến quản lý sản xuất, thay đổi hình thức tổ chức doanh nghiệp",
+        "Vì khi có cách mạng công nghiệp diễn ra thì nó làm mọi thứ phải thay đổi theo",
+        "Vì cách mạng công nghiệp lần thứ tư đòi hỏi số hóa hoạt động sản xuất kinh doanh.",
+        "Vì cách mạng công nghiệp lần thứ tư đòi hỏi quản lý sản xuất phải thay đổi cho phù hợp."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Chính phủ Việt Nam đã có những chính sách xã hội nào để đảm bảo công bằng xã hội trước những tác động tiêu cực của cách mạng công nghiệp lần thứ tư?",
+      "options": [
+        "Nhà nước thực hiện chính sách hỗ trợ người khuyết tật, tăng thu nhập cho các hộ gia đình.",
+        "Nhà nước điều chỉnh mức lương cơ bản, tăng tuổi nghỉ hưu cho người lao động",
+        "Nhà nước điều chỉnh chính sách phân phối thu nhập và an sinh xã hội",
+        "Nhà nước giảm tỷ lệ thất nghiệp và trợ cấp xã hội."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao các chính sách kinh tế được ban hành không phù hợp với các quy luật kinh tế?",
+      "options": [
+        "Con người không nhận thức được sự tồn tại của các quy luật kinh tế khách quan.",
+        "Con người hiểu sai về thực trạng kinh tế và các quy luật kinh tế",
+        "Số liệu thu thập không chính xác và chịu tác động từ các quan điểm chính trị.",
+        "Quy luật kinh tế khách quan quá phức tạp và khó để dự đoán."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Kinh tế chính trị Mác – Lênin, vì sao lợi nhuận không chỉ đến từ thương mại như chủ nghĩa trọng thương quan niệm?",
+      "options": [
+        "Vì chính sách nhà nước điều tiết hoạt động thương mại",
+        "Vì công nghệ hiện đại thay đổi cách thức trao đổi hàng hóa",
+        "Vì sản xuất đóng vai trò quyết định trong việc tạo ra giá trị",
+        "Vì lợi nhuận chủ yếu dựa trên sự cạnh tranh thị trường"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao chủ nghĩa trọng thương không giải thích được đầy đủ thực tiễn kinh tế thời kỳ tư bản sơ khai?",
+      "options": [
+        "Vì chỉ tập trung vào sản xuất nông nghiệp mà bỏ qua thương mại",
+        "Vì nhấn mạnh vai trò của sản xuất trong việc tạo ra lợi nhuận",
+        "Vì lý giải lợi nhuận dựa trên mua rẻ bán đắt mà thiếu cơ sở khoa học",
+        "Vì không quan tâm đến các quan hệ xã hội trong nền kinh tế"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Dưới góc độ lý luận, vì sao chủ nghĩa trọng nông lại đề cao vai trò của lĩnh vực sản xuất nông nghiệp?",
+      "options": [
+        "Bởi vì chỉ có nông nghiệp mới tạo ra sản phẩm thuần túy, các ngành khác không có những lợi thế này.",
+        "Bởi chỉ có nông nghiệp mới tạo ra được sản phẩm thuần túy.",
+        "Bởi vì dân số tăng nhanh, lương thực ngày càng khan hiếm nên nông nghiệp trở nên quan trọng hơn.",
+        "Bởi vì nông nghiệp là ngành quan trọng nhất tạo ra của cải vật chất cho xã hội"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao nói khi xuất hiện hệ thống lý luận của Adam Smith thì kinh tế chính trị mới chính thức trở thành môn khoa học?",
+      "options": [
+        "Vì Adam Smith là người đầu tiên đề xuất khái niệm “Kinh tế chính trị”.",
+        "Vì Adam Smith đã xác định đúng đối tượng nghiên cứu của kinh tế chính trị, liên kết khái niệm đó với các nhà lập pháp và chính trị gia.",
+        "Vì Adam Smith đã tiếp thu, hoàn thiện và mở rộng các kết quả từ trường phái trọng thương và trọng nông.",
+        "Vì Adam Smith đã thiết lập các khái niệm và phạm trù để phân tích có hệ thống nền sản xuất tư bản chủ nghĩa."
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hiện nay, mức lạm phát thường được đo lường thông qua chỉ số nào?",
+      "options": [
+        "Chỉ số INDEX",
+        "Chỉ số giá trị trao đổi.",
+        "Chỉ số giá trị.",
+        "Chỉ số CPI"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hiện nay, việc trao đổi tiền tệ giữa hai quốc gia cần căn cứ yếu tố nào?",
+      "options": [
+        "Quy định của ngân hàng nhà nước Việt Nam",
+        "Tỷ giá của đồng USD",
+        "Tỷ giá trao đổi giữa hai đồng tiền",
+        "Tương quan sức mạnh kinh tế của hai quốc gia"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thị trường gắn kết nền kinh tế quốc gia với nền kinh tế thế giới vì:",
+      "options": [
+        "Tạo ra quan hệ sản xuất tự cấp tự túc",
+        "Loại bỏ sự cạnh tranh giữa các quốc gia",
+        "Kết nối các quan hệ kinh tế trong và ngoài nước thông qua trao đổi",
+        "Không cần sự tham gia của tiền tệ và tự vận động theo quy luật"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Theo Các Mác, vàng lại trở thành vật ngang giá chung phố biến vì:",
+      "options": [
+        "Nó có giá trị tự nhiên không cần lao động và được xã hội công nhận",
+        "Nó được xã hội công nhận và có giá trị do lao động tạo ra",
+        "Nó không tham gia trao đổi hàng hóa",
+        "Nó chỉ dùng để cất trữ mà không lưu thông"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vì sao hàng hóa phải có hai thuộc tính là giá trị sử dụng và giá trị?",
+      "options": [
+        "Để đáp ứng nhu cầu cá nhân mà không cần trao đổi",
+        "Để giảm giá cả hàng hóa trên thị trường",
+        "Để tăng năng suất lao động của người sản xuất",
+        "Để tham gia trao đổi trên thị trường"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tổng cục thống kê Việt Nam công bố chỉ số CPI như thế nào?",
+      "options": [
+        "Theo tháng và theo quý",
+        "Theo quý và theo năm",
+        "Theo năm",
+        "Theo tháng, quý và năm"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nếu căn cứ vào tính chất và cơ chế vận hành, thị trường ở Việt Nam hiện nay được xếp là loại hình thị trường nào?",
+      "options": [
+        "Thị trường độc quyền nhóm",
+        "Thị trường cạnh tranh hoàn hảo",
+        "Thị trường có điều tiết",
+        "Thị trường độc quyền hoàn toàn"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao lao động cụ thể tạo ra giá trị sử dụng?",
+      "options": [
+        "Vì nó là lao động hao phí sức lực nói chung nên tạo ra giá trị sử dụng và giá trị.",
+        "Vì nó sản xuất sản phẩm dưới hình thức cụ thể của những nghề nghiệp chuyên môn nhất định",
+        "Vì nó hàng hóa cần có hai thuộc tính giá trị sử dụng và giá trị nên lao động tạo ra hai thuộc tính này.",
+        "Vì nó chỉ tạo ra giá trị mà không tạo giá trị sử dụng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vì sao các sàn giao dịch chứng khoán (như HOSE) ở Việt Nam đóng vai trò quan trọng trong kinh tế hiện đại?",
+      "options": [
+        "Vì chúng không liên quan đến sản xuất hàng hóa",
+        "Vì chúng là chủ thể trung gian kết nối cung cầu nguồn vốn có hiệu quả",
+        "Vì chúng chỉ phục vụ lợi ích cá nhân",
+        "Vì chúng không chịu ảnh hưởng của quy luật kinh tế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vì sao người tiêu dùng có vai trò định hướng sản xuất?",
+      "options": [
+        "Vì họ sản xuất hàng hóa để bán trên thị trường",
+        "Vì nhu cầu của họ ảnh hưởng đến quyết định sản xuất",
+        "Vì họ điều tiết giá cả thị trường",
+        "Vì họ quản lý các chủ thể trung gian"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo kinh tế chính trị Mác – Lênin, vì sao dịch vụ là hàng hóa vô hình?",
+      "options": [
+        "Vì nó không cần lao động để sản xuất",
+        "Vì nó chỉ phục vụ sản xuất, không phục vụ tiêu dùng và không cất trữ được",
+        "Vì nó cũng do lao động tạo ra, thỏa mãn nhu cầu nhưng không cất trữ được",
+        "Vì nó không có giá trị sử dụng cho xã hội"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Ở Việt Nam, cơ quan nào chịu trách nhiệm tính toán tiền lương tối thiểu hàng năm?",
+      "options": [
+        "Quốc hội",
+        "Chính phủ",
+        "Bộ Lao động thương binh và xã hội",
+        "Hội đồng tiền lương quốc gia"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vì sao các doanh nghiệp Việt Nam hiện nay thường áp dụng hình thức trả lương qua tài khoản ngân hàng?",
+      "options": [
+        "Vì sự tiện lợi và an toàn, minh bạch",
+        "Vì sự tiện lợi, an toàn, minh bạch và giảm bớt nhân lực cho bộ máy kế toán",
+        "Vì nhà nước quy định phải trả lương qua tài khoản ngân hàng để minh bạch các khoản thanh toán",
+        "Vì nhanh chóng, bảo mật và an toàn và theo quy định của nhà nước"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tại sao lại xuất hiện lợi nhuận bình quân?",
+      "options": [
+        "Vì các ngành không cạnh tranh với nhau",
+        "Vì công nhân là yếu tố quyết định tỷ suất lợi nhuận",
+        "Vì lợi nhuận bình quân không không phụ thuộc giá trị thặng dư",
+        "Vì tư bản di chuyển tự do giữa các ngành để đạt tỷ suất lợi nhuận trung bình"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tăng tốc độ chu chuyển tư bản ảnh hưởng như thế nào đế tỷ suất lợi nhuận?",
+      "options": [
+        "Tỷ suất lợi nhuận sẽ chuyển thành lợi nhuận bình quân",
+        "Tỷ suất lợi nhuận không đổi",
+        "Tỷ suất lợi nhuận giảm",
+        "Tỷ suất lợi nhuận tăng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Đâu là hình thức trả lương phổ biến đối với công nhân dệt may ở nước ta hiện nay?",
+      "options": [
+        "Theo hình thức khoán việc",
+        "Theo tính chất phức tạp của công việc",
+        "Theo thời gian",
+        "Theo sản phẩm"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tại sao chi phí sản xuất lại không bao gồm giá trị thặng dư?",
+      "options": [
+        "Vì chi phí sản xuất chỉ liên quan đến tư bản bất biến",
+        "Vì giá trị thặng dư có được không cần đến chi phí sản xuất",
+        "Vì giá trị thặng dư là phần chênh lệch giữa giá trị hàng hóa và chi phí sản xuất",
+        "Vì chi phí sản xuất không cần sức lao động"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hàng năm, các doanh nghiệp thường dùng lợi nhuận thu được để trích lập quỹ đầu tư phát triển. Việc trích lập quỹ như vậy phản ánh nội dung nào trong học thuyết giá trị thặng dư của Các Mác?",
+      "options": [
+        "Chu chuyển tư bản",
+        "Tuần hoàn tư bản",
+        "Tích tụ tư bản",
+        "Tập trung tư bản"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao lợi tức ngân hàng là một phần của giá trị thặng dư?",
+      "options": [
+        "Vì doanh nghiệp vay vốn chia sẻ lợi nhuận bình quân từ giá trị thặng dư",
+        "Vì ngân hàng tự tạo ra giá trị thặng dư từ tiền gửi",
+        "Vì nguồn gốc giá trị thặng dư do vay vốn mà có được",
+        "Vì ngân hàng có được lợi nhuận từ trung gian cho vay và đi vay"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tại sao trong nông nghiệp Việt Nam hiện nay vẫn tồn tại địa tô chênh lệch?",
+      "options": [
+        "Vì đất đai không tạo ra giá trị thặng dư",
+        "Vì có sự khác biệt về màu mỡ của đất và đầu tư thâm canh",
+        "Vì giá thuê đất giá thấp nên hình thành địa tô chênh lệch",
+        "Vì địa tô chênh lệch do nhà nước quy định tùy theo địa phương"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tại sao các doanh nghiệp vừa và nhỏ ở Việt Nam hiện nay gặp nhiều khó khăn trong quá trình tích lũy tư bản?",
+      "options": [
+        "Vì họ tham gia nền kinh tế thị trường ở mức độ nhỏ",
+        "Vì giá trị thặng dư ít do năng suất lao động thấp và quy mô nhỏ",
+        "Vì họ ít đầu tư, trang bị máy móc thiết bị",
+        "Vì vốn chủ yếu đi vay nên không có nhiều lợi nhuận để tích lũy"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nếu doanh nghiệp kinh doanh thu được lợi nhuận bình quân nhỏ hơn lợi tức phải trả, điểu này sẽ dẫn đến kết quả gì?",
+      "options": [
+        "Doanh nghiệp được kéo dài thời gian trả lợi tức",
+        "Doanh nghiệp bị lỗ",
+        "Doanh nghiệp có lãi ít",
+        "Doanh nghiệp không phải trả lợi tức vì thua lỗ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tỷ suất lợi nhuận có xu hướng giảm trong một số ngành công nghiệp lạc hậu ( như dệt may) vì:",
+      "options": [
+        "Công nhân không tạo ra giá trị thặng dư",
+        "Các ngành này mức độ cạnh tranh ít",
+        "Cấu tạo hữu cơ tư bản cao và chu chuyển tư bản chậm",
+        "Tỷ suất lợi nhuận không liên quan đến năng suất lao động"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hiện nay, tại các đô thị lớn, nhu cầu thuê mặt bằng của các thương hiệu lớn như FPT, Thế giới di động,…đang tăng cao. Theo lý luận địa tô của Các Mác, giá cả cho thuê phụ thuộc vào yếu tố nào?",
+      "options": [
+        "Phụ thuộc vào độ nổi tiếng của thương hiệu đi thuê",
+        "Phụ thuộc vào vị trí mặt bằng và mật độ dân cư nơi thuê",
+        "Phụ thuộc vào mật độ dân cư nơi thuê",
+        "Phụ thuộc vào giá cả quy định của nhà nước đối với mặt bằng cho thuê"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Cuộc khủng hoảng kinh tế năm 1873 trong toàn bộ thế giới tư bản chủ nghĩa làm phá sản hàng loạt các doanh nghiệp vừa và nhỏ, các doanh nghiệp lớn muốn tiếp tục tồn tại và phát triển thì phải thực hiện thực hiện biện pháp nào?",
+      "options": [
+        "Thúc đẩy nhanh quá trình tích tụ",
+        "Thúc đẩy nhanh quá trình tập trung sản xuất",
+        "Tăng cường khai thác giá trị thặng dư",
+        "Thúc đẩy nhanh quá trình tích tụ và tập trung sản xuất"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vì sao nói độc quyền không thủ tiêu cạnh tranh, trái lại, độc quyền làm cho cạnh tranh trở nên đa dạng, gay gắt hơn?",
+      "options": [
+        "Vì bên cạnh sự cạnh tranh giữa các chủ thể sản xuất kinh doanh nhỏ và vừa còn có thêm sự cạnh tranh giữa các tổ chức độc quyền với nhau.",
+        "Vì sự cạnh tranh giữa các chủ thể sản xuất kinh doanh trong xã hội ngày càng gay gắt.",
+        "Vì bên cạnh sự cạnh tranh của nhà nước có thêm sự cạnh tranh giữa các tổ chức độc quyền với nhauVì sự cạnh tranh giữa các tổ chức độc quyền gay gắt.",
+        "Vì bên cạnh sự cạnh tranh giữa các chủ thể kinh tế có thêm sự cạnh tranh giữa các tổ chức độc quyền với nhau"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi chủ nghĩa tư bản thực hiện xã hội hóa sản xuất sẽ dẫn đến kết quả gì?",
+      "options": [
+        "Thúc đẩy quá trình xã hội hóa sản xuất cả về chiều rộng và chiều sâu",
+        "Thúc đẩy quá trình tư nhân hóa sản xuất cả về chiều rộng và chiều sâu",
+        "Kìm hãm quá trình xã hội hóa sản xuất cả về chiều rộng và chiều sâu",
+        "Thúc đẩy và kìm hãm quá trình xã hội hóa sản xuất cả về chiều rộng và chiều cao"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tại sao mục đích của nền sản xuất tư bản chủ nghĩa chủ yếu tập trung vào lợi ích của thiểu số giai cấp tư sản?",
+      "options": [
+        "Vì cơ sở kinh tế của chủ nghĩa tư bản dựa trên chế độ công hữu về tư liệu sản xuất",
+        "Vì cơ sở kinh tế của chủ nghĩa tư bản dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất",
+        "Vì cơ sở văn hóa - xã hội của chủ nghĩa tư bản dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất",
+        "Vì cơ sở chính trị của chủ nghĩa tư bản là dựa trên sự dối trá về quyền dân chủ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Khi sự mở rộng của các liên minh độc quyền quốc tế gặp phải rào cản quốc gia và xung đột lợi ích với các đối thủ trên thị trường toàn cầu, nhà nước tư sản sẽ xử lý như thế nào?",
+      "options": [
+        "Điều tiết các quan hệ chính trị và kinh tế trong nước",
+        "Điều tiết các quan hệ chính trị quốc tế",
+        "Điều tiết các quan hệ chính trị và kinh tế quốc tế",
+        "Điều tiết các quan hệ kinh tế quốc tế"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao khoa học kỹ thuật phát triển, tác động của các quy luật kinh tế thị trường thì các doanh nghiệp thường chọn xu hướng tích tụ, tập trung sản xuất?",
+      "options": [
+        "Vì các doanh nghiệp muốn tồn tại và phát triển, giành ưu thế cạnh tranh",
+        "Vì các doanh nghiệp muốn tập trung sản xuất, giành ưu thế cạnh tranh trên thị trường",
+        "Vì các doanh nghiệp muốn tồn tại và phát triền nên nên họ tập trung sản xuất",
+        "Vì các doanh nghiệp muốn tập trung sản xuất quy mô lớn để giành ưu thế cạnh tranh"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nước ta thực hiện Luật thuế thu nhập cá nhân nhằm mục đích gì?",
+      "options": [
+        "Tăng nguồn thu cho ngân sách nhà nước và thực hiện chính sách an sinh xã hội",
+        "Tăng nguồn thu cho ngân sách nhà nước và điều tiết thu nhập",
+        "Tăng nguồn thu cho ngân sách nhà nước và dùng để phân phối lại cho các đối tượng có thu nhập thấp hơn",
+        "Tăng nguồn thu cho ngân sách nhà nước và dùng để thực hiện chính sách phúc lợi xã hội"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong nền kinh tế thị trường hiện nay nhà nước cần làm gì để bảo vệ lợi ích hợp pháp của các chủ thể kinh tế?",
+      "options": [
+        "Tạo môi trường chính trị ổn định, phát triển, văn minh, xây dựng hệ thống pháp luật đồng bộ",
+        "Xây dựng hệ thống pháp luật đầy đủ, đồng bộ nhất là pháp luật liên quan đến sở hữu",
+        "Xây dựng kết cấu hạ tầng kinh tế, chính trị, pháp luật đồng bộ.",
+        "Xây dựng môi trường văn hóa phù hợp, văn minh, phát triển."
+      ],
+      "correct": 1
     }
   ]
 }

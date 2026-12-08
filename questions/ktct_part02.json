@@ -2,104 +2,504 @@
   "name": "KTCT Mác - Lênin (Phần 2)",
   "questions": [
     {
-      "question": "Các Mác định nghĩa giá trị thặng dư là:",
+      "question": "Nền kinh tế thị trường có ưu thế:",
       "options": [
-        "Là giá trị mới do lao động tạo ra vượt quá giá trị sức lao động",
-        "Là giá trị tư liệu sản xuất chuyển vào sản phẩm",
-        "Là giá trị sử dụng của hàng hóa trên thị trường",
-        "Là giá trị tiền công mà nhà tư bản trả cho công nhân"
+        "Tạo động lực sáng tạo cho các chủ thể kinh tế",
+        "Không có sự phân hóa giàu nghèo",
+        "Loại bỏ hoàn toàn nguy cơ khủng hoảng",
+        "Không cần sự điều tiết của nhà nước"
       ],
       "correct": 0
     },
     {
-      "question": "Công thức nào là công thức chung của tư bản?",
+      "question": "Cạnh tranh trong nội bộ ngành là:",
       "options": [
-        "H-T-H",
-        "T-H-T’",
-        "T-T-H",
-        "H-H-T"
+        "Ganh đua giữa các chủ thể trong cùng một ngành",
+        "Ganh đua giữa các ngành sản xuất khác nhau",
+        "Hợp tác giữa các doanh nghiệp trong cùng ngành",
+        "Sự di chuyển nguồn lực giữa các quốc gia"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Quy luật lưu thông tiền tệ yêu cầu:",
+      "options": [
+        "Lượng tiền phải cao hơn nhu cầu sản xuất",
+        "Lượng tiền lưu thông phải phù hợp với lưu thông hàng hóa",
+        "Lượng tiền không liên quan đến hàng hóa",
+        "Lượng tiền chỉ phục vụ thanh toán quốc tế"
       ],
       "correct": 1
     },
     {
-      "question": "Theo Các Mác, điều kiện nào để sức lao động trở thành hàng hóa?",
+      "question": "Quy luật cung cầu điều tiết mối quan hệ giữa:",
       "options": [
-        "Người lao động có đủ tư liệu sản xuất và được tự do về thân thể",
-        "Người lao động được tự do về thân thể và không có đủ tư liệu sản xuất cần thiết để nuôi sống bản thân",
-        "Người lao động được tự do về thân thể và muốn bán sức lao động của mình",
-        "Người lao động được tự do về thân thể và phải ký hợp đồng lao động"
+        "Sản xuất và tiêu dùng hàng hóa",
+        "Lao động cụ thể và lao động trừu tượng",
+        "Cung và cầu trên thị trường",
+        "Năng suất lao động và cường độ lao động"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
-      "question": "Lợi tức là:",
+      "question": "Chức năng phương tiện lưu thông của tiền là:",
       "options": [
-        "Phần giá trị tư liệu sinh hoạt của công nhân",
-        "Phần giá trị thặng dư do máy móc tạo ra",
-        "Phần lợi nhuận mà nhà tư bản thương nghiệp thu được",
-        "Phần lợi nhuận bình quân mà người đi vay trả cho người cho vay"
+        "Đo lường giá trị của hàng hóa",
+        "Thanh toán các khoản nợ quốc tế",
+        "Dự trữ tiền cho lưu thông",
+        "Làm trung gian trong trao đổi hàng hóa"
       ],
       "correct": 3
     },
     {
-      "question": "Tỷ suất giá trị thặng dư được tính như thế nào?",
+      "question": "Cường độ lao động là:",
       "options": [
-        "Tỷ lệ giữa giá trị thặng dư và tư bản bất biến",
-        "Tỷ lệ giữa giá trị thặng dư và tư bản khả biến",
-        "Tỷ lệ giữa giá trị hàng hóa và chi phí sản xuất",
-        "Tỷ lệ giữa lợi nhuận và tư bản cố định"
+        "Năng lực sản xuất của người lao động",
+        "Số lượng sản phẩm được tiêu thụ trên thị trường",
+        "Mức độ khẩn trương, tích cực của lao động trong sản xuất",
+        "Thời gian lao động xã hội cần thiết để sản xuất"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vai trò của nhà nước trong kinh tế thị trường là:",
+      "options": [
+        "Sản xuất hàng hóa để cạnh tranh với doanh nghiệp",
+        "Quản lý kinh tế và khắc phục khuyết tật của thị trường",
+        "Tiêu dùng hàng hóa để định hướng sản xuất",
+        "Làm trung gian kết nối cung và cầu"
       ],
       "correct": 1
     },
     {
-      "question": "Theo Các Mác, lợi nhuận được xác định như thế nào?",
+      "question": "Đặc trưng nào sau đây là đặc trưng phổ biến của nền kinh tế thị trường?",
       "options": [
-        "Chênh lệch giữa giá trị hàng hóa và chi phí sản xuất",
-        "Giá trị tư liệu sản xuất chuyển vào sản phẩm",
-        "Giá trị sức lao động mà công nhân tạo ra",
-        "Giá trị tiền công trả cho công nhân"
-      ],
-      "correct": 0
-    },
-    {
-      "question": "Theo Các Mác, bản chất của tiền công là:",
-      "options": [
-        "Giá trị mà nhà tư bản trả vượt quá sức lao động",
-        "Giá trị tư liệu sản xuất chuyển vào sản phẩm",
-        "Giá cả của hàng hóa sức lao động",
-        "Giá trị lợi nhuận mà nhà tư bản thu được"
+        "Không có sự tham gia của nhà nước",
+        "Chỉ có một hình thức sở hữu duy nhất",
+        "Giá cả được hình thành theo nguyên tắc thị trường",
+        "Không có cạnh tranh giữa các chủ thể"
       ],
       "correct": 2
     },
     {
-      "question": "Tư bản bất biến là:",
+      "question": "Theo Các Mác, chi phí sản xuất là:",
       "options": [
-        "Bộ phận tư bản dùng để mua sức lao động và không thay đổi trong quá trình sản xuất",
-        "Bộ phận tư bản tạo ra giá trị thặng dư trong quá trình sản xuất",
-        "Bộ phận tư bản chuyển nguyên vẹn vào sản phẩm trong quá trình sản xuất",
-        "Bộ phận tư bản thay đổi giá trị trong quá trình sản xuất"
+        "Tổng giá trị hàng hóa bán ra trên thị trường",
+        "Giá trị máy móc cố định trong sản xuất",
+        "Giá trị thặng dư mà nhà tư bản thu được",
+        "Giá trị bù lại tư liệu sản xuất và sức lao động đã sử dụng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Theo Các Mác, bộ phận nào là tư bản khả biến ?",
+      "options": [
+        "Tiền công",
+        "Nguyên vật liệu",
+        "Nhà xưởng",
+        "Máy móc, nguyên vật liệu"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Thời gian lao động tất yếu là:",
+      "options": [
+        "Thời gian cần thiết để tái sản xuất giá trị sức lao động",
+        "Thời gian công nhân làm việc vượt quá hợp đồng",
+        "Thời gian lao động không tạo ra giá trị mới",
+        "Thời gian nhà tư bản quản lý sản xuất"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nguồn gốc của giá trị thặng dư là:",
+      "options": [
+        "Do mua rẻ bán đắt trên thị trường",
+        "Do hao phí sức lao động của công nhân",
+        "Do máy móc tạo ra giá trị mới",
+        "Do giá trị tự nhiên của tư liệu sản xuất"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Giá trị của sức lao động được đo bằng:",
+      "options": [
+        "Giá trị tư liệu sinh hoạt cần thiết để tái sản xuất sức lao động",
+        "Giá trị tư liệu sinh hoạt để nuôi người công nhân và con cái của họ",
+        "Giá trị tư liệu sinh hoạt để đào tạo người lao động",
+        "Tiền lương tối thiểu của người công nhân"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Địa tô tư bản chủ nghĩa là:",
+      "options": [
+        "Phần giá trị sức lao động trong nông nghiệp",
+        "Phần lợi nhuận từ việc mua bán đất đai",
+        "Phần giá trị thặng dư mà nhà tư bản nông nghiệp trả cho địa chủ",
+        "Phần chi phí sản xuất trong nông nghiệp"
       ],
       "correct": 2
     },
     {
-      "question": "Tích lũy tư bản là:",
+      "question": "Bộ phận nào là tư bản khả biến?",
       "options": [
-        "Là quá trình chuyển hóa giá trị thặng dư thành tư bản phụ thêm",
-        "Là quá trình sử dụng toàn bộ giá trị thặng dư cho tiêu dùng cá nhân",
-        "Là quá trình giảm quy mô sản xuất của các nhà tư bản",
-        "Là không sử dụng sức lao động trong sản xuất, chỉ sử dụng vốn tích lũy"
+        "Bộ phận tư bản dùng để mua tư liệu sản xuất",
+        "Bộ phận tư bản dùng để mua sức lao động",
+        "Bộ phận tư bản không tham gia sản xuất",
+        "Bộ phận tư bản cố định trong sản xuất"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Giá trị thặng dư tuyệt đối là:",
+      "options": [
+        "Giá trị thặng dư thu được do kéo dài ngày lao động",
+        "Giá trị thặng dư thu được do tăng năng suất lao động",
+        "Giá trị thặng dư thu được do giảm chi phí sản xuất",
+        "Giá trị thặng dư thu được do giảm giá trị sức lao động"
       ],
       "correct": 0
     },
     {
-      "question": "Khái niệm \"độc quyền\" trong Kinh tế chính trị Mác-Lênin được định nghĩa là:",
+      "question": "Các Mác định nghĩa tư bản là:",
       "options": [
-        "Liên minh giữa các doanh nghiệp lớn, có khả năng thâu tóm việc sản xuất và tiêu thụ một số loại hàng hoá, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao.",
-        "Liên minh giữa các doanh nghiệp lớn, nắm trong tay phần lớn hàng hoá và việc tiêu thụ, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền cao.",
-        "Liên minh giữa các doanh nghiệp lớn, nắm trong tay phần lớn việc sản xuất mốt số loại hàng hoá, có khả năng định ra giá cả độc quyền.",
-        "Liên minh giữa các doanh nghiệp lớn, có khả năng định ra giá cả độc quyền, nhằm thu lợi nhuận độc quyền."
+        "Là giá trị không liên quan đến sản xuất",
+        "Là giá trị mang lại giá trị thặng dư",
+        "Là giá trị cố định trong sản xuất",
+        "Là giá trị chỉ dùng để tiêu dùng cá nhân"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Ý nghĩa của tỷ suất lợi nhuận là:",
+      "options": [
+        "Phản ánh quy mô của kinh doanh",
+        "Phản ánh mức doanh lợi đầu tư tư bản",
+        "Phản ánh quy mô giá trị thặng dư thu được",
+        "Phản ánh quy mô lợi nhuận"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong phương pháp sản xuất giá trị thặng dư tương đối, nhà tư bản dùng cách gì để hạ thấp giá trị sức lao động?",
+      "options": [
+        "Hạ thấp tiền công",
+        "Giảm năng suất lao động trong các ngành sản xuất tư liệu sản xuất",
+        "Tăng năng suất lao động trong các ngành sản xuất tư liệu sinh hoạt",
+        "Tăng năng suất lao động trong các ngành sản xuất tư liệu sản xuất"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Để thực hiện tái sản xuất mở rộng, nhà tư bản phải biến một bộ phận giá trị thặng dư thành:",
+      "options": [
+        "Tư bản bất biến và tư bản cố định phụ thêm",
+        "Tư bản khả biến phụ thêm và tư bản cố định phụ thêm",
+        "Tư bản bất biến và tư bản khả biến phụ thêm",
+        "Tư bản cố định phụ thêm"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Về mặt lượng, mối quan hệ giữa chi phí sản xuất và giá trị của hàng hóa như thế nào?",
+      "options": [
+        "Chi phí sản xuất bằng giá trị hàng hóa",
+        "Chi phí sản xuất lớn hơn giá trị hàng hóa",
+        "Chi phí sản xuất nhỏ hơn giá trị hàng hóa",
+        "Chi phí sản xuất bằng hoặc nhỏ hơn giá trị hàng hóa"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thu nhập của người cho vay được gọi là:",
+      "options": [
+        "Lợi nhuận",
+        "Cổ tức",
+        "Địa tô",
+        "Lợi tức"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hàng hóa sức lao động khi được sử dụng sẽ tạo ra lượng giá trị mới như thế nào?",
+      "options": [
+        "Lớn hơn giá trị bản thân nó",
+        "Bằng giá trị bản thân nó.",
+        "Nhỏ hơn giá trị bản thân nó.",
+        "Lớn hơn giá trị sử dụng bản thân nó."
       ],
       "correct": 0
+    },
+    {
+      "question": "Tốc độ chu chuyển tư bản được tính như thế nào?",
+      "options": [
+        "Số vòng chu chuyển của tư bản trong thời gian 1 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 3 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 6 tháng",
+        "Số vòng chu chuyển của tư bản trong thời gian 12 tháng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi tích tụ và tập trung trong lĩnh vực ngân hàng phát triển đến mức độ cao sẽ dẫn đến kết quả như thế nào?",
+      "options": [
+        "Hình thành các tổ chức độc quyền công nghiệp",
+        "Hình thành các tổ chức độc quyền trong ngân hàng",
+        "Hình thành một ngân hàng độc quyền quốc gia",
+        "Hình thành một ngân hàng độc quyền xuyên quốc gia"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Độc quyền nhà nước trong chủ nghĩa tư bản hình thành nhằm phục vụ lợi ích của:",
+      "options": [
+        "Các tổ chức độc quyền tư nhân và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các tổ chức độc quyền nhà nước và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các tổ chức độc quyền lớn và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+        "Các doanh nghiệp tư nhân lớn để tiếp tục duy trì, phát triển chủ nghĩa tư bản."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Mục đích của hình thức tổ chức độc quyền Conglomerate là gì?",
+      "options": [
+        "Mục đích là thu lợi nhuận độc quyền cao",
+        "Mục đích là thu lợi nhuận từ kinh doanh dịch vụ",
+        "Mục đích là thu lợi nhuận từ mua và bán hàng hóa từ ưu thế của tổ chức độc quyền",
+        "Mục đích là thu lợi nhuận từ kinh doanh chứng khoán"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Sự hợp nhất giữa tư bản ngân hàng của một số ít ngân hàng độc quyền lớn nhất với tư bản của những liên minh độc quyền các nhà công nghiệp dẫn đến kết quả:",
+      "options": [
+        "Hình thành tư bản liên minh độc quyền công nghiệp",
+        "Hình thành tư bản liên minh độc quyền ngân hàng.",
+        "Hình thành tư bản tài chính.",
+        "Hình thành tư bản độc quyền nhà nước công nghiệp và ngân hàng."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Cơ chế điều tiết kinh tế của chủ nghĩa tư bản giai đoạn độc quyền nhà nước thể hiện:",
+      "options": [
+        "Cơ chế thị trường có sự điều tiết của nhà nước nhằm phục vụ lợi ích của toàn dân.",
+        "Cơ chế thị trường có sự điều tiết của nhà nước nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền.",
+        "Cơ chế thị trường có sự điều tiết của cơ quan tư pháp nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền.",
+        "Cơ chế thị trường có sự điều tiết của cơ quan lập pháp của nhà nước nhằm phục vụ lợi ích của chủ nghĩa tư bản độc quyền."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Khi sản xuất càng phát triển thì lực lượng sản xuất xã hội hoá ngày càng cao, nhưng quan hệ sản xuất lại dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất. Để mở đường cho lực lượng sản xuất tiếp tục phát triển, nhà nước tư sản cần phải điều chỉnh yếu tố nào?",
+      "options": [
+        "Các tổ chức chính trị xã hội",
+        "Các quan hệ xã hội.",
+        "Các tổ chức đảng.",
+        "Quan hệ sản xuất."
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Các thành viên trong cùng một tổ chức độc quyền cạnh tranh với nhau nhằm mục đích gì?",
+      "options": [
+        "Chiếm tỷ lệ cổ phần khống chế, để chi phối và phân chia lợi nhuận.",
+        "Chiếm địa vị chi phối, phân chia lợi nhuận độc quyền.",
+        "Chiếm tỷ lệ cổ phần khống chế, từ đó chiếm địa vị chi phối, khống chế thị trường.",
+        "Chiếm tỷ lệ cổ phần khống chế, từ đó chiếm địa vị chi phối và phân chia lợi ích có lợi hơn"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Cuối thế kỷ XIX đầu thế kỷ XX, luồng vốn xuất khẩu tư bản có đặc điểm như thế nào?",
+      "options": [
+        "Luồng vốn chủ yếu từ các nước tư bản sang các nước thuộc địa và phụ thuộc",
+        "Luồng vốn chủ yếu xuất khẩu qua lại giữa các nước tư bản với nhau",
+        "Luồng vốn xuất khẩu tư bản tập trung chủ yếu vào lĩnh vực sản xuất vũ khí",
+        "Luồng vốn xuất khẩu tư bản tập trung vào lĩnh vực sản xuất công nghiệp"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Độc quyền nhà nước trong chủ nghĩa tư bản là sự thống nhất của các quá trình:",
+      "options": [
+        "Kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của cán bộ nhà nước trong một cơ chế thống nhất.",
+        "Tăng sức mạnh của các tổ chức độc quyền, tăng vai trò can thiệp của nhà nước vào kinh tế, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước trong một cơ chế thống nhất.",
+        "Kết hợp sức mạnh của độc quyền nhà nước với độc quyền tư nhân trong một cơ chế thống nhất.",
+        "Tăng sức mạnh của các tổ chức kinh tế, tăng vai trò can thiệp của nhà nước vào thị trường, kết hợp sức mạnh của độc quyền tư nhân với sức mạnh của nhà nước trong một cơ chế thống nhất của xã hội nhất định."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong nền kinh tế thị trường, Nhà nước có vai trò điều hòa lợi ích giữa cá nhân, doanh nghiệp xã hội, phát triển lượng sản xuất, khoa học - công nghệ để thực hiện nhiệm vụ:",
+      "options": [
+        "Nâng cao tiêu dùng cho các khách thể kinh tế",
+        "Rút ngắn khoảng cách giàu nghèo",
+        "Nâng cao thu nhập cho các chủ thể kinh tế",
+        "Nâng cao thu nhập cho các khách thể kinh tế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Các cá nhân, tổ chức hoạt động trong cùng ngành, cùng lĩnh vực liên kết với nhau trong hành động để thực hiện tốt hơn lợi ích riêng (lợi ích cá nhân, tổ chứC. hình thành nên:",
+      "options": [
+        "Lợi ích tập thể",
+        "Lợi ích nhóm",
+        "Nhóm lợi ích",
+        "Lợi ích nhà nước"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa hiện nay, phương thức thực hiện lợi ích kinh tế trong các quan hệ lợi ích chủ yếu là:",
+      "options": [
+        "Thực hiện lợi ích kinh tế theo nguyên tắc thị trường; theo vai trò của các tổ chức xã hội",
+        "Thực hiện lợi ích kinh tế theo vai trò của các tổ chức xã hội; theo chính sách của nhà nước",
+        "Theo chính sách của nhà nước; theo vai trò của các tổ chức xã hội",
+        "Thực hiện lợi ích kinh tế theo nguyên tắc thị trường; theo chính sách của nhà nước và vai trò của các tổ chức xã hội"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa, Nhà nước cần có chính sách gì để đảm bảo sự hài hòa lợi ích giữa cá nhân, doanh nghiệp và xã hội?",
+      "options": [
+        "Chính sách phân phối thu nhập",
+        "Chính sách tiền tệ",
+        "Chính sách giáo dục",
+        "Chính sách doanh nghiệp"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi giải quyết mâu thuẫn giữa các lợi ích kinh tế phải đảm bảo nguyên tắc nào?",
+      "options": [
+        "Có sự tham gia của một bên liên quan, có nhân nhượng và phải đặt lợi ích đất nước lên trên hết",
+        "Có sự tham gia của các bên liên quan, có nhân nhượng và phải đặt lợi ích đất nước lên trên hết",
+        "Có sự tham gia của các bên liên quan và phải đặt lợi ích đất nước lên trên hết",
+        "Có sự tham gia của các bên liên quan, có nhân nhượng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong nền kinh tế thị trường, điều kiện quan trọng nhất để thực hiện lợi ích kinh tế giữa người lao động và người sử dụng lao động là gì?",
+      "options": [
+        "Tạo lập mối quan hệ thống nhất của cả hai bên",
+        "Tạo lập sự thống nhất trong quan hệ lợi ích của cả hai bên",
+        "Tạo lập sự bền vững trong quan hệ lợi ích của cả hai bên",
+        "Tạo lập sự tương quan trong lợi ích kinh tế của cả hai bên"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Khi mâu thuẫn về lợi ích kinh tế giữa người lao động và người sử dụng lao động xảy ra, người lao động có được phép đấu tranh không?",
+      "options": [
+        "Có, nhưng phải tuân thủ pháp luật",
+        "Có, nhưng phải thành lập tổ chức",
+        "Không, phải tuân thủ pháp luật",
+        "Không, phải đảm bảo trật tự xã hội"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Để đảm bảo hài hòa các quan hệ lợi ích trong nền kinh tế, cần có vai trò điều tiết của:",
+      "options": [
+        "Đoàn thanh niên",
+        "Các bộ, ngành",
+        "Nhà nước",
+        "Doanh Nghiệp"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Mô hình kinh tế tổng quát trong suốt thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là mô hình:",
+      "options": [
+        "Kinh tế thị trường",
+        "Kinh tế thị trường định hướng xã hội",
+        "Kinh tế thị trường định hướng xã hội chủ nghĩa",
+        "Kinh tế thị trường định hướng chủ nghĩa"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Để kiểm soát, ngăn ngừa các quan hệ lợi ích có ảnh hưởng tiêu cực đối với sự phát triển xã hội, nhà nước phải thực hiện nhiệm vụ đặc biệt cần thiết là:",
+      "options": [
+        "Nâng cao hiệu lực, hiệu quả của hoạt động thanh tra, kiểm tra",
+        "Nâng cao hiệu lực, hiệu quả của hoạt động thanh tra, kiểm tra và xử lý vi phạm",
+        "Nâng cao hiệu lực, hiệu quả của hoạt động xử lý vi phạm",
+        "Thường xuyên hoạt động thanh tra, kiểm tra và xử lý vi phạm"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hiện nay, các công ty Cổ phần phân phối cổ tức cho cổ đông thông qua số lượng cổ phần mà các cổ đông nắm giữ. Hình thức phân phối đó thuộc loại hình nào?",
+      "options": [
+        "Phân phối theo lao động",
+        "Phân phối theo vốn góp",
+        "Phân phối theo kết quả đầu ra",
+        "Phân phối theo phúc lợi"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nội dung nào diễn đạt đúng về khái niệm “hội nhập kinh tế quốc tế”?",
+      "options": [
+        "Là quá trình tạo ra liên kết và sự phụ thuộc lẫn nhau ngày càng tăng giữa các quốc gia trên quy mô toàn cầu.",
+        "Là quá trình quốc gia đó thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới.",
+        "Là sự gia tăng nhanh chóng các hoạt động kinh tế vượt qua biên giới quốc gia.",
+        "Là quá trình các quốc gia bị lôi cuốn vào hệ thống phân công lao động quốc tế."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nội dung nào thể hiện đúng về toàn cầu hoá:",
+      "options": [
+        "Diễn ra trên nhiều phương diện như kinh tế, chính trị, văn hoá, xã hội.",
+        "Liên kết chính trị giữa các nước thành một chỉnh thể thống nhất.",
+        "Làm cho thế giới trở thành bộ phận của các nước.",
+        "Toàn cầu hoá tốt, không xấu."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao toàn cầu hóa làm cho hội nhập kinh tế quốc tế trở thành xu thế tất yếu khách quan?",
+      "options": [
+        "Vì toàn cầu hoá kinh tế khiến cho nền kinh tế các nước tách biệt nền kinh tế toàn cầu.",
+        "Vì toàn cầu hoá kinh tế lôi cuốn tất cả các nước vào hệ thống phân công lao động quốc tế.",
+        "Vì toàn cầu hoá kinh tế tạo cơ hội cho các nước đảm bảo an ninh quốc phòng.",
+        "Vì toàn cầu hoá kinh tế là động lực thúc đẩy các lĩnh vực khác."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Các mức độ hội nhập kinh tế quốc tế từ thấp đến cao?",
+      "options": [
+        "Thoả thuận thương mại ưu đãi (PTA., Thị trường chung, Khu vực mậu dịch tự do (FTA., Liên minh thuế quan (CU), Liên minh kinh tế - tiền tệ.",
+        "Thoả thuận thương mại ưu đãi (PTA., Khu vực mậu dịch tự do (FTA., Liên minh thuế quan (CU), Thị trường chung, Liên minh kinh tế - tiền tệ.",
+        "Khu vực mậu dịch tự do (FTA., Thoả thuận thương mại ưu đãi (PTA., Liên minh thuế quan (CU), Thị trường chung, Liên minh kinh tế - tiền tệ.",
+        "Thoả thuận thương mại ưu đãi (PTA., Liên minh thuế quan (CU), Khu vực mậu dịch tự do (FTA., Liên minh kinh tế - tiền tệ, Thị trường chung."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Dấu mốc đầu tiên của tiến trình hội nhập kinh tế quốc tế của Việt Nam là dấu mốc nào?",
+      "options": [
+        "Gia nhập Hiệp hội các quốc gia Đông Nam Á (ASEAN).",
+        "Tham gia Khu vực Thương mại tự do Asean (AFTA..",
+        "Tham gia diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương (APEC..",
+        "Chính thức trở thành thành viên của Tổ chức Thương mại thế giới (WTO)."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Chủ thể nào dẫn dắt và hỗ trợ quá trình hội nhập kinh tế quốc tế ở Việt Nam?",
+      "options": [
+        "Nhân dân.",
+        "Doanh nghiệp.",
+        "Nhà nước.",
+        "Đội ngũ trí thức."
+      ],
+      "correct": 2
     }
   ]
 }

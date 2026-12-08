@@ -2,104 +2,364 @@
   "name": "KTCT Mác - Lênin (Phần 5)",
   "questions": [
     {
-      "question": "Quy luật kinh tế trong Kinh tế chính trị Mác – Lênin được hiểu như thế nào?",
+      "question": "Trong nền kinh tế thị trường hiện nay nhà nước cần làm gì để điều hòa lợi ích giữa cá nhân – doanh nghiệp và xã hội?",
       "options": [
-        "Sự tác động chủ quan của con người lên quá trình sản xuất",
-        "Các quy định do nhà nước ban hành để điều chỉnh hoạt động kinh tế",
-        "Những thay đổi ngẫu nhiên trong quan hệ sản xuất và trao đổi",
-        "Những mối liên hệ phản ánh bản chất, khách quan, lặp đi lặp lại của hiện tượng và quá trình kinh tế"
-      ],
-      "correct": 3
-    },
-    {
-      "question": "Chủ nghĩa trọng thương có điểm gì hạn chế khi quan niệm về lợi nhuận?",
-      "options": [
-        "Cho rằng lợi nhuận chỉ đến từ thương nghiệp",
-        "Mục tiêu của hoạt động kinh tế là lợi nhuận",
-        "Lợi nhuận thương nghiệp là mua rẻ bán đắt",
-        "Lợi nhuận là trao đổi không ngang giá"
+        "Có chính sách phân phối thu nhập hợp lý.",
+        "Giải quyết kịp thời mâu thuẫn khi phát sinh",
+        "Gắn tăng trưởng kinh tế và giải quyết các vấn đề xã hội",
+        "Có chính sách thuế lũy tiến phù hợp."
       ],
       "correct": 0
     },
     {
-      "question": "Các nhà nghiên cứu kinh tế theo trường phái Mácxít có đặc điểm gì?",
+      "question": "Vì sao trong nền kinh tế thị trường các quan hệ lợi ích kinh tế có sự thống nhất với nhau?",
       "options": [
-        "Tìm hiểu về kinh tế thị trường xã hội chủ nghĩa thông qua cách tiếp cận của Các Mác.",
-        "Nghiên cứu theo cách tiếp cận kinh tế chính trị của Các Mác.",
-        "Nghiên cứu kinh tế kết hợp chính trị theo cách tiếp cận của Các Mác.",
-        "Phân tích nền kinh tế xã hội chủ nghĩa dựa trên cách tiếp cận của Các Mác."
+        "Vì một bộ phận có thể trở thành chủ thể cấu thành của chủ thể khác. Do đó, lợi ích của chủ thể này được thực hiện thì lợi ích của chủ thể khác cũng trực tiếp hoặc gián tiếp không được thực hiện",
+        "Vì một chủ thể có thể trở thành bộ phận cấu thành của chủ thể khác. Do đó, lợi ích của chủ thể này được thực hiện thì lợi ích của chủ thể khác cũng trực tiếp hoặc gián tiếp được thực hiện",
+        "Vì một chủ thể có thể trở thành bộ phận cấu thành của chủ thể khác",
+        "Vì một chủ thể có thể trở thành bộ phận cấu thành của chủ thể khác. Do đó, lợi ích của chủ thể này được thực hiện thì lợi ích của chủ thể khác cũng trực tiếp hoặc gián tiếp bị mất đi"
       ],
       "correct": 1
     },
     {
-      "question": "Chủ nghĩa trọng thương ra đời trong bối cảnh như thế nào?",
+      "question": "Trong nền kinh tế thị trường hiện nay, lợi ích cá nhân chính đáng có cần được pháp luật tôn trọng, bảo vệ không? Vì sao?",
       "options": [
-        "Thời kỳ phương thức sản xuất phong kiến đang tan rã và phương thức sản xuất tư bản chủ nghĩa bắt đầu hình thành.",
-        "Sau khi các phát kiến địa lý được thực hiện.",
-        "Hoạt động ngoại thương là lĩnh vực hiệu quả nhất trong giai đoạn đó.",
-        "Do sự phát triển chậm của sản xuất, buộc phải tích lũy vốn thông qua ngoại thương."
+        "Có, vì lợi ích cá nhân là cơ sở để thực hiện các lợi ích khác, vì cá nhân là chủ thể của xã hội.",
+        "Có, vì lợi ích cá nhân là lợi ích chung nhất của xã hội, cá nhân cấu thành nên tập thể, giai cấp, xã hội.",
+        "Có, vì lợi ích cá nhân là cơ sở để thực hiện các lợi ích khác, vì cá nhân cấu thành nên tập thể, giai cấp, xã hội.",
+        "Không, vì lợi ích cá nhân làm ảnh hưởng đến lợi ích xã hội"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tại sao trong kinh tế thị trường một chủ thể có thể trở thành bộ phận cấu thành của chủ thể khác và lợi ích của chủ thể này được thực hiện thì lợi ích của chủ thể khác cũng trực tiếp hoặc gián tiếp được thực hiện?",
+      "options": [
+        "Vì các quan hệ lợi ích kinh tế giữa các chủ thể có tính chất mâu thuẫn nhau.",
+        "Vì mâu thuẫn của các nền kinh tế",
+        "Vì quan hệ lợi ích kinh tế giữa các chủ thể có sự thống nhất với nhau.",
+        "Vì lợi ích kinh tế giữa các nền kinh tế thống nhất với nhau."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao Đảng và Nhà nước ta cần phải hoàn thiện thể chế và phát triển đồng bộ các loại thị trường?",
+      "options": [
+        "Vì đó là cơ hội để tăng cường ngoại giao với các nước trong khu vực và thế giới",
+        "Vì trong thời kỳ quá độ lên chủ nghĩa xã hội nước ta cần hoàn thiện các luật liên quan đến thị trường",
+        "Vì cần có đầy đủ, đồng bộ các loại thị trường và các yếu tố thị trường như hàng hóa, giá cả, cạnh tranh, cung – cầu.",
+        "Vì thị trường hàng hóa rất cần thiết cho nhu cầu phát triển của con người"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao thành phần kinh tế nhà nước ở nước ta giữ vai trò chủ đạo?",
+      "options": [
+        "Vì kinh tế nhà nước giữ vai trò quan trọng trong việc dẫn đường, định hướng, hỗ trợ các thành phần kinh tế khác cùng phát triển",
+        "Vì kinh tế nhà nước dựa trên chế độ sở hữu tập thể về tư liệu sản xuất, đây là một trong những đặc trưng của chủ nghĩa xã hội",
+        "Vì kinh tế nhà nước là thành phần kinh tế đảm bảo cho quá trình định hướng xã hội chủ nghĩa của nền kinh tế thị trường",
+        "Vì kinh tế nhà nước dựa trên chế độ sở hữu tư nhân về tư liệu sản xuất, đây là một trong những đặc trưng của chủ nghĩa xã hội"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Việt Nam thực hiện đa dạng hóa các loại hình sở hữu và thành phần kinh tế nhằm mục đích gì?",
+      "options": [
+        "Khai thác và huy động mọi nguồn lực của các thành phần kinh tế để phát triển kinh tế",
+        "Thừa nhận và khuyến khích các thành phần kinh tế tư nhân phát triển",
+        "Các thành phần kinh tế cạnh tranh bình đẳng với nhau, không phân biệt đối xử",
+        "Huy động được nguồn thu lớn cho ngân sách nhà nước"
       ],
       "correct": 0
     },
     {
-      "question": "Yêu cầu của quy luật giá trị là:",
+      "question": "Nước ta phải thực hiện quá trình công nghiệp hóa, hiện đại hóa như thế nào để phù hợp với các quy luật khách quan,?",
       "options": [
-        "Sản xuất và trao đổi dựa trên hao phí lao động cá biệt",
-        "Sản xuất không cần quan tâm đến trao đổi",
-        "Sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết",
-        "Trao đổi hàng hóa theo giá trị tự nhiên"
+        "Tích cực, chủ động và đẩy nhanh quá trình công nghiệp hóa, hiện đại hóa đất nước",
+        "Đẩy nhanh quá trình công nghiệp hóa, hiện đại hóa để bắt kịp với các nước phát triển",
+        "Để cho quá trình công nghiệp hóa, hiện đại hóa diễn ra một cách tự nhiên, không cần có sự can thiệp của nhà nước",
+        "Tích cực, chủ động và có bước đi phù hợp với từng giai đoạn phát triển của đất nước"
       ],
-      "correct": 2
+      "correct": 3
     },
     {
-      "question": "Vai trò của người tiêu dùng thể hiện như thế nào?",
+      "question": "Vì sao quá trình công nghiệp hóa, hiện đại hóa ở nước ta phải gắn với phát triển kinh tế tri thức?",
       "options": [
-        "Sản xuất hàng hóa để bán trên thị trường",
-        "Điều tiết giá cả thị trường",
-        "Mua hàng hóa, dịch vụ để thỏa mãn nhu cầu",
-        "Quản lý các chủ thể trung gian"
-      ],
-      "correct": 2
-    },
-    {
-      "question": "Sự tách biệt về kinh tế giữa các chủ thể sản xuất dựa trên cơ sở nào?",
-      "options": [
-        "Sự tách biệt về năng suất lao động",
-        "Sự tách biệt về sở hữu",
-        "Sự tách biệt trong phân chia ngành nghề trong xã hội",
-        "Sự phát triển của tiền tệ"
+        "Vì tri thức, chất xám hiện nay giữ vai trò quyết định sự phát triển kinh tế.",
+        "Vì kinh tế tri thức là một xu thế tất yếu của thế giới hiện nay, Việt Nam không thể nằm ngoài xu thế này.",
+        "Vì kinh tế tri thức là có tác động đến quá trình công nghiệp hóa, hiện đại hóa",
+        "Vì kinh tế tri thức giúp tri thức hóa quá trình công nghiệp hóa, hiện đại hóa"
       ],
       "correct": 1
     },
     {
-      "question": "Theo kinh tế chính trị Mác – Lênin, giá trị trao đổi là:",
+      "question": "Vì sao trong quá trình công nghiệp hóa, hiện đại hóa, quy luật cung - cầu vẫn còn phát huy tác dụng?",
       "options": [
-        "Công dụng của hàng hóa đối với người tiêu dùng",
-        "Lượng lao động cá biệt để sản xuất hàng hóa",
-        "Tỷ lệ trao đổi giữa các giá trị sử dụng khác nhau",
-        "Giá cả thị trường của hàng hóa"
+        "Vì Đảng và Nhà nước ta xác định quy luật cung cầu là quy luật của nền kinh tế nước ta.",
+        "Vì nước ta vẫn sử dụng kinh tế thị trường nên quy luật cung-cầu vẫn còn phát huy tác dụng.",
+        "Vì Đảng và Nhà nước ta xác định nền kinh tế nước ta phụ thuộc hoàn toàn vào quy luật cung cầu.",
+        "Vì công nghiệp hóa, hiện đại hóa phải dựa trên quy luật cung cầu để điều tiết nền kinh tế."
       ],
-      "correct": 2
+      "correct": 1
     },
     {
-      "question": "Thời gian lao động xã hội cần thiết là:",
+      "question": "Vì sao trong quá trình thực hiện cuộc cách mạng công nghiệp lần thứ tư, các yếu tố của cách mạng công nghiệp lần thứ ba vẫn tồn tại?",
       "options": [
-        "Thời gian cần thiết để sản xuất sản phẩm trong điều kiện trung bình của xã hội",
-        "Thời gian lao động tối đa để tạo ra hàng hóa trong điều kiện trung bình của xã hội",
-        "Thời gian lao động cá biệt của từng người sản xuất trong điều kiện trung bình của xã hội",
-        "Thời gian lao động không phụ thuộc vào điều kiện xã hội"
+        "Vì những thành tựu của cách mạng công nghiệp lần thứ ba vẫn còn cần thiết trong quá trình phát triển của đất nước ta.",
+        "Vì phải hoàn tất cách mạng công nghiệp lần thứ ba xong mới chuyển sang cách mạng công nghiệp lần thứ tư.",
+        "Vì thành tựu của các cuộc cách mạng công nghiệp tồn tại vĩnh viễn.",
+        "Vì cách mạng công nghiệp lần thứ ba phù hợp cho các nước đang phát triển như Việt Nam."
       ],
       "correct": 0
     },
     {
-      "question": "Đâu là khuyết tật của nền kinh tế thị trường?",
+      "question": "Vì sao trong quá trình thực hiện công nghiệp hóa, hiện đại hóa, Việt Nam vẫn cần có vai trò quản lý và điều tiết nền kinh tế của nhà nước?",
       "options": [
-        "Không thúc đẩy năng suất lao động",
-        "Loại bỏ sự cạnh tranh giữa các chủ thể",
-        "Giảm phân công lao động xã hội",
-        "Tiềm ẩn rủi ro khủng hoảng kinh tế"
+        "Vì công nghiệp hóa, hiện đại hóa cần nhà nước xây dựng kế hoạch và chiến lược trong từng giai đoạn.",
+        "Vì Hiến pháp nước ta đã quy định nhà nước có vai trò quản lý nền kinh tế",
+        "Vì công nghiệp hóa, hiện đại hóa cần nhà nước phân bổ nguồn lực",
+        "Vì công nghiệp hóa, hiện đại hóa vẫn sử dụng kinh tế thị trường."
       ],
       "correct": 3
+    },
+    {
+      "question": "Vì sao khẳng định hội nhập kinh tế quốc tế tạo động lực thúc đẩy chuyển dịch cơ cấu kinh tế theo hướng hợp lý, hiện đại và hiệu quả hơn?",
+      "options": [
+        "Vì qua đó hình thành ngành mũi nhọn để nâng cao năng lực cạnh tranh.",
+        "Vì qua đó thực hiện phân công lao động quốc tế.",
+        "Vì qua đó tiếp cận thị trường quốc tế và nguồn tín dụng.",
+        "Vì qua đó tiếp cận phương thức quản trị mới, tăng năng lực cạnh tranh."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao khi Việt Nam ký các hiệp định thương mại tự do, cam kết cắt giảm thuế quan, ... phải chọn lộ trình cắt giảm từ từ, từng bước chứ không cắt giảm một lần?",
+      "options": [
+        "Vì cắt giảm thuế quan một lần sẽ ảnh hưởng đến nguồn thu ngân sách vì vậy phải có lộ trình phù hợp.",
+        "Vì phải cho các doanh nghiệp trong nước có thời gian chuẩn bị, củng cố dần năng lực sản xuất để chịu được sức ép cạnh tranh.",
+        "Vì hệ thống thông quan của Việt Nam chưa phát triển tương xứng, còn nhiều thủ tục phức tạp.",
+        "Vì biểu thuế quan của Việt Nam cần có thời gian để điều chỉnh, tránh thất thu ngân sách."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vì sao trong quá trình hội nhập kinh tế quốc tế, các nước đang phát triển và kém phát triển phải đối mặt với không ít rủi ro, thách thức?",
+      "options": [
+        "Vì chủ nghĩa tư bản đang biến quá trình toàn cầu hoá thành tự do hoá và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa.",
+        "Vì chủ nghĩa tư bản đang biến quá trình hội nhập thành tự do hoá và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa.",
+        "Vì chủ nghĩa tư bản đang biến quá trình toàn cầu hoá thành tự do hoá kinh tế và áp đặt chính trị theo quỹ đạo tư bản chủ nghĩa.",
+        "Vì chủ nghĩa tư bản đang biến quá trình toàn cầu hoá thành tự do hoá kinh tế và áp đặt kinh tế theo quỹ đạo tư bản chủ nghĩa."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao cho đến nay vẫn còn tồn tại nhiều trường phái kinh tế khác nhau?",
+      "options": [
+        "Bởi các trường phái kinh tế có đối tượng và phương pháp nghiên cứu không giống nhau.",
+        "Bởi các trường phái kinh tế xuất hiện ở các quốc gia có chế độ chính trị khác biệt.",
+        "Bởi nền kinh tế quá phức tạp, dẫn đến việc mỗi trường phái sử dụng các phương pháp nghiên cứu khác nhau.",
+        "Bởi các trường phái kinh tế khác nhau về đối tượng nghiên cứu, phương pháp nghiên cứu và chức năng nghiên cứu."
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Đâu là lý do khiến Đảng ta ban hành nhiều chủ trương, chính sách kinh tế kìm hãm sự phát triển của nền kinh tế trong giai đoạn trước đổi mới?",
+      "options": [
+        "Vì Đảng ta chưa nhận thức đúng đắn về các quy luật kinh tế khách quan.",
+        "Vì chịu ảnh hưởng từ mô hình kinh tế của Trung Quốc.",
+        "Vì nền kinh tế còn chưa phát triển, khiến các chính sách kinh tế không phát huy hiệu quả.",
+        "Vì Đảng ta thiếu các cơ quan tư vấn, tham mưu về kinh tế."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Theo Các Mác, tiền có thể làm chức năng thước đo giá trị vì:",
+      "options": [
+        "Nó không cần có giá trị thực tế do quy ước của cộng đồng thừa nhận.",
+        "Nó có giá trị do hao phí lao động tạo ra để so sánh với hàng hóa khác",
+        "Nó dùng để lưu thông trong nước và quốc tế",
+        "Nó không liên quan đến trao đổi hàng hóa"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Các Mác, tiền tệ xuất hiện do:",
+      "options": [
+        "Chính sách quản lý của nhà nước",
+        "Nhu cầu cất trữ tài sản cá nhân",
+        "Sự phát triển của sản xuất và trao đổi hàng hóa",
+        "Sự xuất hiện của dịch vụ hiện đại"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao năng suất lao động ảnh hưởng đến lượng giá trị hàng hóa?",
+      "options": [
+        "Vì nó tăng giá trị sử dụng của hàng hóa",
+        "Vì nó làm giảm thời gian lao động xã hội cần thiết",
+        "Vì nó không liên quan đến lao động trừu tượng",
+        "Vì nó tăng giá cả thị trường của hàng hóa"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Theo Các Mác, lạm phát xảy ra khi in quá nhiều tiền, để chống lạm phát, các nước nên thực hiện biện pháp nào?",
+      "options": [
+        "Hạn chế phát hành tiền vào lưu thông",
+        "Phát hành thêm tiền vào lưu thông",
+        "Chống đầu cơ, tích trữ",
+        "Ngân hàng trung ương mua các giấy tở có giá để hút tiền từ lưu thông vào hệ thống ngân hàng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vì sao tăng cường độ lao động không làm thay đổi lượng giá trị của một đơn vị hàng hóa?",
+      "options": [
+        "Vì nó chỉ tăng tổng lượng giá trị của tất cả hàng hóa, không ảnh hưởng giá trị đơn vị",
+        "Vì nó làm giảm thời gian lao động xã hội cần thiết, không ảnh hưởng giá trị đơn vị",
+        "Vì nó không liên quan đến lao động trừu tượng vì vậy không ảnh hưởng giá trị đơn vị",
+        "Vì nó chỉ ảnh hưởng đến giá trị sử dụng của hàng hóa vì vậy không ảnh hưởng giá trị đơn vị"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Đặc điểm nào là sự khác biệt giữa công ty cổ phần và các loại hình công ty khác?",
+      "options": [
+        "Có khả năng phát hành cổ phiếu",
+        "Có khả năng phát hành trái phiếu, tín phiếu",
+        "Có khả năng phát hành công trái, chứng chỉ quỹ",
+        "Có khả năng phát hành chứng chỉ quỹ, trái phiếu"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Xu hướng mua bán, sáp nhập doanh nghiệp phản ánh nội dung nào trong học thuyết giá trị thặng dư của Các Mác?",
+      "options": [
+        "Chu chuyển tư bản",
+        "Tuần hoàn tư bản",
+        "Tích tụ tư bản",
+        "Tập trung tư bản"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Dựa vào lý luận giá trị thặng dư của Các Mác, hoa hồng, chiết khấu trong bán hàng hiện nay bản chất là:",
+      "options": [
+        "Lợi nhuận",
+        "Lợi nhuận thương nghiệp",
+        "Lợi tức thương nghiệp",
+        "Lợi nhuận bán hàng trước thuế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tại sao các doanh nghiệp Việt Nam hiện nay như Viettel có thể đạt giá trị thặng dư siêu ngạch trong lĩnh vực viễn thông?",
+      "options": [
+        "Vì viễn thông là ngành công nghệ cao nên mang lại lợi nhuận siêu ngạch",
+        "Vì viễn thông là lĩnh vực ít có sự cạnh tranh",
+        "Vì cải tiến công nghệ tạo giá trị cá biệt thấp hơn giá trị xã hội",
+        "Vì giá trị thặng dư siêu ngạch không liên quan đến sức lao động"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hiện nay ở Việt Nam, theo quy định của Luật lao động, thời gian làm thêm giờ trong 01 năm không được vượt quá 200 giờ. Quy định này nhằm mục đích gì?",
+      "options": [
+        "Nhằm tuân thủ các cam kết quốc tế về lao động khi Việt Nam hội nhập kinh tế quốc tế",
+        "Nhằm bảo vệ người lao động không phải làm việc quá sức, để có thời gian tái tạo sức lao động",
+        "Nhằm giúp cho doanh nghiệp giảm bớt chi phí nhân công do trả lương làm thêm giờ cao",
+        "Nhằm giúp doanh nghiệp phải áp dụng máy móc để thay thế người lao động"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tổ chức các nước xuất khẩu dầu mỏ OPEC thuộc loại hình độc quyền nào?",
+      "options": [
+        "Cácten",
+        "Xanhđica",
+        "Tờrớt",
+        "Côngxoócxiom"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nếu xem xét theo thời điểm diễn ra các cuộc cách mạng công nghiệp, sự xuất hiện của các tổ chức độc quyền tương ứng với cuộc cách mạng công nghiệp lần thứ mấy?",
+      "options": [
+        "Cách mạng công nghiệp 1.0",
+        "Cách mạng công nghiệp 2.0",
+        "Cách mạng công nghiệp 3.0",
+        "Cách mạng công nghiệp 4.0"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nhiệm vụ quan trọng để phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa ở nước ta hiện nay là:",
+      "options": [
+        "Hoàn thiện thể chế kinh tế thị trường, phát triển văn hoá, phát triển khoa học công nghệ",
+        "Hoàn thiện thể chế xã hội chủ nghĩa.",
+        "Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa.",
+        "Hoàn thiện định hướng xã hội chủ nghĩa, phát triển kinh tế nhiều thành phần."
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vì sao Nhà nước Việt Nam phải can thiệp vào quá trình phát triển kinh tế của đất nước?",
+      "options": [
+        "Cần khắc phục những hạn chế và khuyết tật của nền kinh tế thị trường, giảm phân hóa giàu nghèo, bất bình đẳng trong xã hội.",
+        "Cần khắc phục những hạn chế, khuyết tật của kinh tế thị trường và định hướng nền kinh tế thị trường phát triển theo mục tiêu đã định",
+        "Cần hành lang pháp lý để phát triển đa dạng các loại thị trường, các yếu tố thị trường và các quy định của pháp luật trong lĩnh vực kinh tế.",
+        "Cần giảm bớt tính cạnh tranh của thị trường tự do và định hướng nền kinh tế phát triển theo mục tiêu đã định."
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Đặc trưng cơ bản của nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là gì?",
+      "options": [
+        "Có một hình thức sở hữu và nhiều thành phần kinh tế",
+        "Có nhiều hình thức sở hữu và nhiều thành phần kinh tế",
+        "Có nhiều hình thức sở hữu và một thành phần kinh tế",
+        "Có một hình thức sở hữu và một thành phần kinh tế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hiện nay, đất nước ta cần thực hiện những gì để hoàn thiện thể chế về sở hữu trong nền kinh tế thị trường định hướng xã hội chủ nghĩa?",
+      "options": [
+        "Thực thi có hiệu quả quyền tài sản",
+        "Công khai, minh bạch quyền tài sản",
+        "Bảo vệ có hiệu quả quyền tài sản",
+        "Thể chế hóa đầy đủ quyền tài sản"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vì sao hội nhập kinh tế quốc tế là phương thức phát triển phổ biến của các nước, nhất là các nước đang phát triển và kém phát triển?",
+      "options": [
+        "Vì đây là cơ hội để tiếp cận và sử dụng các nguồn lực, kinh nghiệm sẵn có từ nhiều quốc gia phát triển trên thế giới.",
+        "Vì đây là cơ hội để các quốc gia chậm phát triển và kém phát triển vượt lên trước các quốc gia tiên tiến khác.",
+        "Vì đây là cơ hội phát triển rút ngắn, đảm bảo định hướng xã hội chủ nghĩa.",
+        "Vì đây là cơ hội để thoát khỏi tình trạng nợ nước ngoài."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Con đường công nghiệp hoá kiểu Liên Xô (cũ) thường ưu tiên phát triển ngành nào sau đây?",
+      "options": [
+        "Nông nghiệp",
+        "Công nghiệp nặng",
+        "Công nghiệp nhẹ",
+        "Dịch vụ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Việc tích cực tham gia các liên kết quốc tế và thực hiện nghiêm túc các cam kết có ý nghĩa như thế nào trong hội nhập kinh tế quốc tế của Việt Nam?",
+      "options": [
+        "Nâng cao uy tín, vai trò, tạo dựng lòng tin trong cộng đồng quốc tế.",
+        "Tạo điều kiện để bỏ qua các mức độ thấp, tiến thẳng lên các mức độ cao.",
+        "Đạt được sự bình đẳng trong trao đổi mậu dịch – thương mại.",
+        "Được tiếp cận và giao lưu nhiều hơn với thế giới bên ngoài."
+      ],
+      "correct": 0
     }
   ]
 }
