@@ -372,7 +372,7 @@ function showResults() {
           Your answer: <span class="user-answer ${isCorrect ? 'correct' : 'wrong'}">
             ${userAns != null ? escapeHtml(q.options[userAns]) : '(none)'}
           </span>
-          ${!isCorrect ? `&nbsp;·&nbsp;Correct: ${escapeHtml(q.options[q.correct])}` : ''}
+          ${!isCorrect ? `&nbsp;·&nbsp;Correct: <span class="correct-answer">${escapeHtml(q.options[q.correct])}</span>` : ''}
         </div>
       </div>`;
     if (isCorrect) correctItems.push(item);

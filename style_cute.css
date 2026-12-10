@@ -979,9 +979,11 @@ nav.open {
   color: var(--text-secondary);
 }
 
-.review-item .a .user-answer { font-weight: 700; }
-.review-item .a .user-answer.correct { color: var(--success); }
-.review-item .a .user-answer.wrong { color: var(--error); }
+.review-item .a .user-answer,
+.review-item .a .correct-answer { font-weight: 700; }
+.review-item .a .user-answer.correct,
+.review-item .a .correct-answer { color: #E53935; }
+.review-item .a .user-answer.wrong { color: #2563EB; }
 
 /* ── Confetti ── */
 .confetti {
