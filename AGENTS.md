@@ -33,7 +33,7 @@ Each question:
 
 ## Question sets
 - `ktct_part01–05.json` — KTCT Mác - Lênin, 236 questions split 50/50/50/50/36, each part named `"KTCT Mác - Lênin (Phần N)"`.
-- `tctt_part1–5.json` — TCTT final exam, 44 questions split 10/10/10/10/4, each part named `"TCTT - Kiểm tra cuối kỳ (Trắc nghiệm) (Phần N)"`.
+- `tctt_final.json` — TCTT final exam, 44 questions in one quiz named `"TCTT - Kiểm tra cuối kỳ (Trắc nghiệm)"`.
 - Question files must be committed — Vercel serves whatever is in git.
 
 ## Persistence
