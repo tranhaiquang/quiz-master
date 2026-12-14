@@ -1,0 +1,505 @@
+{
+  "name": "TCTT - Ngân hàng câu hỏi (Phần 3)",
+  "questions": [
+    {
+      "question": "Chọn câu đúng:",
+      "options": [
+        "Trong điều kiện các yếu tố khác không đổi, ngân hàng trung ương tăng lãi suất tái chiết khấu luôn luôn làm cho lãi suất thị trường tăng",
+        "Trong điều kiện các yếu tố khác không đổi, ngân hàng trung ương mua chứng khoán trên thị trường mở luôn luôn làm cho cung tiền tăng",
+        "Để kiềm chế lạm phát, ngân hàng trung ương có thể giảm tỷ lệ dự trữ bắt buộc",
+        "Để kiềm chế lạm phát, ngân hàng trung ương có thể giảm lãi suất cơ bản"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Lãi suất tái chiết khấu là gì?",
+      "options": [
+        "Lãi suất của các khoản vay liên ngân hàng qua đêm",
+        "Lãi suất ngân hàng thương mại cho khách hàng tốt nhất vay",
+        "Là lãi suất do ngân hàng trung ương ấn định",
+        "Là lãi suất do ngân hàng trung ương cho các ngân hàng thương mại vay bằng cách chiết khấu giấy tờ có giá"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Cơ quan nào quản lý hoạt động của ngân hàng thương mại?",
+      "options": [
+        "Ngân hàng trung ương",
+        "Bộ Tài chính",
+        "Bộ Tư pháp",
+        "Bộ Công an"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Chính sách tiền tệ của Ngân hàng Nhà nước Việt Nam bao gồm có các công cụ chủ yếu nào?",
+      "options": [
+        "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách tỷ giá, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng",
+        "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách tỷ giá, các hoạt động trên thị trường mở, chính sách chiết khấu và tái chiết khấu, chính sách hạn chế tín dụng",
+        "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách công nghiệp hoá, các hoạt động trên thị trường mở, chính sách hạn chế tín dụng",
+        "Chính sách dự trữ bắt buộc, chính sách lãi suất, chính sách tỷ giá, các hoạt động trên thị trường mở, chính sách tài chính doanh nghiệp"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tại sao tài chính quốc tế lại tác động đến sự phát triển kinh tế của các quốc gia?",
+      "options": [
+        "Tài chính quốc tế tạo điều kiện cho sự mở rộng và tăng cường các quan hệ trao đổi, hợp tác quốc tế",
+        "Tài chính quốc tế mở ra nhiều cơ hội phát triển kinh tế xã hội như: khai thác vốn, trao đổi kỹ thuật công nghệ và mở rộng thị trường",
+        "Tài chính quốc tế giúp nâng cao hiệu quả sử dụng các nguồn lực tài chính trong nước",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Bảng cân đối kế toán ghi chép toàn bộ các giao dịch dưới hình thức giá trị giữa một quốc gia với các quốc gia khác trên thế giới trong một khoảng thời gian nhất định được gọi là gì?",
+      "options": [
+        "Cán cân thanh toán quốc tế",
+        "Cán cân vãng lai",
+        "Cán cân vốn",
+        "Cán cân tài chính"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tổ chức nào sau đây không thuộc nhóm Ngân hàng thế giới?",
+      "options": [
+        "Câu lạc bộ (xử lý nợ) London (London Club)",
+        "Công ty tài chính quốc tế (IFC)",
+        "Cơ quan bảo lãnh đầu tư đa phương (MIGA)",
+        "Trung tâm giải quyết tranh chấp về đầu tư quốc tế (ICSIO)"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Luồng vốn nước ngoài nào không chảy vào khu vực tư nhân?",
+      "options": [
+        "Đầu tư trực tiếp",
+        "Đầu tư gián tiếp",
+        "Tín dụng xuất khẩu",
+        "Nguồn vốn ODA"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "“Tất cả các nghiệp vụ phát sinh cho dù thu được tiền hay chưa thu được tiền đều hạch toán vào cán cân thanh toán quốc tế”, đây là phát biểu về nguyên tắc nào?",
+      "options": [
+        "Nguyên tắc thường niên",
+        "Nguyên tắc lãnh thổ",
+        "Nguyên tắc ghi chép",
+        "Nguyên tắc hạnh toán kép"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Căn cứ vào tiêu chí nghiệp vụ kinh doanh ngoại hối, tỷ giá hối đoái gồm những loại nào?",
+      "options": [
+        "Tỷ giá mua vào, tỷ giá bán ra",
+        "Tỷ giá tiền mặt, tỷ giá chuyển khoản",
+        "Tỷ giá giao ngay và tỷ giá kỳ hạn",
+        "Tỷ giá chính thức và tỷ giá thị trường"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Căn cứ vào tiêu chí mối quan hệ tỷ giá với chỉ số lạm phát, tỷ giá hối đoái gồm những loại nào?",
+      "options": [
+        "Tỷ giá danh nghĩa và tỷ giá thực",
+        "Tỷ giá tiền mặt, tỷ giá chuyển khoản",
+        "Tỷ giá chính thức và tỷ giá thị trường",
+        "Tỷ giá mở cửa và tỷ giá đóng cửa"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Căn cứ vào tiêu chí chế độ quản lý tỷ giá, tỷ giá hối đoái gồm những loại nào?",
+      "options": [
+        "Tỷ giá danh nghĩa và tỷ giá thực",
+        "Tỷ giá tiền mặt, tỷ giá chuyển khoản",
+        "Tỷ giá chính thức và tỷ giá thị trường",
+        "Tỷ giá mở cửa và tỷ giá đóng cửa"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Khủng hoảng tài chính toàn cầu 2008, bắt nguồn từ đâu?",
+      "options": [
+        "Khủng hoảng tài chính Mỹ",
+        "Khủng hoảng dân nhập cư Châu Âu",
+        "Khủng hoảng nợ công Hy Lạp",
+        "Tất cả đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nguyên nhân dẫn tới Brexit (Anh rời khỏi Liên minh Châu Âu – EU) là gì?",
+      "options": [
+        "Cuộc khủng hoảng dân nhập cư",
+        "Bất ổn trong nội chính của nước Anh",
+        "Tòa án Anh được khôi phục quyền lực",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Điều nào sau đây là ưu điểm của nguồn vốn ODA?",
+      "options": [
+        "Chi phí sử dụng vốn",
+        "Thủ tục chuyển giao vốn",
+        "Những chương trình điều chỉnh cơ cấu kinh tế kèm theo",
+        "Tất cả đáp án đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trụ sở của Quỹ Tiền tệ Quốc tế (International Monetary Fund - IMF) ở đâu?",
+      "options": [
+        "Washington, Hoa Kỳ",
+        "Newyork, Hoa Kỳ",
+        "London, Anh Quốc",
+        "Tokyo, Nhật Bản"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trụ sở của Ngân hàng phát triển Châu Á (ADB) ở đâu?",
+      "options": [
+        "Manila, Philippines",
+        "Tokyo, Nhật Bản",
+        "Seoul, Hàn Quốc",
+        "Singapore, Singapore"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Giỏ tiền tệ quốc tế của Quỹ Tiền tệ Quốc tế (IMF) còn được gọi là quyền rút vốn đặc biệt (SDR), trong đó không bao gồm đồng tiền nào sau đây?",
+      "options": [
+        "Nhân dân tệ (NDT)",
+        "Đô la Úc (AUD)",
+        "Đô la Mỹ (USD)",
+        "Bảng Anh (GBP)"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức thương mại Thế giới (WTO) vào năm nào?",
+      "options": [
+        "2006",
+        "2007",
+        "2008",
+        "2010"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Phương pháp yết tỷ giá của Việt Nam là gì?",
+      "options": [
+        "Yết tỷ giá theo phương pháp trực tiếp",
+        "Yết tỷ giá theo phương pháp gián tiếp",
+        "Yết tỷ giá theo kiểu châu Âu",
+        "Yết tỷ giá theo kiểu Mỹ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trung gian tài chính nào lớn nhất?",
+      "options": [
+        "Các công ty tài chính",
+        "Các công ty bảo hiểm",
+        "Hệ thống các ngân hàng thương mại",
+        "Cả ba câu trên đều đúng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Chính phủ phải quản lý các thị trường tài chính để làm gì?",
+      "options": [
+        "Để kiểm soát chính sách tiền tệ",
+        "Để đảm bảo an toàn hoạt động các các định chế tài chính trung gian",
+        "Để đảm bảo an toàn hoạt động của hệ thống tài chính",
+        "Để đảm bảo lợi nhuận kinh doanh của các định chế tài chính"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "So với các tài sản tài chính trên thị trường tiền tệ, các tài sản tài chính trên thị trường vốn có đặc điểm nào dưới đây?",
+      "options": [
+        "Tính thanh khoản cao hơn",
+        "Thời hạn dài hơn",
+        "Tỷ suất sinh lời thấp hơn",
+        "Rủi ro thấp hơn"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn câu trả lời đúng về hai phát biểu sau: (I) Tài sản tài chính có thời hạn hơn 1 năm được giao dịch trên thị trường vốn; (II) Tài sản tài chính phổ biến nhất trên thị trường vốn là trái phiếu và cổ phiếu.",
+      "options": [
+        "(I) đúng, (II) sai",
+        "(I) sai, (II) đúng",
+        "(I) đúng, (II) đúng",
+        "(I) sai, (II) sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Phát biểu nào sau đây là SAI về đặc trưng của công cụ nợ và công cụ vốn?",
+      "options": [
+        "Chúng đều là tài sản tài chính",
+        "Chúng đều là tài sản tài chính ngắn hạn",
+        "Đều là quyền được chia sẻ một phần thu nhập của người phát hành",
+        "Giúp doanh nghiệp huy động vốn"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nếu NHTW muốn tăng lượng tiền cơ sở để từ đó tăng cung tiền, họ sẽ làm gì?",
+      "options": [
+        "Thực hiện nghiệp vụ bán trên thị trường mở",
+        "Tăng lãi suất cho vay tái chiết khấu",
+        "Thực hiện nghiệp vụ mua trên thị trường mở",
+        "Giảm việc đưa tiền mặt vào lưu thông"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Nếu NHTW muốn giảm lượng Dự trữ của NHTG để giảm lượng tiền cơ sở, họ sẽ làm gì?",
+      "options": [
+        "Mua GTCG trên thị trường mở",
+        "Bán GTCG trên thị trường mở",
+        "Giảm lãi suất tái chiết khấu",
+        "Tăng tỷ lệ dự trữ bắt buộc"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn câu trả lời đúng để điền từ theo thứ tự vào các chỗ trống trong câu sau: Nghiệp vụ ……. trên thị trường mở của NHTW dẫn đến việc ……… dự trữ của NHTG, từ đó ……. lượng tiền cơ sở và cung tiền:",
+      "options": [
+        "bán; mở rộng; thu hẹp",
+        "mua; mở rộng; thu hẹp",
+        "bán; mở rộng; mở rộng",
+        "mua; mở rộng; mở rộng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Chọn câu trả lời đúng để điền từ theo thứ tự vào các chỗ trống trong câu sau: Khi NHTW cho 1 NHTM vay tái chiết khấu, dự trữ của hệ thống NHTG sẽ ……., từ đó làm ……… lượng tiền cơ sở:",
+      "options": [
+        "tăng; giảm",
+        "giảm; tăng",
+        "giảm; giảm",
+        "tăng; tăng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tiền tệ có chức năng nào dưới dây?",
+      "options": [
+        "Chức năng tích trữ giá trị",
+        "Chức năng thước đo giá trị",
+        "Chức năng phương tiện trao đổi",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi con người bắt đầu sử dụng tiền làm đơn vị đo giá trị là khi đó, tiền có tính chất nào dưới đây?",
+      "options": [
+        "Làm tăng chi phí giao dịch",
+        "Giúp chấm dứt việc nhiều loại giá cho cùng 1 mặt hàng",
+        "Không sinh lợi",
+        "Hạn chế việc chuyên môn hoá trong xã hội"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Khi thực hiện chức năng tích trữ giá trị thì tiền tính chất gì dưới đây?",
+      "options": [
+        "Không sinh lợi",
+        "Không thể làm tài sản dài hạn",
+        "Phải là tiền mặt",
+        "Là hình thức tiết kiệm cho việc tiêu dùng trong tương lai"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khối tiền hẹp nhất trong bảng cân đối của ngân hàng Trung ương là gì?",
+      "options": [
+        "M0",
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tỷ lệ Nợ công/GDP của Việt Nam hiện nay ở mức xấp xỉ bao nhiêu?",
+      "options": [
+        "30%",
+        "40%",
+        "50%",
+        "60%"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Công cụ nợ nào sau đây được xem là tài sản phi rủi ro?",
+      "options": [
+        "Trái phiếu Chính phủ",
+        "Tín phiếu kho bạc",
+        "Trái phiếu công ty",
+        "Kỳ phiếu thương mại"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Vốn tín dụng ngân hàng có những vai trò cụ thể nào đối với doanh nghiệp?",
+      "options": [
+        "Bổ sung thêm vốn lưu động cho các doanh nghiệp",
+        "Tăng cường hiệu quả kinh tế và bổ sung nhu cầu vốn của doanh nghiệp trong quá trình sản xuất kinh doanh",
+        "Bổ sung vốn cố định cho các doanh nghiệp",
+        "Tăng cường hiệu quả kinh tế và khả năng cạnh tranh cho các doanh nghiệp"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Một khoản vay là 100 triệu đồng, thời hạn 5 năm, lãi suất 11%/năm và áp dụng theo phương pháp lãi đơn. Hãy xác định tổng vốn gốc và lãi phải trả khi đáo hạn (với giả định khoản vay này được thỏa thuận trả gốc và lãi 1 lần khi đáo hạn) là bao nhiêu?",
+      "options": [
+        "155.000.000 đồng",
+        "11.000.000 đồng",
+        "111.000.000 đồng",
+        "168.505.815,51 đồng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Lãi suất chiết khấu là gì?",
+      "options": [
+        "Là lãi suất Ngân hàng trung ương chiết khấu lại các chứng từ có giá cho Ngân hàng thương mại",
+        "Là lãi suất Ngân hàng trung ương tái cấp vốn cho Ngân hàng thương mại",
+        "Là lãi suất Ngân hàng thương mại chiết khấu chứng từ có giá cho khách hàng",
+        "Là lãi suất cơ bản do Ngân hàng trung ương đưa ra để điều hành chính sách tiền tệ"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tỷ suất lợi nhuận bình quân tăng lên sẽ dẫn đến điều gì?",
+      "options": [
+        "Cung quỹ cho vay tăng",
+        "Lãi suất tăng lên",
+        "Cầu quỹ cho vay giảm",
+        "Tất cả các đáp án đều đúng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn đáp án đúng điền vào chỗ trống trong câu sau: Chính sách tài chính mở rộng có thể tác động làm cho (…. )",
+      "options": [
+        "Cung quỹ cho vay tăng",
+        "Cầu quỹ cho vay giảm",
+        "Lãi suất tăng",
+        "Lãi suất giảm"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Chọn đáp án đúng điền vào chỗ trống trong câu sau: Chính sách tiền tệ mở rộng có thể làm cho (….)",
+      "options": [
+        "Cung quỹ cho vay tăng",
+        "Cầu quỹ cho vay tăng",
+        "Lãi suất tăng",
+        "Cung quỹ cho vay giảm"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Phát biểu nào dưới đây đúng theo lý thuyết thị trường phân cách khi giải thích cấu trúc kỳ hạn của lãi suất?",
+      "options": [
+        "Lãi suất của công cụ nợ do cung cầu thị trường quyết định",
+        "Là lý thuyết cung cấp cơ sở giải thích vì sao đường cong lãi suất thường có xu hướng dốc xuống",
+        "Là lý thuyết hoàn hảo để giải thích cấu trúc kỳ hạn của lãi suất",
+        "Theo lý thuyết thị trường phân cách, các công cụ nợ có kỳ hạn thanh toán khác nhau là riêng biệt, tương đương nhau, không thể thay thế cho nhau một cách hoàn hảo"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Ngân hàng nhà nước Việt Nam có thể chống suy thoái kinh tế bằng cách nào?",
+      "options": [
+        "Thực hiện chính sách tiền tệ thắt chặt",
+        "Tăng lãi suất tái chiết khấu",
+        "Thực hiện chính sách tài khóa thắt chặt",
+        "Giảm lãi suất tái chiết khấu"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Theo Nguyễn Thế Khải (2017): “Lãi suất (…) cũng là nguyên nhân góp phần dẫn đến một thời kỳ lạm phát cao từ năm 2007 cũng như châm ngòi cho một cuộc chạy đua lãi suất trong giai đoạn 2005 – 2012 tại Việt Nam”. Hãy điền vào (…):",
+      "options": [
+        "Ổn định",
+        "Cao",
+        "Thấp",
+        "Tăng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hãy chọn phát biểu đúng trong các phát biểu sau đây?",
+      "options": [
+        "Lãi có đơn vị tính là tỷ lệ phần trăm",
+        "Lãi suất có đơn vị tính là tỷ lệ phần trăm",
+        "Lãi là cơ sở để xác định lãi suất",
+        "Lãi suất có đơn vị tính là đơn vị tiền tệ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hãy chọn đáp án sai trong các đáp án sau:",
+      "options": [
+        "Lạm phát là hiện tượng chỉ số giá cả chung của hàng hóa tăng",
+        "Lạm phát là sự dư thừa tiền so với nhu cầu thực tế",
+        "Zimbabwe đang bị khủng hoảng kinh tế do lạm phát cao",
+        "Lạm phát là do giá trị đại diện của đồng tiền ngày càng cao"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Năm 20X8, lạm phát ở Việt Nam là 4,5%, vậy có thể khẳng định Việt Nam có mức lạm phát nào?",
+      "options": [
+        "Lạm phát vừa phải",
+        "Lạm phát cao",
+        "Siêu lạm phát",
+        "Lạm phát vượt mức kiểm soát"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Năm 1986-1989, lạm phát ở Việt Nam là 700%, vậy có thể khẳng định Việt Nam có mức lạm phát nào?",
+      "options": [
+        "Lạm phát vừa phải",
+        "Lạm phát cao",
+        "Siêu lạm phát",
+        "Giảm phát"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Năm 20X1, lạm phát ở Việt Nam là 18,6%, vậy có thể khẳng định Việt Nam có mức lạm phát nào?",
+      "options": [
+        "Lạm phát vừa phải",
+        "Lạm phát cao",
+        "Siêu lạm phát",
+        "Giảm phát"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tín phiếu kho bạc Mỹ được coi là công cụ an toàn nhất trong tất cả các công cụ trên thị trường tiền tệ bởi vì nó không có rủi ro ………….",
+      "options": [
+        "Chính sách",
+        "Thanh khoản",
+        "Vỡ nợ",
+        "Lạm phát"
+      ],
+      "correct": 2
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "name": "TCTT - Ngân hàng câu hỏi (Phần 1)",
+  "questions": [
+    {
+      "question": "Nơi mà các nguồn tài chính được luân chuyển từ nơi thừa đến nơi thiếu được gọi là thị trường gì?",
+      "options": [
+        "Thị trường hàng hoá",
+        "Thị trường vốn",
+        "Thị trường tài chính",
+        "Thị trường phái sinh"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Giá phải trả cho việc đi vay được gọi là gì?",
+      "options": [
+        "Chỉ số giá chung",
+        "Lãi suất",
+        "Tỷ giá",
+        "Lạm phát"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng nhất về cổ phiếu? Cổ phiếu là:",
+      "options": [
+        "Giá phải trả cho việc sử dụng vốn",
+        "Quyền sở hữu một phần thu nhập của người phát hành",
+        "Cam kết thanh toán định kỳ trong một khoảng thời gian nhất định",
+        "Không có câu nào đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Chức năng của thị trường tài chính là gì?",
+      "options": [
+        "Làm kênh dẫn vốn từ nơi thừa vốn đến nơi thiếu vốn",
+        "Thực hiện việc mua bán cổ phiếu",
+        "Cấp tín dụng",
+        "Tất cả đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Thị trường tiền tệ là nơi giao dịch của công cụ tài chính nào?",
+      "options": [
+        "Tiền",
+        "Các công cụ nợ ngắn hạn",
+        "Tiền và các công cụ nợ ngắn hạn đều đúng",
+        "Tiền và các công cụ nợ ngắn hạn đều sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Thị trường vốn là nơi giao dịch của công cụ tài chính nào?",
+      "options": [
+        "Công cụ nợ ngắn hạn",
+        "Công cụ nợ trung dài hạn",
+        "Công cụ vốn",
+        "Công cụ nợ trung dài hạn và Công cụ vốn đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Các tài sản tài chính giao dịch trên thị trường tiền tệ có tất cả các đặc điểm dưới đây, ngoại trừ:",
+      "options": [
+        "Ngắn hạn",
+        "Là tiền",
+        "Rủi ro thấp",
+        "Tính lỏng cao"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn phát biểu đúng nhất trong các câu dưới đây. Tài sản có tính thanh khoản cao là:",
+      "options": [
+        "Tài sản có thể chuyển đổi thành tiền nhanh chóng và dễ dàng",
+        "Cổ phần của một resort ven biển",
+        "Khó bán",
+        "Công cụ nợ dài hạn"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Thị trường tài chính nơi giao dịch các tài sản tài chính ngắn hạn được gọi là gì?",
+      "options": [
+        "Thị trường trái phiếu",
+        "Thị trường tiền tệ",
+        "Thị trường vốn",
+        "Thị trường chứng khoán"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Thị trường chứng khoán là thị trường con của thị trường nào dưới đây?",
+      "options": [
+        "Thị trường tiền tệ",
+        "Thị trường hàng hoá",
+        "Thị trường vốn",
+        "Thị trường ngoại hối"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tài sản tài chính nào sau đây được bán trên thị trường tiền tệ?",
+      "options": [
+        "Cổ phiếu của các tập đoàn kinh tế Nhà nước",
+        "Trái phiếu kỳ hạn 2 năm của ngân hàng thương mại",
+        "Tín phiếu Kho bạc kỳ hạn 3 tháng",
+        "Trái phiếu Chính phủ kỳ hạn 20 năm"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Điền vào chỗ trống trong câu sau: Sự dễ dàng và tốc độ chuyển đổi thành tiền của tài sản được gọi là ……. của tài sản.",
+      "options": [
+        "Tính hiệu quả",
+        "Tính thanh khoản",
+        "Khả năng thanh toán",
+        "Tất cả đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tiền được định nghĩa là:",
+      "options": [
+        "Phương tiện trao đổi",
+        "Bất cứ thứ gì được chấp nhận làm phương tiện trao đổi sản phẩm dịch vụ hoặc trả nợ.",
+        "Phương tiện tích trữ giá trị không có rủi ro",
+        "Tất cả đều đúng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Tổ chức chịu trách nhiệm xây dựng và điều hành chính sách tiền tệ ở Việt Nam tổ chức nào?",
+      "options": [
+        "Kho bạc Nhà nước",
+        "Bộ Tài chính",
+        "Ngân hàng Nhà nước",
+        "Kiểm toán Nhà nước"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tiền cơ sở bao gồm những thành phần nào?",
+      "options": [
+        "Tiền mặt trong lưu thông và dự trữ của ngân hàng trung gian",
+        "Giấy tờ có giá của Chính phủ phát hành do ngân hàng Trung ương sở hữu và các khoản cho vay tái chiết khấu",
+        "Giấy tờ có giá của Chính phủ phát hành do ngân hàng Trung ương sở hữu và tiền mặt trong lưu thông",
+        "Các khoản cho vay tái chiết khấu và dự trữ của hệ thống ngân hàng trung gian"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Lãi suất tái chiết khấu là gì?",
+      "options": [
+        "Giá mà ngân hàng Trung ương trả cho các ngân hàng trung gian để mua giấy tờ có giá",
+        "Lãi suất cho vay của các giấy tờ có giá",
+        "Giá mà ngân hàng trung gian trả cho ngân hàng Trung ương để mua giấy tờ có giá",
+        "Lãi suất cho vay của ngân hàng Trung ương trên cơ sở chiết khấu giấy tờ có giá mà ngân hàng trung gian đã chiết khấu"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Dự trữ của ngân hàng trung gian bao gồm:",
+      "options": [
+        "Dự trữ bắt buộc và Dự trữ thừa",
+        "Tiền mặt trong kho và tiền gửi ngân hàng Trung ương",
+        "Dự trữ bắt buộc, Dự trữ thừa, Tiền mặt trong kho và tiền gửi ngân hàng Trung ương",
+        "Dự trữ bắt buộc"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tổ chức nào chịu trách nhiệm về số lượng tiền và tín dụng cung ứng cho nền kinh tế?",
+      "options": [
+        "Ngân hàng Trung ương",
+        "Ngân hàng thương mại",
+        "Bộ Tài chính",
+        "Kho bạc Nhà nước"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "So với nền sản xuất sử dụng tiền làm trung gian trao đổi, nền sản xuất trao đổi trực tiếp hạn chế ở chỗ nào?",
+      "options": [
+        "Đòi hỏi sự trùng khớp về nhu cầu",
+        "Làm giảm chi phí trao đổi hàng hoá",
+        "Khuyến khích sự phân công lao động xã hội",
+        "Tất cả đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tại sao việc phát minh ra tiền giúp tăng hiệu quả của nền sản xuất hàng hoá so với nền sản xuất tự cung tự cấp?",
+      "options": [
+        "Việc phát hành tiền không tốn kém chi phí",
+        "Tiền giúp tăng cường sự chuyên môn hoá vì cho phép người dân tập trung sản xuất những gì mà họ làm tốt nhất",
+        "Tiền không hề tác động đến tính hiệu quả của nền sản xuất hàng hoá",
+        "Tất cả đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Một loại hàng hoá muốn trở thành tiền thì hàng hoá đó phải có đặc điểm nào dưới đây?",
+      "options": [
+        "Khó trao đổi",
+        "Không được ưa thích trong xã hội",
+        "Thống nhất về giá trị",
+        "Khó vận chuyển"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Một loại hàng hoá muốn trở thành tiền phải đáp ứng các tiêu chí sau, ngoại trừ:",
+      "options": [
+        "Dễ hư hỏng",
+        "Dễ chia nhỏ",
+        "Dễ vận chuyển",
+        "Được chấp nhận rộng rãi trong xã hội"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tiền có tính lỏng cao, hay tiền có quyền lực cao bao gồm những loại nào?",
+      "options": [
+        "Tiền mặt trong lưu thông",
+        "Tiền gửi không kỳ hạn",
+        "Tiền gửi thanh toán",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hạn chế của tiền kim loại so với tiền giấy là gì?",
+      "options": [
+        "Khó chia nhỏ",
+        "Khó bảo quản",
+        "Cồng kềnh, khó vận chuyển",
+        "Thống nhất về giá trị"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Tiền dấu hiệu không chuyển đổi được thành vàng gọi là gì?",
+      "options": [
+        "Tiền bất khả hoán",
+        "Tiền vật chất",
+        "Tiền ảo",
+        "Tiền điện tử"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "So với tiền gửi, tiền mặt có hạn chế là gì?",
+      "options": [
+        "Phải được đảm bảo bằng vàng",
+        "Khó làm giả",
+        "Tính lỏng thấp hơn",
+        "Không an toàn"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Ngân hàng thương mại B có 800 tỷ tiền gửi trong tài khoản mở tại ngân hàng Trung ương, trong đó có 600 tỷ là Dự trữ quá mức, vậy 200 tỷ còn lại là gì?",
+      "options": [
+        "Tỷ lệ dự trữ bắt buộc của Ngân hàng B",
+        "Dự trữ bắt buộc của Ngân hàng B",
+        "Nợ của Ngân hàng B",
+        "Tài sản của ngân hàng Trung ương"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Công cụ nợ ngắn hạn do doanh nghiệp phát hành, thể hiện cam kết thanh toán của doanh nghiệp với một khoản mua chịu hàng hoá được gọi là gì?",
+      "options": [
+        "Thương phiếu",
+        "Trái phiếu",
+        "Cổ phiếu",
+        "Tín phiếu"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Công cụ nào sau đây có thể được mua bán trên thị trường tiền tệ?",
+      "options": [
+        "Khoản vay ngân hàng",
+        "Thương phiếu",
+        "Trái phiếu dài hạn",
+        "Cổ phiếu"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Công cụ nào sau đây không thể chuyển nhượng được?",
+      "options": [
+        "Trái phiếu",
+        "Cổ phiếu",
+        "Kỳ phiếu đích danh",
+        "Tín phiếu kho bạc"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Loại thương phiếu nào sau đây do người bán lập và yêu cầu người mua thanh toán cho bên thứ ba?",
+      "options": [
+        "Kỳ phiếu ký danh",
+        "Lệnh phiếu",
+        "Kỳ phiếu vô danh",
+        "Hối phiếu"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Tín dụng ngân hàng biểu hiện dưới hình thức nào?",
+      "options": [
+        "Các ngân hàng huy động tiền gửi",
+        "Các ngân hàng phát hành cổ phiếu",
+        "Các ngân hàng thành lập quỹ đầu tư",
+        "Không có câu trả lời nào đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tín dụng ngân hàng là quan hệ giữa những bên nào?",
+      "options": [
+        "Ngân hàng Nhà nước với các ngân hàng thương mại",
+        "Ngân hàng, tổ chức tài chính với các chủ thể khác trong nền kinh tế",
+        "Ngân hàng, tổ chức tài chính với các doanh nghiệp",
+        "Ngân hàng, tổ chức tài chính với hộ gia đình"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hãy chọn câu trả lời đúng về khái niệm lãi suất:",
+      "options": [
+        "Lãi suất là tỷ lệ phần trăm, phản ánh tiền gốc phải trả tính trên tổng số vốn vay trong một thời gian nhất định",
+        "Lãi suất là tỷ lệ phần trăm, phản ánh tiền lãi phải trả tính trên tổng số vốn vay trong một thời gian nhất định",
+        "Lãi suất là tỷ lệ phần trăm, phản ánh tiền lãi phải trả tính trên tổng số vốn chủ sở hữu trong một thời gian nhất định",
+        "Lãi suất là số tiền, phản ánh tiền lãi phải trả tính trên tổng số vốn vay trong một thời gian nhất định"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Bản chất của lãi suất là gì?",
+      "options": [
+        "Lãi (lợi tức) là giá cả của vốn tín dụng",
+        "Lãi (lợi tức) là giá cả của tư bản cho vay",
+        "Lãi suất là công cụ phản ánh giá cả của vốn tín dụng",
+        "Tất cả các đáp án đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Hãy chọn câu trả lời sai về vai trò của lãi suất:",
+      "options": [
+        "Lãi suất là một trong những công cụ dự báo, điều tiết vĩ mô nền kinh tế",
+        "Lãi suất là phương tiện kích thích vật chất để thu hút mọi nguồn vốn nhàn rỗi trong nền kinh tế",
+        "Lãi suất chỉ là đòn bẩy kích thích doanh nghiệp kinh doanh có hiệu quả",
+        "Lãi suất là công cụ kích thích đầu tư phát triển kinh tế"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Lãi suất tái chiết khấu là gì?",
+      "options": [
+        "Lãi suất cho vay của Ngân hàng nhà nước (Ngân hàng trung ương) đối với các ngân hàng thương mại (NHTM) dưới hình thức chiết khấu lại các giấy tờ có giá",
+        "Lãi suất cho vay của ngân hàng thương mại đối với các chủ thể dưới hình thức chiết khấu các giấy tờ có giá",
+        "Lãi suất cho vay giữa các ngân hàng thương mại trên thị trường liên ngân hàng",
+        "Lãi suất do Ngân hàng trung ương ấn định để làm cơ sở cho điều hành chính sách tiền tệ của Ngân hàng trung ương"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Hãy chọn câu trả lời đúng nhất về hiệu ứng Fisher:",
+      "options": [
+        "Khi lạm phát giảm thì lãi suất thực tăng",
+        "Lãi suất thực = lãi suất danh nghĩa + tỷ lệ lạm phát",
+        "Với mức lạm phát 4%, nếu lãi suất công bố tại các ngân hàng là 7% thì lãi suất thực phải là 11%",
+        "Khi lạm phát tăng thì lãi suất danh nghĩa tăng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi nền kinh tế suy thoái thì nên thực hiện chính sách lãi suất gì?",
+      "options": [
+        "Tăng",
+        "Giảm",
+        "Tăng trước rồi giảm sau",
+        "Giảm trước rồi tăng sau"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong một nền kinh tế, khi lạm phát dự tính tăng lên sẽ tác động đến lãi suất nào?",
+      "options": [
+        "Lãi suất danh nghĩa sẽ tăng",
+        "Lãi suất danh nghĩa sẽ giảm",
+        "Lãi suất thực sẽ tăng",
+        "Tất cả đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Chọn câu trả lời đúng trong các câu sau đây:",
+      "options": [
+        "Lạm phát là hiện tượng chỉ số giá cả chung của hàng hóa tăng",
+        "Lạm phát là hiện tượng chỉ số giá cả chung của hàng hóa giảm",
+        "Lạm phát là hiện tượng chỉ số giá cả chung của hàng hóa lúc tăng lúc giảm",
+        "Lạm phát là hiện tượng chỉ số giá cả chung của hàng hóa không đổi"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Lạm phát gây ra tác động gì?",
+      "options": [
+        "Dân số tăng liên tục và ngày càng tăng lên nữa",
+        "Sự bất ổn về kinh tế - xã hội do tài sản của cải của người dân ngày càng bị giảm đi về giá trị",
+        "Sự thịnh vượng về kinh tế - xã hội do tài sản của cải của người dân ngày càng tăng lên về giá trị",
+        "Dân số tăng liên tục và ngày càng tăng lên nữa, nhưng sẽ dừng lại ở một thời gian nào đó"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Lạm phát là do nguyên nhân gì?",
+      "options": [
+        "Do cầu kéo",
+        "Do chi phí đẩy",
+        "Do cơ cấu nền kinh tế",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nguyên nhân nào gây ra lạm phát chi phí đẩy?",
+      "options": [
+        "Trong hoàn cảnh sản xuất không tăng hoặc tăng ít trong khi chi phí giảm xuống thì sẽ sinh ra lạm phát chi phí đẩy",
+        "Trong hoàn cảnh sản xuất không tăng hoặc tăng ít trong khi chi phí không tăng thì sẽ sinh ra lạm phát chi phí đẩy",
+        "Trong hoàn cảnh sản xuất không tăng hoặc tăng ít trong khi chi phí tăng lên thì sẽ sinh ra lạm phát chi phí đẩy",
+        "Trong hoàn cảnh sản xuất không tăng hoặc tăng ít trong khi chi phí lúc tăng lên lúc giảm đi thì sẽ sinh ra lạm phát chi phí đẩy"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Các khối tiền tệ là:",
+      "options": [
+        "Công cụ đo lường lượng tiền cung ứng được báo cáo bởi ngân hàng trung ương",
+        "Được báo cáo hàng năm bởi Kho bạc Nhà nước",
+        "Công cụ đo lường của hệ thống ngân hàng thương mại",
+        "Công cụ đo lường của cải của các cá nhân"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "“Giấy bạc ngân hàng” thực chất là:",
+      "options": [
+        "Tiền được làm bằng giấy",
+        "Tiền được ra đời thông qua hoạt động tín dụng và ghi trên hệ thống tài khoản của ngân hàng",
+        "Một loại tín tệ",
+        "Tiền gửi ban đầu và tiền gửi do các ngân hàng thương mại tạo ra"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Lý do khiến cho sự phá sản ngân hàng được coi là nghiêm trọng đối với nền kinh tế là:",
+      "options": [
+        "Một số lượng nhất định các doanh nghiệp và công chúng bị thiệt hại",
+        "Các ràng buộc phá sản ngân hàng làm giảm lượng tiền cung ứng trong nền kinh tế",
+        "Một số ngân hàng phá sản sẽ gây nên mối lo sợ về sự phá sản của hàng loạt các ngân hàng khác",
+        "Tất cả các ý trên đều sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Hãy chọn đáp án đúng về đường cong Phillips:",
+      "options": [
+        "Sự đánh đổi giữa lạm phát và thất nghiệp",
+        "Sự đánh đổi giữa lạm phát và thất nghiệp tự nhiên",
+        "Sự đánh đổi giữa lạm phát và thất nghiệp cơ cấu",
+        "Sự đánh đổi giữa lạm phát và thất nghiệp chu kỳ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Hãy chọn đáp án đúng về hiệu ứng Fisher:",
+      "options": [
+        "Lạm phát dự tính (hoặc gọi là lạm phát kì vọng) tăng thì lãi suất thực tăng",
+        "Lạm phát dự tính (hoặc gọi là lạm phát kì vọng) tăng thì lãi suất danh nghĩa tăng",
+        "Lạm phát dự tính (hoặc gọi là lạm phát kì vọng) tăng thì lãi suất thực kì vọng tăng",
+        "Lạm phát dự tính (hoặc gọi là lạm phát kì vọng) giảm thì lãi suất danh nghĩa tăng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Căn cứ vào nguyên nhân, lạm phát được phân loại thành những loại nào?",
+      "options": [
+        "Lạm phát tiền tệ",
+        "Lạm phát cầu kéo",
+        "Lạm phát chi phí đẩy",
+        "Tất cả các đáp án trên"
+      ],
+      "correct": 3
+    }
+  ]
+}

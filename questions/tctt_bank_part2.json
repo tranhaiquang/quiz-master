@@ -1,0 +1,505 @@
+{
+  "name": "TCTT - Ngân hàng câu hỏi (Phần 2)",
+  "questions": [
+    {
+      "question": "Hãy chọn đáp án sai về những biện pháp cấp bách để kiềm chế lạm phát:",
+      "options": [
+        "Nhà nước mua vàng và ngoại tệ",
+        "Đóng băng tiền tệ",
+        "Nâng tỷ lệ dự trữ bắt buộc",
+        "Chống đầu cơ tích trữ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong thuế đánh vào hàng hoá, dịch vụ, người chịu thuế là ai?",
+      "options": [
+        "Người bán hàng trung gian",
+        "Người bán hàng cuối cùng",
+        "Người mua hàng",
+        "Không có đáp án đúng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Người nộp thuế không phải là người chịu thuế trong trường hợp nào?",
+      "options": [
+        "Thuế tài sản",
+        "Thuế hàng hoá, dịch vụ",
+        "Thuế thu nhập cá nhân",
+        "Tất cả các đáp án đều đúng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Đối tượng nộp thuế đồng thời là đối tượng chịu thuế trong trường hợp nào?",
+      "options": [
+        "Thuế tài sản",
+        "Thuế thu nhập cá nhân",
+        "Thuế thu nhập doanh nghiệp",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vai trò quan trọng nhất của thuế tiêu thụ đặc biệt là gì?",
+      "options": [
+        "Tăng thu ngân sách nhà nước",
+        "Hạn chế tiêu dùng các mặt hàng không khuyến khích",
+        "Kích thích sản xuất",
+        "Kích thích tiêu dùng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Thuế suất lũy tiến từng phần đảm bảo nguyên tắc đánh thuế nào sau đây?",
+      "options": [
+        "Nguyên tắc ổn định",
+        "Nguyên tắc công bằng",
+        "Nguyên tắc hiệu quả",
+        "Rõ ràng, minh bạch"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Thuế được coi là có vai trò quan trọng đối với nền kinh tế bởi vì sao?",
+      "options": [
+        "Thuế là nguồn thu chủ yếu của Ngân sách nhà nước và là công cụ quản lý và điều tiết vĩ mô nền kinh tế quốc dân",
+        "Thuế là công cụ để kích thích nhập khẩu dây chuyền máy móc và thu hút đầu tư nước ngoài vào Việt Nam, đặc biệt trong giai đoạn công nghiệp hoá, hiện đại hoá hiện nay",
+        "Chính sách thuế là một trong những nội dung cơ bản của chính sách tài chính quốc gia",
+        "Việc quy định nghĩa vụ đóng góp về thuế thường do Luật định"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Các giải pháp để tài trợ thâm hụt Ngân sách nhà nước bao gồm những gì?",
+      "options": [
+        "Tăng thuế, tăng phát hành trái phiếu Chính phủ và Tín phiếu Kho bạc",
+        "Phát hành tiền, tăng thuế thu nhập cá nhân và phát hành trái phiếu Chính phủ",
+        "Tăng thuế, phát hành tiền và trái phiếu Chính phủ để vay tiền dân cư",
+        "Giảm thuế, phát hành tiền và trái phiếu Chính phủ để vay tiền dân cư"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Chính sách tài khoá được hiểu là gì?",
+      "options": [
+        "Chính sách tiền tệ mở rộng theo quan điểm mới",
+        "Chính sách tài chính quốc gia",
+        "Là chính sách kinh tế vĩ mô nhằm ổn định và tăng trưởng nền kinh tế thông qua các công cụ thu, chi ngân sách nhà nước",
+        "Là bộ phận cấu thành chính sách tài chính quốc gia, có các công cụ thu, chi ngân sách nhà nước và các công cụ điều tiết cung cầu tiền tệ"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Những khoản mục thu thường xuyên trong cân đối Ngân sách nhà nước bao gồm những gì?",
+      "options": [
+        "Thuế, sở hữu tài sản, phí và lệ phí",
+        "Thuế, sở hữu tài sản, phí và lệ phí, phát hành trái phiếu chính phủ",
+        "Thuế, sở hữu tài sản, phí và lệ phí, lợi tức cổ phần của nhà nước",
+        "Thuế, phí và lệ phí, từ các khoản viện trợ có hoàn lại"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Những khoản chi nào dưới đây của Ngân sách nhà nước là chi cho đầu tư phát triển kinh tế - xã hội?",
+      "options": [
+        "Chi dự trữ nhà nước, chi chuyển nhượng đầu tư",
+        "Chi hỗ trợ vốn cho doanh nghiệp nhà nước và đầu tư vào hạ tầng cơ sở của nền kinh tế",
+        "Chi trợ giá mặt hàng chính sách",
+        "Chi giải quyết chế độ tiền lương khối hành chính sự nghiệp"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chu trình ngân sách bao gồm những hoạt động nào?",
+      "options": [
+        "Thực hiện và quyết toán ngân sách nhà nước",
+        "Lập và thực hiện ngân sách nhà nước",
+        "Lập, phê chuẩn, thực hiện và quyết toán ngân sách nhà nước",
+        "Không có đáp án nào đúng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Nhận định nào đúng về lệ phí?",
+      "options": [
+        "Việc thu lệ phí nhằm bù đắp chi phí thường xuyên hoặc bất thường như phí về xây dựng, bảo dưỡng, duy tu của nhà nước đối với những hoạt động phục vụ người nộp phí",
+        "Lệ phí mang tính hoàn trả trực tiếp cho người nộp",
+        "Tất cả mọi người đều phải đóng dù có hoặc không có hưởng lợi ích",
+        "Tất cả đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Những khoản thu nào không thuộc khoản mục thu thường xuyên trong cân đối ngân sách nhà nước?",
+      "options": [
+        "Phí, lệ phí",
+        "Phát hành trái phiếu chính phủ",
+        "Thuế",
+        "Phí, lệ phí, thuế"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Phát biểu nào đúng về khoản thu từ vay nợ của chính phủ?",
+      "options": [
+        "Mang tính hoàn trả trực tiếp",
+        "Không mang tính hoàn trả trực tiếp",
+        "Luôn nhằm mục đích bù đắp thâm hụt ngân sách nhà nước",
+        "Mang tính hoàn trả gián tiếp"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Theo nguyên tắc cân đối ngân sách nhà nước Việt Nam, vay bù đắp bội chi phải đảm bảo nguyên tắc nào?",
+      "options": [
+        "Vay bù đắp bội chi được sử dụng cho tiêu dùng",
+        "Vay bù đắp bội chi được sử dụng cho đầu tư phát triển",
+        "Vay bù đắp bội được sử dụng cho tiêu dùng một phần, còn lại sử dụng cho mục đích đầu tư phát triển",
+        "Tất cả đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Các khoản chi quốc phòng, an ninh và trật tự an toàn xã hội thuộc khoản mục nào?",
+      "options": [
+        "Chi đầu tư phát triển",
+        "Chi thường xuyên",
+        "Chi sự nghiệp",
+        "Chi quản lý nhà nước"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Thuế trực thu là gì?",
+      "options": [
+        "Loại thuế nhà nước thu trực tiếp từ cá nhân và pháp nhân khi có thu nhập hoặc tài sản nộp thuế",
+        "Loại thuế đánh vào việc tiêu thụ hàng hóa, dịch vụ",
+        "Loại thuế thu trực tiếp từ cá nhân và pháp nhân khi họ tiêu thụ hàng hóa dịch vụ",
+        "Tất cả đều sai"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vay hỗ trợ phát triển chính thức (ODA) gồm những hình thức nào?",
+      "options": [
+        "ODA không hoàn lại, ODA vay ưu đãi, ODA vay không ưu đãi",
+        "ODA vay hỗn hợp, ODA không hoàn lại, ODA vay ưu đãi",
+        "ODA vay hỗn hợp, ODA không hoàn lại, ODA vay không ưu đãi",
+        "Tất cả các đáp án đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Các khoản chi thường xuyên bao gồm những gì?",
+      "options": [
+        "Chi sự nghiệp, chi quản lý Nhà nước, chi quốc phòng an ninh",
+        "Chi sự nghiệp, chi quản lý Nhà nước, chi quốc phòng an ninh, chi dự trữ nhà nước",
+        "Chi quản lý Nhà nước, chi quốc phòng an ninh, chi hỗ trợ vốn cho doanh nghiệp Nhà nước",
+        "Chi sự nghiệp, chi quản lý Nhà nước, chi quốc phòng an ninh, chi hỗ trợ vốn cho doanh nghiệp Nhà nước"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Thuế trực thu bao gồm những loại nào dưới đây?",
+      "options": [
+        "Thuế giá trị gia tăng, thuế thu nhập cá nhân",
+        "Thuế tiêu thụ đặc biệt, thuế xuất khẩu",
+        "Thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân",
+        "Thuế môn bài, thuế giá trị gia tăng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Chi sự nghiệp bao gồm khoản chi nào dưới đây?",
+      "options": [
+        "Chi đo đạc địa giới hành chính",
+        "Chi cho y tế, giáo dục",
+        "Chi định canh, định cư",
+        "Tất cả các đáp án đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Vốn huy động của Ngân hàng thương mại bao gồm những loại nào?",
+      "options": [
+        "Tiền gửi, vốn vay các ngân hàng thương mại khác và các tổ chức tín dụng phi ngân hàng, vốn vay trên thị trường vốn, nguồn vốn khác",
+        "Tiền gửi, vốn vay Ngân hàng thương mại, vay ngân sách nhà nước, vốn được ngân sách cấp bổ sung",
+        "Tiền gửi, vốn vay các tổ chức tín dụng khác, ngân sách nhà nước cấp hàng năm",
+        "Tiền gửi, vốn vay Ngân hàng thương mại, vốn vay ngân sách, nguồn vốn khác"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Vốn huy động từ tiền gửi bao gồm những bộ phận nào?",
+      "options": [
+        "Tiền gửi thanh toán, tiền gửi có kỳ hạn, tiền đi vay Ngân hàng thương mại",
+        "Tiền gửi thanh toán, tiền gửi có kỳ hạn, tiền gửi tiết kiệm, tiền vay Tổ chức tín dụng khác",
+        "Tiền gửi thanh toán, tiền gửi có kỳ hạn, tiền gửi tiết kiệm, tiền gửi khác",
+        "Tiền gửi thanh toán, tiền gửi tiết kiệm, tiền gửi khác"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Ngân hàng thương mại hiện đại được quan niệm là:",
+      "options": [
+        "Công ty cổ phần lớn",
+        "Công ty đa quốc gia thuộc sở hữu nhà nước",
+        "Một tổng công ty đặc biệt được chuyên môn hóa và hoạt động kinh doanh tín dụng",
+        "Một loại hình trung gian tài chính"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Lãi suất liên ngân hàng là gì?",
+      "options": [
+        "Lãi suất tái cấp vốn của Ngân hàng trung ương",
+        "Lãi suất cho vay của Ngân hàng đối với khách hàng",
+        "Lãi suất mà các Ngân hàng áp dụng khi cho vay lẫn nhau",
+        "Lãi suất Ngân hàng trung ương chỉ đạo"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Mục tiêu hoạt động của Ngân hàng thương mại là gì?",
+      "options": [
+        "Vì mục tiêu lợi nhuận",
+        "Trợ giúp cho hoạt động của Ngân hàng Trung ương",
+        "Mục tiêu phi lợi nhuận",
+        "Tất cả đều sai"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Căn cứ vào tính chất sở hữu, có thể phân loại Ngân hàng thương mại thành những loại hình nào?",
+      "options": [
+        "Ngân hàng thương mại chuyên doanh, Ngân hàng thương mại hỗn hợp, chi nhánh Ngân hàng nước ngoài, Ngân hàng 100% vốn nước ngoài",
+        "Ngân hàng thương mại nhà nước, Ngân hàng thương mại cổ phần, chi nhánh Ngân hàng nước ngoài, Ngân hàng thương mại hỗn hợp",
+        "Ngân hàng thương mại nhà nước, Ngân hàng thương mại cổ phần, ngân hàng thương mại liên doanh, chi nhánh Ngân hàng nước ngoài, Ngân hàng 100% vốn nước ngoài",
+        "Tất cả đều sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Căn cứ vào phạm vi hoạt động và tính chất kinh tế, có thể phân loại Ngân hàng thương mại thành những loại hình nào?",
+      "options": [
+        "Ngân hàng thương mại nhà nước, Ngân hàng thương mại cổ phần, chi nhánh Ngân hàng nước ngoài, Ngân hàng thương mại hỗn hợp",
+        "Ngân hàng thương mại chuyên doanh, Ngân hàng thương mại hỗn hợp",
+        "Ngân hàng thương mại nhà nước, Ngân hàng thương mại cổ phần, ngân hàng thương mại liên doanh, chi nhánh Ngân hàng nước ngoài, Ngân hàng 100% vốn nước ngoài",
+        "Ngân hàng thương mại nhà nước, Ngân hàng thương mại cổ phần"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Căn cứ theo tính chất huy động, có thể phân loại các hình thức huy động vốn của Ngân hàng thương mại thành những loại hình nào?",
+      "options": [
+        "Huy động vốn bằng nội tệ và huy động vốn bằng ngoại tệ",
+        "Huy động vốn từ khách hàng cá nhân và huy động vốn từ khách hàng doanh nghiệp",
+        "Huy động vốn từ tiền gửi không kỳ hạn và tiền gửi có kỳ hạn",
+        "Huy động vốn bằng hình thức nhận tiền gửi và huy động vốn bằng hình thức phát hành giấy tờ có giá"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Căn cứ vào cách thức và tính chất góp vốn, quỹ đầu tư được chia làm những dạng nào?",
+      "options": [
+        "Quỹ đầu tư dạng công ty và Quỹ đầu tư dạng hợp đồng",
+        "Quỹ đầu tư dạng đóng và Quỹ đầu tư dạng mở",
+        "Quỹ đầu tư dạng công ty và Quỹ đầu tư tương hỗ thị trường vốn",
+        "Quỹ đầu tư tương hỗ thị trường vốn và Quỹ đầu tư tương hỗ thị trường tiền tệ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Căn cứ vào phạm vi hoạt động, quỹ đầu tư được chia làm những dạng nào?",
+      "options": [
+        "Quỹ đầu tư dạng công ty và Quỹ đầu tư dạng hợp đồng",
+        "Quỹ đầu tư dạng đóng và Quỹ đầu tư dạng mở",
+        "Quỹ đầu tư dạng công ty và Quỹ đầu tư tương hỗ thị trường vốn",
+        "Quỹ đầu tư tương hỗ thị trường vốn và Quỹ đầu tư tương hỗ thị trường tiền tệ"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Phương thức đồng bảo hiểm là gì?",
+      "options": [
+        "Phương thức phân tán rủi ro theo chiều dọc, bằng cách chuyển giao phần rủi ro vượt quá khả năng gánh chịu của doanh nghiệp cho một công ty tái bảo hiểm đảm nhận",
+        "Phương thức phân tán rủi ro theo chiều ngang, bằng cách tập hợp nhiều doanh nghiệp cùng tham gia bảo hiểm cho một đối tượng",
+        "Phương thức phân tán rủi ro theo chiều dọc, bằng cách tập hợp nhiều doanh nghiệp cùng tham gia bảo hiểm cho một đối tượng",
+        "Phương thức phân tán rủi ro theo chiều ngang, bằng cách chuyển giao phần rủi ro vượt quá khả năng gánh chịu của doanh nghiệp cho một công ty tái bảo hiểm đảm nhận"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Phương thức tái bảo hiểm là gì?",
+      "options": [
+        "Phương thức phân tán rủi ro theo chiều ngang, bằng cách tập hợp nhiều doanh nghiệp cùng tham gia bảo hiểm cho một đối tượng",
+        "Phương thức phân tán rủi ro theo chiều dọc, bằng cách tập hợp nhiều doanh nghiệp cùng tham gia bảo hiểm cho một đối tượng",
+        "Phương thức phân tán rủi ro theo chiều dọc, bằng cách chuyển giao phần rủi ro vượt quá khả năng gánh chịu của doanh nghiệp cho một công ty tái bảo hiểm đảm nhận",
+        "Phương thức phân tán rủi ro theo chiều ngang, bằng cách chuyển giao phần rủi ro vượt quá khả năng gánh chịu của doanh nghiệp cho một công ty tái bảo hiểm đảm nhận"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Các nghiệp vụ cơ bản của ngân hàng thương mại bao gồm những nghiệp vụ nào?",
+      "options": [
+        "Nghiệp vụ tạo lập nguồn vốn và nghiệp vụ sử dụng vốn",
+        "Nghiệp vụ tạo lập nguồn vốn và nghiệp vụ trung gian",
+        "Nghiệp vụ tạo lập nguồn vốn, nghiệp vụ sử dụng vốn và nghiệp vụ trung gian thanh toán",
+        "Nghiệp vụ sử dụng vốn và nghiệp vụ trung gian thanh toán"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Phân loại theo sản phẩm, tín dụng của Ngân hàng thương mại bao gồm những loại nào?",
+      "options": [
+        "Cho vay, cho thuê tài chính, tín dụng ngắn hạn",
+        "Tín dụng sản xuất, tín dụng tiêu dùng",
+        "Tín dụng trung dài hạn, tín dụng tiêu dùng, tín dụng sản xuất",
+        "Cho vay, bảo lãnh, chiết khấu, bao thanh toán"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nguyên tắc vay vốn của ngân hàng thương mại là gì?",
+      "options": [
+        "Có thể sử dụng vốn vay vào bất cứ mục đích nào cũng được; khi nào có tiền thì hoàn trả nợ gốc, còn lãi vốn vay thì khách hàng trả đến khi trả hết nợ gốc",
+        "Sử dụng vốn vay đúng mục đích đã thỏa thuận trong hợp đồng tín dụng; khi nào có tiền thì hoàn trả nợ gốc, còn lãi vốn vay thì khách hàng trả đến khi trả hết nợ gốc",
+        "Có thể sử dụng vốn vay vào bất cứ mục đích nào cũng được; hoàn trả nợ gốc và lãi vốn vay đúng thời hạn đã thỏa thuận trong hợp đồng tín dụng",
+        "Sử dụng vốn vay đúng mục đích đã thỏa thuận trong hợp đồng tín dụng; hoàn trả nợ gốc và lãi vốn vay đúng thời hạn đã thỏa thuận trong hợp đồng tín dụng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Cho vay không có đảm bảo bằng tài sản thì dựa vào tiêu chí nào?",
+      "options": [
+        "Dựa vào năng lực tài chính của khách hàng",
+        "Dựa vào uy tín của khách hàng",
+        "Khả năng hoàn trả gốc và lãi vay đúng hạn",
+        "Sử dụng vốn vay có hiệu quả"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Giấy tờ có giá mà Ngân hàng thương mại có thể phát hành gồm những loại nào?",
+      "options": [
+        "Chứng chỉ tiền gửi, kỳ phiếu ngân hàng",
+        "Chứng chỉ tiền gửi, kỳ phiếu ngân hàng, thương phiếu",
+        "Chứng chỉ tiền gửi, kỳ phiếu ngân hàng, trái phiếu ngân hàng",
+        "Chứng chỉ tiền gửi, thương phiếu"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Khách hàng của Ngân hàng thương mại Việt Nam hiện nay bao gồm những đối tượng nào?",
+      "options": [
+        "Khách hàng tổ chức",
+        "Khách hàng tổ chức, khách hàng cá nhân",
+        "Khách hàng tổ chức, khách hàng cá nhân, khách hàng tổ chức tín dụng",
+        "Tất cả đều sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Các nguyên tắc trong hoạt động huy động vốn của Ngân hàng thương mại là gì?",
+      "options": [
+        "Bảo mật thông tin tài khoản của khách hàng",
+        "Hoàn trả đầy đủ vốn gốc và lãi khi khách hàng có nhu cầu rút vốn, bảo mật thông tin tài khoản của khách hàng",
+        "Công khai minh bạch thông tin tài khoản của khách hàng",
+        "Chỉ khi nào đến hạn mới cho khách hàng rút vốn gốc và lãi đối tiền gửi có kỳ hạn"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Điều kiện vay vốn ngân hàng bao gồm những nội dung nào?",
+      "options": [
+        "Địa vị pháp lý của những khách hàng vay vốn; có tài sản cầm cố, thế chấp có giá trị lớn",
+        "Khách hàng có phương án sản xuất - kinh doanh khả thi, có hiệu quả",
+        "Khách hàng vay thực hiện đảm bảo tiền vay theo quy định; địa vị pháp lý của khách hàng vay; sử dụng vốn vay hợp pháp",
+        "Khách hàng phải có tài sản đảm bảo tiền vay theo quy định; có vốn tự có lớn"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Giả định các yếu tố khác không thay đổi, khi Ngân hàng Trung ương tăng tỷ lệ dự trữ bắt buộc, lượng tiền cung ứng (MS) sẽ thay đổi như thế nào?",
+      "options": [
+        "Tăng",
+        "Giảm",
+        "Không thay đổi",
+        "Tất cả đều sai"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Nếu Ngân hàng trung ương giảm tỷ lệ dự trữ bắt buộc trong điều kiện các yếu tố khác không đổi thì cung tiền sẽ thay đổi như thế nào?",
+      "options": [
+        "Tăng",
+        "Giảm",
+        "Không đổi",
+        "Không xác định được"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi các ngân hàng thương mại tăng tỷ lệ dự trữ vượt mức (dự trữ thừa) để đảm bảo khả năng thanh toán, số nhân tiền sẽ thay đổi như thế nào?",
+      "options": [
+        "Không ảnh hưởng",
+        "Tăng nhiều",
+        "Giảm",
+        "Tăng không đáng kể"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Nghiệp vụ thị trường mở là gì?",
+      "options": [
+        "Nghiệp vụ mua bán tín phiếu chính phủ và tín phiếu của ngân hàng trung ương",
+        "Nghiệp vụ cho vay ngắn hạn giữa ngân hàng thương mại với doanh nghiệp",
+        "Nghiệp vụ mua bán tín phiếu chính phủ và tín phiếu của ngân hàng trung ương, nghiệp vụ cho vay ngắn hạn giữa ngân hàng thương mại với doanh nghiệp",
+        "Nghiệp vụ cung ứng tín dụng ngắn hạn giữa các ngân hàng thương mại với nhau"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tiền dự trữ bắt buộc của ngân hàng thương mại nằm tại: (1) Chính ngân hàng đó; (2) Kho bạc nhà nước; (3) Ngân hàng trung ương.",
+      "options": [
+        "(1) Chính ngân hàng đó",
+        "(2) Kho bạc nhà nước",
+        "(3) Ngân hàng trung ương",
+        "(1) và (2) Chính ngân hàng đó và Kho bạc nhà nước"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Chọn câu đúng về ngân hàng trung ương:",
+      "options": [
+        "Ngân hàng trung ương và ngân hàng thương mại cùng nhau phát hành tiền mặt ra lưu thông",
+        "Ngân hàng trung ương có thể độc lập hoặc phụ thuộc vào chính phủ",
+        "Ngân hàng trung ương thực hiện quản lý trên lĩnh vực tiền tệ - tín dụng – chứng khoán",
+        "Ngân hàng trung ương giao dịch với mọi thành phần kinh tế: quần chúng nhân dân, ngân hàng trung gian, tổ chức tín dụng khác"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn câu đúng:",
+      "options": [
+        "Ngân hàng trung ương là cơ quan độc quyền cung ứng tiền vào lưu thông",
+        "Ngân hàng trung ương là ngân hàng phát hành tiền độc quyền của nhà nước",
+        "Ngân hàng trung ương thuộc sự quản lý của chính phủ",
+        "Ngân hàng trung ương thuộc sự quản lý của quốc hội"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Chọn câu đúng:",
+      "options": [
+        "Công cụ trao đổi trên thị trường mở bao gồm tín phiếu kho bạc, tín phiếu ngân hàng trung ương",
+        "Ngân hàng trung ương chỉ nhận tiền gửi từ ngân hàng thương mại dưới hình thức dự trữ bắt buộc",
+        "Ngân hàng trung ương chỉ cho ngân hàng thương mại vay",
+        "Giống với ngân hàng thương mại, ngân hàng trung ương cũng hoạt động vì mục tiêu lợi nhuận"
+      ],
+      "correct": 0
+    }
+  ]
+}
