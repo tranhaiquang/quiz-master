@@ -1000,6 +1000,406 @@
         "Sở hữu tài sản: doanh nghiệp nhà nước và các tài sản khác"
       ],
       "correct": 0
+    },
+    {
+      "question": "Nợ quá hạn của một Ngân hàng thương mại được xác định bằng:",
+      "options": [
+        "Số tiền nợ quá hạn trên tổng dư nợ",
+        "Số tiền khách hàng không trả nợ trên tổng dư nợ",
+        "Số tiền nợ quá hạn trên dư nợ thực tế",
+        "Số tiền nợ được xóa nợ trên số vốn vay"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Tỷ lệ dự trữ bắt buộc đối với các Ngân hàng thương mại Việt Nam là bao nhiêu?",
+      "options": [
+        "10% nguồn vốn huy động",
+        "10% nguồn vốn",
+        "10% tiền gửi không kỳ hạn",
+        "Theo quy định của Ngân hàng nhà nước Việt Nam trong từng thời kỳ"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Theo quy định hiện hành ở Việt Nam, đối tượng cho vay của tín dụng ngân hàng là gì?",
+      "options": [
+        "Là tất cả các nhu cầu vay vốn của nền kinh tế - xã hội",
+        "Là nhu cầu vay vốn ngắn hạn, trung và dài hạn của nền kinh tế – xã hội",
+        "Là những nhu cầu vay vốn hợp pháp theo quy định của pháp luật",
+        "Là nhu cầu vay vốn của doanh nghiệp, cá nhân, tổ chức xã hội"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Ngân hàng nào ở Việt Nam hiện nay hoạt động không vì mục tiêu lợi nhuận?",
+      "options": [
+        "Ngân hàng Phát triển Việt Nam",
+        "Ngân hàng Nông nghiệp và Phát triển Nông thôn",
+        "Ngân hàng thương mại cổ phần Ngoại thương Việt Nam",
+        "Ngân hàng thương mại cổ phần Công thương Việt Nam"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong những ngân hàng sau ở Việt Nam, Ngân hàng nào là ngân hàng liên doanh:",
+      "options": [
+        "BIDV",
+        "Lào – Việt",
+        "Vietinbank",
+        "Vietcombank"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Cơ sở tiền phụ thuộc vào các yếu tố nào sau đây:",
+      "options": [
+        "Lãi suất, dự trữ bắt buộc, khả năng cho vay của NHTM",
+        "Mục tiêu mở rộng cung tiền của ngân hàng trung ương",
+        "Mục tiêu tối đa hóa lợi nhuận của NHTM",
+        "Tỷ lệ dự trữ bắt buộc, tỷ lệ dự trữ thừa (tỷ lệ dự trữ vượt mức) và tiền mặt trong lưu thông"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Quy định tỷ lệ dự trữ bắt buộc nhằm mục đích:",
+      "options": [
+        "Đảm bảo khả năng thanh toán của ngân hàng trung gian",
+        "Thực hiện chính sách tiền tệ",
+        "Tăng thu nhập cho ngân hàng trung ương",
+        "Đảm bảo khả năng thanh toán của ngân hàng trung gian và thực thi chính sách tiền tệ"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi ngân hàng thương mại tăng tỷ lệ dự trữ vượt mức (dự trữ thừa), số nhân tiền tệ sẽ thay đổi như thế nào? (giả định các yếu tố khác không thay đổi):",
+      "options": [
+        "Tăng",
+        "Giảm",
+        "Không đổi",
+        "Không xác định được"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Công cụ tái cấp vốn của ngân hàng trung ương được thực hiện dưới hình thức nào?",
+      "options": [
+        "Cho vay lại theo hồ sơ tín dụng; Chiết khấu và tái chiết khấu các giấy tờ có giá ngắn hạn; Cho vay có đảm bảo bằng cầm cố chứng từ có giá",
+        "Mua lại nợ xấu; Chiết khấu và tái chiết khấu các giấy tờ có giá ngắn hạn; Cho vay có đảm bảo bằng cầm cố chứng từ có giá",
+        "Cho vay lại theo hồ sơ tín dụng; Chiết khấu và tái chiết khấu các giấy tờ có giá ngắn hạn; Góp vốn vào ngân hàng thương mại",
+        "Cho vay lại theo hồ sơ tín dụng; Mua lại tổ chức tín dụng; Cho vay có đảm bảo bằng cầm cố chứng từ có giá"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi Việt Nam bị thiên tai (bão lụt làm mất mùa), tỷ giá giữa đồng Việt Nam và Đô la Mỹ sẽ thay đổi như thế nào:",
+      "options": [
+        "Tăng",
+        "Giảm",
+        "Không đổi",
+        "Biến động tăng giá cho Đô la Mỹ"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Cán cân thanh toán quốc tế của một nước có thực sự cân đối hay không?",
+      "options": [
+        "Có",
+        "Không",
+        "Cân đối chỉ là ngẫu nhiên tạm thời",
+        "Cân đối chỉ khi có sự can thiệp của Chính phủ"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nhận định nào sau đây không đúng về các luồng vốn nước ngoài?",
+      "options": [
+        "Các luồng vốn nước ngoài chảy vào một quốc gia sẽ làm tăng mức thặng dư cán cân nguồn vốn",
+        "Các luồng vốn nước ngoài chảy vào một quốc gia sẽ làm gia tăng dự trữ ngoại tệ của quốc gia",
+        "Tiếp nhận nguồn vốn nước ngoài trong hiện tại làm gia tăng mức trả nợ của quốc gia đối với quốc tế trong tương lai",
+        "Gánh nặng nợ nước ngoài không bị ảnh hưởng bởi sự thay đổi của tỷ giá hối đoái"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Biện pháp “nâng giá đồng tiền” Ngân hàng trung ương nên sử dụng để điều chỉnh tỷ giá khi nào?",
+      "options": [
+        "Giá hàng hóa và dịch vụ xuất khẩu được đánh giá là thấp hơn giá trên thị trường thế giới",
+        "Hạn chế xuất khẩu nhằm cân bằng thương mại quốc tế tránh được sức ép của các nước khác trong thương mại quốc tế",
+        "Tăng khả năng nhập khẩu và kiềm chế lạm phát",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi lãi suất thực của USD cao hơn lãi suất thực của VND, các yếu tố khác không đổi. Điều này làm cho:",
+      "options": [
+        "Cầu USD tăng, cầu VND giảm",
+        "Cầu USD tăng, cầu VND không đổi",
+        "Cầu USD tăng, cầu VND tăng",
+        "Cầu USD giảm, cầu VND tăng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Chính quyền Mỹ chính thức \"khai hỏa\" chiến tranh thương mại với Trung Quốc bằng phương thức nào sau đây?",
+      "options": [
+        "Đánh thuế cao lên hàng nhập khẩu từ Trung Quốc",
+        "Hạn chế đầu tư của Trung Quốc vào một số ngành công nghiệp quan trọng của Mỹ",
+        "Siết chặt kiểm soát xuất khẩu, nhằm ngăn chặn các công ty Mỹ chuyển công nghệ tới Trung Quốc",
+        "Tất cả đều đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Nhân tố nào sau đây tác động cùng chiều lên tỷ giá hối đoái yết theo phương pháp trực tiếp trong dài hạn?",
+      "options": [
+        "Mức giá cả của hàng hoá nội địa",
+        "Hàng rào thương mại (thuế quan, hạn ngạch…)",
+        "Nhu cầu xuất khẩu",
+        "Năng suất lao động"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi đồng nội tệ lên giá, chủ thể nào sau đây được lợi?",
+      "options": [
+        "Các công ty nhập khẩu",
+        "Các công ty xuất khẩu",
+        "Người tiêu dùng hàng nội địa",
+        "Không câu nào đúng"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trên bảng điện tử của Ngân hàng thương mại cổ phần Ngoại thương Việt Nam – Vietcombank có thông báo tỷ giá USD/VND = 23,140/23,260. Theo thông báo này, USD/VND = 23,140 là tỷ giá gì?",
+      "options": [
+        "Tỷ giá mua vào",
+        "Tỷ giá bán ra",
+        "Tỷ giá mở cửa",
+        "Tỷ giá đóng cửa"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khoản mục nào sau đây không thuộc cán cân chuyển tiền không phải hoàn trả?",
+      "options": [
+        "Chuyển giao kỹ thuật – công nghệ",
+        "Chuyển tiền kiều hối",
+        "Các khoản biếu tặng",
+        "Các khoản chuyển lợi nhuận"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Thế giới có thể tiến tới một nền kinh tế hợp nhất với một hợp đồng tiền duy nhất được không?",
+      "options": [
+        "Có thể vì các nước cộng đồng Châu Âu là một ví dụ",
+        "Sẽ rất khó khăn, vì sự phát triển và nền kinh tế các nước không đồng đều",
+        "Chắc chắn thành hiện thực vì mục tiêu chung của các nước là như vậy",
+        "Chắc chắn, vì toàn cầu hoá đã trở thành xu thế tất yếu"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong các tài sản sau, tài sản nào có tính thanh khoản thấp nhất?",
+      "options": [
+        "Cổ phiếu blue-chip",
+        "Tiền gửi tiết kiệm có kỳ hạn",
+        "Tiền gửi thanh toán",
+        "Bất động sản"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Quy định về việc các NHTG bắt buộc phải duy trì một phần tiền gửi mà họ nhận được trong tài khoản mở tại NHTW gọi là gì?",
+      "options": [
+        "Nghiệp vụ thị trường mở",
+        "Nghiệp vụ tái chiết khấu",
+        "Lãi suất tái cấp vốn",
+        "Dự trữ bắt buộc"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nếu một cá nhân sở hữu Trái phiếu Chính phủ đã đến hạn thanh toán và được nhận lại vốn gốc bằng tiền mặt thì khối tiền M1 và M2 bị tác động như thế nào?",
+      "options": [
+        "M1 không đổi còn M2 giảm",
+        "M1 tăng và M2 tăng",
+        "M1 tăng còn M2 không đổi",
+        "Cả M1 và M2 không đổi"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nếu một cá nhân đến ngân hàng để gửi tiết kiệm có kỳ hạn thì khối tiền M1 và M2 bị tác động như thế nào?",
+      "options": [
+        "M1 giảm còn M2 tăng",
+        "M1 tăng và M2 tăng",
+        "M1 giảm còn M2 không đổi",
+        "Cả M1 và M2 đều giảm"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Điền từ đúng vào chỗ trống trong câu sau: Tín dụng là việc chuyển giao quyền sử dụng của …………… trong một thời gian nhất định trên cơ sở phải hoàn trả cả gốc và lãi.",
+      "options": [
+        "Tiền",
+        "Tài sản",
+        "Hàng hoá",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Điền từ đúng vào chỗ trống trong câu sau: Trong điều kiện các yếu tố khác không đổi, lạm phát tỷ lệ thuận với ………… của nền kinh tế.",
+      "options": [
+        "Quy mô tín dụng",
+        "Năng suất",
+        "Thâm hụt cán cân thương mại",
+        "Chỉ có A và C đúng."
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Dựa trên lý thuyết môi trường ưu tiên, các nhà đầu tư quan tâm đến điều gì?",
+      "options": [
+        "Lý thuyết dự tính và lãi suất dự tính",
+        "Lãi suất dự tính và kỳ hạn thanh toán của công cụ nợ",
+        "Lãi suất hiện tại và các công cụ nợ khác nhau",
+        "Công cụ nợ và thời gian đáo hạn của các công cụ nợ"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Hãy chọn đáp án sai về các loại lãi suất được sử dụng trong hoạt động kinh doanh của một ngân hàng thương mại?",
+      "options": [
+        "Lãi suất huy động vốn",
+        "Lãi suất cho vay",
+        "Lãi suất chiết khấu",
+        "Lãi suất cơ bản"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nếu lạm phát trong thực tế lớn hơn so với mức mọi người kì vọng thì điều gì sẽ xảy ra?",
+      "options": [
+        "Của cải được tái phân phối từ người đi vay sang người cho vay",
+        "Của cải được tái phân phối từ người cho vay sang người đi vay",
+        "Không có sự tái phân phối nào xảy ra",
+        "Lãi suất thực tế không bị ảnh hưởng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Trong những câu sau đây, câu nào không đúng với bản chất thu nhập chịu thuế thu nhập doanh nghiệp của một doanh nghiệp Việt Nam?",
+      "options": [
+        "Thu nhập chịu thuế là thu nhập tính được sau khi đã trừ đi các chi phí thực tế trong kỳ",
+        "Thu nhập chịu thuế là thu nhập bao gồm cả giá trị tăng thêm của giá trị thị trường của doanh nghiệp",
+        "Thu nhập chịu thuế bao gồm cả thu nhập phát sinh ở nước ngoài",
+        "Thu nhập chịu thuế là thu nhập tính được sau khi đã trừ đi các chi phí thực tế trong kỳ và Thu nhập chịu thuế bao gồm cả thu nhập phát sinh ở nước ngoài đúng"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "Các khoản thu nào dưới đây được coi là thu không thường xuyên của ngân sách nhà nước Việt Nam?",
+      "options": [
+        "Thuế thu nhập cá nhân và các khoản viện trợ không hoàn lại",
+        "Thuế lạm phát, thuế thu nhập cá nhân và thu từ các đợt phát hành công trái",
+        "Thu từ sở hữu tài sản và kết dư ngân sách năm trước",
+        "Tất cả đều sai"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Nguyên nhân gây ra thất thu thuế ở Việt Nam là gì?",
+      "options": [
+        "Do chính sách thuế và những bất cập trong chi tiêu của ngân sách nhà nước",
+        "Do hạn chế về nhận thức của công chúng và một số quan chức nhà nước",
+        "Do những hạn chế của cán bộ thuế",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Những đặc điểm nào sau đây không đúng với tính chất không hoàn trả trực tiếp của ngân sách nhà nước?",
+      "options": [
+        "Phần giá trị mà người đó được hưởng thụ có thể nhiều hơn khoản đóng góp mà họ đã nộp vào ngân sách nhà nước",
+        "Phần giá trị mà người đó được hưởng thụ có thể ít hơn khoản đóng góp mà họ đã nộp vào ngân sách nhà nước",
+        "Phần giá trị mà người đó được hưởng thụ luôn nhiều hơn khoản đóng góp mà họ đã nộp vào ngân sách nhà nước",
+        "Tất cả đều sai"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Vốn điều lệ của Ngân hàng thương mại do ai quyết định?",
+      "options": [
+        "Chính phủ",
+        "Ngân hàng Trung ương",
+        "Ngân hàng thương mại",
+        "Tất cả đều đúng"
+      ],
+      "correct": 2
+    },
+    {
+      "question": "Các Ngân hàng thương mại duy trì tỷ lệ dự trữ thừa ở mức nào?",
+      "options": [
+        "4% trên tiền gửi không kỳ hạn",
+        "6% trên tiền gửi không kỳ hạn",
+        "8% trên tiền gửi không kỳ hạn",
+        "Tùy theo các điều kiện kinh doanh của từng Ngân hàng thương mại"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Khi ngân hàng trung ương giảm lãi suất tái chiết khấu thì phát biểu nào dưới đây đúng?",
+      "options": [
+        "Lãi suất thị trường có thể giảm và lượng tiền cung ứng cho nền kinh tế có thể sẽ tăng",
+        "Có thể sẽ gia tăng lượng tiền cung ứng cho nền kinh tế",
+        "Lãi suất thị trường chắc chắn giảm",
+        "Chắc chắn gia tăng lượng tiền cung ứng cho nền kinh tế"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi ngân hàng trung ương tăng lãi suất tái chiết khấu thì phát biểu nào dưới đây đúng?",
+      "options": [
+        "Lãi suất thị trường có thể tăng và lượng tiền cung ứng cho nền kinh tế có thể sẽ giảm",
+        "Có thể sẽ làm giảm lượng tiền cung ứng cho nền kinh tế",
+        "Lãi suất thị trường chắc chắn tăng",
+        "Chắc chắn làm giảm lượng tiền cung ứng cho nền kinh tế"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Khi đồng nội tệ mất giá sẽ có tác động nào sau đây?",
+      "options": [
+        "Kích thích gia tăng xuất khẩu",
+        "Nguy cơ lạm phát tăng",
+        "Thúc đẩy sản xuất trong nước",
+        "Tất cả đều đúng"
+      ],
+      "correct": 3
+    },
+    {
+      "question": "Phát biểu nào dưới đây là cơ chế truyền dẫn đúng về tác động của lãi suất lên tỷ giá trong ngắn hạn?",
+      "options": [
+        "Lãi suất trong nước cao hơn lãi suất trên thị trường quốc tế → Dòng vốn trên thị trường quốc tế chảy vào trong nước → Đồng ngoại tệ giảm giá, đồng nội tệ lên giá",
+        "Lãi suất trong nước cao hơn lãi suất trên thị trường quốc tế → Dòng vốn trên thị trường quốc tế chảy vào trong nước → Đồng ngoại tệ lên giá, đồng nội tệ giảm giá",
+        "Lãi suất trong nước cao hơn lãi suất trên thị trường quốc tế → Dòng vốn chảy từ trong nước ra nước ngoài → Đồng ngoại tệ giảm giá, đồng nội tệ lên giá",
+        "Lãi suất trong nước cao hơn lãi suất trên thị trường quốc tế → Dòng vốn chảy từ trong nước ra nước ngoài → Đồng ngoại tệ lên giá, đồng nội tệ giảm giá"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Trong điều kiện các yếu tố khác không đổi, nếu người tiêu dùng Việt Nam thích hàng nhập khẩu của Nhật thì điều gì xảy ra?",
+      "options": [
+        "Yên Nhật lên giá, Việt Nam đồng mất giá",
+        "Yên Nhật lên giá, Việt Nam đồng lên giá",
+        "Yên Nhật giảm giá, Việt Nam đồng lên giá",
+        "Không đáp án nào đúng"
+      ],
+      "correct": 0
     }
   ]
 }
