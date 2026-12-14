@@ -37,26 +37,25 @@ function showView(id) {
 
 /* ── Dashboard ─────────────────────────────────── */
 
-/* Hand-drawn-style SVG stickers (one cohesive pastel set) — replaces system emoji,
+/* Hand-drawn-style SVG stickers (beach & ocean pastel set) — replaces system emoji,
    which render differently per OS and are missing on older iOS versions. */
 const STICKERS = {
-  flower: '<svg viewBox="0 0 24 24"><g fill="#FF9DBF"><circle cx="12" cy="5.5" r="3.4"/><circle cx="18.3" cy="10" r="3.4"/><circle cx="15.9" cy="17.4" r="3.4"/><circle cx="8.1" cy="17.4" r="3.4"/><circle cx="5.7" cy="10" r="3.4"/></g><circle cx="12" cy="12" r="3" fill="#FFD466"/></svg>',
-  star: '<svg viewBox="0 0 24 24"><path fill="#FFC94D" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.7L12 16.9 5.9 20.3l1.5-6.7L2.2 9l6.9-.7z"/></svg>',
-  heart: '<svg viewBox="0 0 24 24"><path fill="#FF7DAE" d="M12 21C6.6 17 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.8 0 3.4 1 4.4 2.6C13 6 14.6 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.6 7.1-9 11.1z"/></svg>',
-  candy: '<svg viewBox="0 0 24 24"><path d="M4.5 9.5 7 11.5 4.5 14.5z" fill="#FF7DAE"/><path d="M19.5 9.5 17 11.5 19.5 14.5z" fill="#FF7DAE"/><circle cx="12" cy="12" r="5.5" fill="#FF9DBF"/><path d="M9.5 7.6c1.6 2.8 1.6 6 0 8.8M14.5 7.6c-1.6 2.8-1.6 6 0 8.8" stroke="#FFF6E9" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>',
-  rainbow: '<svg viewBox="0 0 24 24"><g fill="none" stroke-linecap="round"><path d="M4 17a8 8 0 0 1 16 0" stroke="#FF9DBF" stroke-width="2.6"/><path d="M8 17a4 4 0 0 1 8 0" stroke="#FFD466" stroke-width="2.6"/><path d="M11.2 17h1.6" stroke="#7FD1AE" stroke-width="2.6"/></g></svg>',
+  starfish: '<svg viewBox="0 0 24 24"><path fill="#FFA688" d="M12 2.5l2.7 5.6 6.2.9-4.5 4.4 1.1 6.2L12 16.7l-5.5 2.9 1.1-6.2-4.5-4.4 6.2-.9z"/><circle cx="12" cy="11.5" r="1.3" fill="#FFF7E6"/></svg>',
+  fish: '<svg viewBox="0 0 24 24"><ellipse cx="10.5" cy="12" rx="7" ry="4.8" fill="#FF9E80"/><path d="M17 12l5-4v8z" fill="#FF9E80"/><circle cx="7.5" cy="11" r="1.1" fill="#5C4760"/></svg>',
+  bluefish: '<svg viewBox="0 0 24 24"><ellipse cx="13.5" cy="12" rx="6.8" ry="4.5" fill="#7EC8E3"/><path d="M7 12l-4.5-3.8v7.6z" fill="#7EC8E3"/><circle cx="16" cy="11" r="1.1" fill="#5C4760"/></svg>',
+  shell: '<svg viewBox="0 0 24 24"><path fill="#FFC2D6" d="M12 4C6.5 4 3 8 3 12.5c0 3 2.5 5.5 9 7.5 6.5-2 9-4.5 9-7.5C21 8 17.5 4 12 4z"/><path d="M12 6v12M8 7l2 10M16 7l-2 10" stroke="#FFF7E6" stroke-width="1.4" stroke-linecap="round"/></svg>',
+  coral: '<svg viewBox="0 0 24 24"><path d="M12 20V11M12 14c-3 0-5-2.5-5-6M12 12c3 0 5-2 5-5M9 9.5C9 7 7.5 5 6 4M15 9.5C15 7 16.5 5 18 4" fill="none" stroke="#FF8FB1" stroke-width="2.6" stroke-linecap="round"/></svg>',
+  wave: '<svg viewBox="0 0 24 24"><path d="M2 12c3-4 6-4 9 0s6 4 11 0" fill="none" stroke="#85D1F0" stroke-width="2.8" stroke-linecap="round"/><path d="M2 17c3-3 6-3 9 0s6 3 11 0" fill="none" stroke="#B8E1FF" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  sun: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.5" fill="#FFD466"/><g stroke="#FFB86B" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></g></svg>',
+  crab: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="14" rx="6" ry="4.5" fill="#FF8A75"/><path d="M7 10c-2-2-2-4.5 0-5.5M17 10c2-2 2-4.5 0-5.5" fill="none" stroke="#FF8A75" stroke-width="2.2" stroke-linecap="round"/><circle cx="10" cy="13" r="1" fill="#5C4760"/><circle cx="14" cy="13" r="1" fill="#5C4760"/></svg>',
+  pearl: '<svg viewBox="0 0 24 24"><path fill="#B8E1FF" d="M4 13c0-4.5 3.6-8 8-8s8 3.5 8 8c0 2.5-2.5 5-8 6-5.5-1-8-3.5-8-6z"/><circle cx="12" cy="13" r="3.2" fill="#FFFDF8"/></svg>',
+  palm: '<svg viewBox="0 0 24 24"><path d="M12 20V9" stroke="#B08968" stroke-width="2.2" stroke-linecap="round"/><path d="M12 9C8 6 4 8 3 11c3-1 6-1 9-2zM12 9c4-3 8-1 9 2-3-1-6-1-9-2zM12 9c-2-4 1-6 4-6-1 2-2 4-4 6z" fill="#7FD1AE"/></svg>',
   bubble: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#CDE8FB" opacity=".9"/><circle cx="9" cy="9" r="2.4" fill="#fff" opacity=".9"/></svg>',
   book: '<svg viewBox="0 0 24 24"><path fill="#8FA6E8" d="M4 5.5C6.5 4 9.5 4 11.2 5.2v13.3C9.5 17.3 6.5 17.3 4 18.8z"/><path fill="#B8C8F2" d="M12.8 5.2C14.5 4 17.5 4 20 5.5v13.3c-2.5-1.5-5.5-1.5-7.2-.3z"/></svg>',
-  pencil: '<svg viewBox="0 0 24 24"><g transform="rotate(45 12 12)"><rect x="10" y="2" width="4" height="14" rx="1" fill="#FFD466"/><rect x="10" y="2" width="4" height="4" fill="#FF9DBF"/><path d="M10 16h4l-2 4z" fill="#B08968"/></g></svg>',
-  bulb: '<svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="6.5" fill="#FFE082"/><rect x="9.5" y="16" width="5" height="3.5" rx="1.2" fill="#B08968"/></svg>',
-  bow: '<svg viewBox="0 0 24 24"><path fill="#FF9DBF" d="M11 12C7.5 8.5 4 9 4 11.5S7.5 15.5 11 12z"/><path fill="#FF9DBF" d="M13 12c3.5-3.5 7-3 7-.5S16.5 15.5 13 12z"/><circle cx="12" cy="12" r="2.2" fill="#FF7DAE"/></svg>',
-  spark: '<svg viewBox="0 0 24 24"><path fill="#C5B3FF" d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path fill="#FF9DBF" d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg>',
-  clover: '<svg viewBox="0 0 24 24"><g fill="#7FD1AE"><circle cx="9" cy="9" r="3.6"/><circle cx="15" cy="9" r="3.6"/><circle cx="9" cy="15" r="3.6"/><circle cx="15" cy="15" r="3.6"/></g><path d="M13 16c0 2 .8 3.5 2 4.5" stroke="#5FB894" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>',
-  donut: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="#FFB86B"/><circle cx="12" cy="12" r="3" fill="#FFF6E9"/><g fill="#FF7DAE"><rect x="8" y="6.5" width="3" height="1.4" rx=".7" transform="rotate(30 9.5 7.2)"/><rect x="14" y="9" width="3" height="1.4" rx=".7" transform="rotate(-20 15.5 9.7)"/><rect x="7" y="14" width="3" height="1.4" rx=".7" transform="rotate(15 8.5 14.7)"/></g></svg>',
   pin: '<svg viewBox="0 0 24 24"><path fill="#FF7DAE" d="M12 3a5 5 0 0 1 5 5c0 3.5-3 5.5-4 8h-2c-1-2.5-4-4.5-4-8a5 5 0 0 1 5-5z"/><circle cx="12" cy="8" r="1.8" fill="#fff"/><path d="M12 16v4" stroke="#FF7DAE" stroke-width="2" stroke-linecap="round"/></svg>'
 };
 
-const CARD_STICKERS = ['book', 'pencil', 'rainbow', 'candy', 'bulb', 'bow', 'spark', 'clover', 'star', 'donut'];
+const CARD_STICKERS = ['starfish', 'fish', 'shell', 'bluefish', 'sun', 'wave', 'coral', 'crab', 'pearl', 'palm'];
 
 function renderDashboard() {
   const container = document.getElementById('quiz-list');
@@ -427,7 +426,7 @@ function escapeHtml(str) {
 
 /* ── Cute confetti ─────────────────────────────── */
 
-const CONFETTI_PIECES = ['star', 'heart', 'flower', 'bubble', 'spark'];
+const CONFETTI_PIECES = ['starfish', 'shell', 'bubble', 'fish', 'coral'];
 
 function burstConfetti(x, y, count) {
   const n = count || 22;
